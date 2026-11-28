@@ -222,6 +222,10 @@ learning rate) is a **dial**: base model (too general) → sweet spot → regurg
 **Known hazard:** Demucs was trained mostly on rock/pop; its `other` stem lumps pads, leads, arps and
 FX in electronic music, and bleed becomes training data — the model learns the artifacts as style.
 MusicGen-Stem's own three-stem split has the same coarse `other`.
+**Detect where you can't separate** (2026-11-28, from [Animal Communication AI](./animal-communication-ai.md#signal-vs-noise-and-signal-vs-signal-chris-2026-11-28)):
+networks pick up subtle vocalization differences because the label names the difference and the noise
+is uncorrelated. Music's layers are correlated signals with no pad-vs-lead label. Candidate fallback:
+a discriminative probe on the mix that marks layer *events*, without trying to return the layer.
 **Licensing:** MusicGen weights are non-commercial; Stable Audio Open's license is more permissive.
 Outputs from a fine-tune on commercial tracks are a gray area for release, fine for personal use. The
 library audio and the fine-tuned weights never go in this (public) repo.

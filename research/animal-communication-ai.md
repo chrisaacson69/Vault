@@ -30,7 +30,7 @@ frontmatter); the MakeDos video lists none.
 | **1. Form** | CETI: ~9k sperm-whale codas → "phonetic alphabet" (2024), vowel-like units (Apr 2026); WhAM generates novel codas; Moelk's 16 cat sound patterns (1944) | none beyond the signal itself | structure found; **WhAM output is never played to whales because nobody knows what it says** |
 | **2. Timing** | Earth Species Project: AI trained on >1M zebra finch calls replies live; birds keep the exchange going; a looped real recording does *not* | playback response vs. a control | the turn-taking is real; **content unknown** ("learned the rhythm, not the meaning") |
 | **3. State / context** | pigs: 7k calls, 400 animals, good vs. bad context 92% (Copenhagen 2022); dogs: playful vs. aggressive, age and breed ~70% (Michigan 2024, reused a *human-speech* model); Milan: 440 meows, 21 cats, 3 situations ~96% in lab, dataset public; feline grimace from face, >70% (Haifa 2022/2024) | the recorded situation label | **works, because it's supervised.** This is classification, not translation |
-| **4. Reference (names)** | elephants: ~500 rumbles, AI predicts the addressee above chance; playback draws the named elephant (Pardo 2024); dolphin signature whistles answered only when it's your own (St Andrews 2013); cats look longer when the face doesn't match a housemate's name (Kyoto 2022; the effect vanishes in cafes with 30+ cats) | who was addressed + playback | strong: two independent oracles agree |
+| **4. Reference (names)** | elephants: ~500 rumbles, AI predicts the addressee above chance; playback draws the named elephant (Pardo 2024); dolphin signature whistles answered only when it's your own (St Andrews 2013); cats look longer when the face doesn't match a housemate's name (Kyoto 2022). Learned from hearing *humans* say the names, stronger with more family members, absent in cafes with 30+ cats; cats also respond to their owner's voice, not strangers' | who was addressed + playback | strong: two independent oracles agree |
 | **5. Meaning** | Julie Elie (2026 Coller Dolittle Prize): 11 finch call types (hunger, aggression, bonding…); birds' errors confuse **similar meanings, not similar sounds** | the animal's own confusion pattern | the only rung-5 claim. Its check is behavioral, not acoustic |
 
 **The baby test (Tel Aviv, 2026)** is the calibration run every rung-1 claim lacks. Point the same kind
@@ -50,11 +50,43 @@ similarity, which is exactly what Elie's confusion test shows from the other sid
 - **No Rosetta Stone = no bilingual anchor.** The [Rosetta method](../method/rosetta-stone-method.md)
   works only when the same known text exists in both scripts. Animal communication has no parallel
   corpus. Rungs 3–5 *manufacture* partial ones: situation labels, the addressee, playback.
+- **Cats learn *our* words, but only when the signal is worth learning** (Chris's emphasis). The
+  Kyoto result is about learning, not about names as such. House cats picked up the human-spoken names
+  of their housemates with no teaching: they stared longer when the face didn't match the name, and
+  stared longer still in homes with more people saying the names. Cats in cafes, with 30+ cats and
+  dozens of names a day, showed no effect. Exposure alone isn't enough: a few names, each tied to a cat
+  that matters, get learned, and a flood of names gets filtered out. The voice studies show the same
+  filter. Cats tuned out a series of strangers saying their name and perked up for their owner (11 of
+  15). They reacted to cat-directed speech only when their owner said it, not when a stranger said the
+  same words. **The cat separates signal from noise by relevance to it, not by loudness or repetition.**
 - **The meow inverts the problem.** Adult cats barely meow to each other. The meow is a kitten call
   retained for humans (Nicastro 2004: house-cat meows are shorter and rated more pleasant than the
-  African wildcat's), and cats respond to *their own* human's cat-directed speech but not a
-  stranger's. Each cat–owner pair builds a private code, so a universal cat dictionary may not exist
-  to be found.
+  African wildcat's). Each cat–owner pair builds a private code, so a universal cat dictionary may not
+  exist to be found.
+
+## Signal vs noise, and signal vs signal (Chris, 2026-11-28)
+Chris's observation: these models pick up **subtle** differences in vocalizations (pig context,
+playful vs. aggressive barks, meow situation), while the vault's music work finds layers hard to pull
+apart. The music side: Demucs' `other` stem lumps pads, leads, arps and FX, and bleed passes through
+([Eyes and Ears, G7 hazard](./eyes-and-ears-for-llms.md)). His read: a vocalization is one "channel"
+and music is several layered ones, but the lesson is that a network *can* separate signal from noise.
+That holds, with two distinctions that say where it carries over:
+1. **Detecting vs. reconstructing.** Every animal result here is *discriminative*: given a label, find
+   the difference. Stem separation is *generative*: rebuild each source from the sum. Spotting that
+   something changed is a much smaller ask than returning it intact.
+2. **Noise vs. a competing signal.** Barn or room noise is uncorrelated with the call. Music's layers
+   are correlated *on purpose*: same key, same grid, overlapping harmonics. Separating the call from
+   noise is the easy case; separating signal from signal is the hard one. The animal-sound version of
+   music's problem is several animals calling at once, and none of the source material addresses it.
+3. **The label is the relevance.** Each model saw subtle differences because its training label
+   *named that difference*, the cat-cafe lesson in machine form. Demucs was never given a label that
+   separates pad from lead (it was trained mostly on rock/pop four-stem splits), so it had no reason to
+   learn the distinction.
+**What carries over to the music project (a proposal, not tested):** where a separator can't
+separate, a small **discriminative probe on the mix** may still *detect*: "the lead changed here",
+"a pad entered at bar 33". That's the probe-on-pretrained-embedding pattern the audio translator
+already prefers. It wouldn't give G7 clean training stems, but it could label the events the
+separator smears.
 - **Copying form is not using meaning, whichever direction you go.** Peter, Nim and Koko copied our
   signs (Terrace on Nim's tapes; Koko's handlers often decided what her signs meant). WhAM copies
   theirs. Same failure, mirrored.
@@ -70,8 +102,9 @@ similarity, which is exactly what Elie's confusion test shows from the other sid
   suggest a continuum) and [animal consciousness](./philosophy/metaphysics/measurement-causality.md#open-questions).
   Do arbitrary learned names count as the "imputed motive" Mises allows animals in
   [the praxeology page](./economics/llm-praxeology.md)?
-- Cat video ASR spellings to check against primary papers before citing: "Shaho Takagi" (likely Saho
-  Takagi), "Mildred Molk" (likely Mildred Moelk), "Charlotte de Winton" (likely Charlotte de Mouzon).
+- Music: does a discriminative probe on the full mix detect layer events (lead change, pad entry)
+  that Demucs' `other` stem smears? It's cheap to test on the G7 pilot tracks once they're on the GPU
+  box, against hand-marked bars.
 
 ## Tags
 [ai](../tags/ai.md), [grounding](../tags/grounding.md), [machine-learning](../tags/machine-learning.md), [audio-processing](../tags/audio-processing.md), [llm-limitations](../tags/llm-limitations.md)
