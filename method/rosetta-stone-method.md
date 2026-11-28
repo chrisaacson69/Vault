@@ -50,5 +50,11 @@ already knowing the destination. Pick your rungs by *distance*: the same game on
 farthest-apart machines teaches the most, because the constant logic isolates exactly what
 the hardware forced to change.
 
+**The negative case: animal communication.** "Animals have no Rosetta Stone" is the precondition
+above, failing: there's no parallel corpus, so pattern-mining whale or finch sound gives structure with
+nothing pinning it to meaning. The working results *build* partial cribs instead (a recorded situation,
+a known addressee, a playback response). The calibration run (a model tried on human infants, whose
+meanings are known) failed. See [Animal Communication AI](../research/animal-communication-ai.md).
+
 ## Tags
 [methodology](../tags/methodology.md) · [reverse-engineering](../tags/reverse-engineering.md)

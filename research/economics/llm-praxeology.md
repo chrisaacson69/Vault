@@ -183,7 +183,7 @@ This has the same structure as the Objectivist restriction: consciousness, conce
 **The higher-animal case opens the door before LLMs do.** The LLM case is contested because consciousness/rationality/free will are debatable for silicon. But consider:
 
 - **Dolphins** cooperate, share food, form alliances, punish defectors, teach offspring hunting techniques, use tools (sponges for foraging), and engage in multi-step coordinated strategies
-- **Gorillas** maintain social hierarchies, trade grooming for alliance support, make territorial decisions, use basic tools, and exhibit grief and forward planning (Koko signing about death)
+- **Gorillas** maintain social hierarchies, trade grooming for alliance support, make territorial decisions, use basic tools, and exhibit grief and forward planning (Koko signing about death; ⚠ symmetric-grounding caveat, added 2026-11-28: Koko's sign meanings were often assigned by her handlers, and Nim's "sentences" turned out to be copied prompts on Terrace's own tapes. Treat ape-language evidence as weak. The stronger animal evidence is AI-detected *names*, where elephants and dolphins respond selectively to their own call in playback. See [Animal Communication AI](../animal-communication-ai.md))
 - **Corvids** cache food in hundreds of locations, re-cache if observed (modeling another's knowledge state), create and modify tools, solve multi-step puzzles they've never encountered before
 
 Do these animals satisfy the praxeological categories?

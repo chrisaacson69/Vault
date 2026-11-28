@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1090 questions on 231 pages — 1005 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1094 questions on 232 pages — 1009 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -210,6 +210,12 @@ title: "Open Questions Registry"
 - `d6e286` L80 — Can Hebbian learning + evolutionary selection approximate backpropagation for small networks?
 - `e4fe80` L81 — What does the OOP neuron project actually reveal about what happens inside a network — does object-level inspection give insights that weight-matrix…
 - `247d1a` L82 — How does this history connect to the brain architecture model? The vault's cross-links ARE a network of interconnected objects with behavior. Is the…
+
+### [Animal Communication AI — Pattern Is Cheap, Meaning Needs an Oracle](../research/animal-communication-ai.md)
+- `9b0235` L63 — Does any rung-1 result (CETI's alphabet, the finch AI's calls) survive a known-meaning control like the baby test? If a method can't recover meaning…
+- `609491` L66 — Is Elie's confusion-matrix test (do errors track meaning or sound?) the general oracle for rung 5, and could it be run on CETI's codas via playback?
+- `c038f6` L68 — Rung 4 is evidence on the vault's open animal-agency questions without settling them: the instinct/reason bright line (names suggest a continuum) and…
+- `3fc05a` L73 — Cat video ASR spellings to check against primary papers before citing: "Shaho Takagi" (likely Saho Takagi), "Mildred Molk" (likely Mildred Moelk), "C…
 
 ### [Claude Code on a Persistent Cloud VM](../research/claude-code-cloud-vm.md)
 - `02481c` L199 — Does the OAuth token survive VM reboots? (Should — stored in /.claude/.credentials.json)
@@ -719,7 +725,7 @@ title: "Open Questions Registry"
 - `2d3f6e` L146 — Consciousness is elective with respect to action — action can occur with or without it (Fraser's whole point)
 - `0880ce` L147 — This exactly mirrors the morality claim: moral norms are constitutive of agency, consciousness is an implementation detail
 - `516675` L185 — Dolphins
-- `50708b` L186 — Gorillas
+- `c66e7b` L186 — Gorillas
 - `2dc34d` L187 — Corvids
 - `798fa1` L231 — If formal structure matters → anything satisfying it acts → human nature is one implementation
 - `c92acc` L232 — If human nature matters → the formal structure just describes how humans happen to act → praxeology is narrower than Mises intended
@@ -838,12 +844,12 @@ title: "Open Questions Registry"
 - `6d4b16` L76 — Privacy as his lever
 
 ### [Eyes and Ears for LLMs — the Audio Translator](../research/eyes-and-ears-for-llms.md)
-- `b5da36` L244 — G2's line: is a section boundary really verifiable from the waveform alone, or does novelty detection only agree with humans on genres with a drop? H…
-- `53c5da` L246 — Does discogs-effnet's 400-style head already cover the DJ vocabulary well enough that G5 is a relabeling rather than a probe?
-- `6e67c2` L248 — What is the minimum labeled-track count at which a G5 probe beats a zero-shot CLAP text query?
-- `866c27` L249 — Native-audio LLMs (Gemini, GPT-4o audio) — speech-biased today; is there a test that shows whether they read music structure at all, so the page know…
-- `8c9934` L251 — Oracle contamination generalizes: any layer whose reference is the tool's own prior output. Is there a mechanical check (provenance on every referenc…
-- `62b602` L253 — G7: does Demucs separate this library's synth layers well enough to train on, or does other need a finer separator first? And do any of the stem-cond…
+- `b5da36` L250 — G2's line: is a section boundary really verifiable from the waveform alone, or does novelty detection only agree with humans on genres with a drop? H…
+- `53c5da` L252 — Does discogs-effnet's 400-style head already cover the DJ vocabulary well enough that G5 is a relabeling rather than a probe?
+- `6e67c2` L254 — What is the minimum labeled-track count at which a G5 probe beats a zero-shot CLAP text query?
+- `866c27` L255 — Native-audio LLMs (Gemini, GPT-4o audio) — speech-biased today; is there a test that shows whether they read music structure at all, so the page know…
+- `8c9934` L257 — Oracle contamination generalizes: any layer whose reference is the tool's own prior output. Is there a mechanical check (provenance on every referenc…
+- `62b602` L259 — G7: does Demucs separate this library's synth layers well enough to train on, or does other need a finer separator first? And do any of the stem-cond…
 
 ### [Arithmetic Scarcity and the 3D Problem](../research/gaming/arithmetic-scarcity-3d.md)
 - `94ec0f` L256 — The measured coprocessor gap is 9×, not 25-35×

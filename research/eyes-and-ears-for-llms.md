@@ -76,7 +76,13 @@ The design consequence: the translator must draw the line explicitly. A **verifi
 key, beat grid, section *boundaries*) is checked against the waveform or an external annotation; a
 **statistical layer** (similarity, character, section *labels*) is checked against listeners. Different
 oracles, different verification, never mixed — and the verifiable layer can always overrule the
-statistical one. Phase 3 of the [test plan](./dj-blend-tool-test-plan.md) is what happens when the
+statistical one.
+
+**A fourth regime, animal vocalization** (added 2026-11-28 → [Animal Communication AI](./animal-communication-ai.md)):
+the *form* is learnable (sperm-whale codas, finch turn-taking), but *meaning* has no oracle except one
+built from behavior: situation labels, playback responses, the animal's own confusion pattern. It's
+music's split pushed further. A model run on human infants, where meaning is known, clustered sounds
+that didn't match what the babies wanted, so acoustic similarity ≠ semantic similarity. Phase 3 of the [test plan](./dj-blend-tool-test-plan.md) is what happens when the
 human oracle gets contaminated: 11 of 14 "reference" grids were camelot's own export re-imported.
 
 ## The three-tier stack vision already walked

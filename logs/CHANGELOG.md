@@ -40,6 +40,9 @@ created: 2026-07-20
 ## 2026-11-09
 
 **Sim channels, discussion folded in (Chris).** [Monopoly](../research/gaming/sim-channels/monopoly.md): the careful trader is right to lose, since a lopsided swap still beats no trade; the vault prices the trade and the split is the unsolved [bargaining](../research/gaming/nash-bargaining-problem.md) problem. [Risk](../research/gaming/sim-channels/risk.md): the human-table axis is planning horizon (every attack must buy something; breaking a continent declares enmity), the income term the attrition page lacks. [Catan](../research/gaming/sim-channels/catan.md): the board read as an economy, with new research tool [`tools/catan-board-supply.py`](../tools/catan-board-supply.py) pricing builds by pip scarcity (city/settlement ratio 1.00–2.02 across random boards); open land as an expiring option; identical bots can't exploit gaps.
+## 2026-11-28
+
+**Ingest: [Animal Communication AI](../research/animal-communication-ai.md)**, from two popular-science videos (Observator on birds, elephants, dolphins, whales, dogs and pigs; MakeDos on cats). Transcripts are in `raw/videos/`. The cat video had ASR captions only, so its names are flagged for checking. New hub page with a five-rung ladder, each rung naming its oracle. Takeaway: the results that hold are the behaviorally grounded ones, and a known-meaning control (a model run on human babies) failed. Back-links and short additions in [Eyes and Ears for LLMs](../research/eyes-and-ears-for-llms.md) (fourth sound regime), [The Rosetta Stone Method](../method/rosetta-stone-method.md) (negative case: no parallel corpus), [The LLM Grounding Problem](../research/llm-grounding-problem.md), and [LLMs as Praxeological Actors](../research/economics/llm-praxeology.md) (symmetric-grounding caveat on the Koko evidence). Related open questions (the instinct/reason line, animal consciousness) are pointed at but not marked resolved.
 
 ## 2026-11-08
 
