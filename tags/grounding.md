@@ -21,3 +21,4 @@ permalink: /tags/grounding/
 - [Cats — Faces for Each Other, a Voice Built for Us](../research/animal-communication-cats.md) — context beats channel: you are the audio-only model; which part is signal depends on the label
 - [The AI Decomp Wave — Outside Confirmation](../research/ai-decomp-wave.md) — agent decompilation's "answer key" = the vault's correctness oracle; flashy ports/mods vs. mechanics; idea/expression legality
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — the stranger is the session-based agent with no state: the same signal is message to the owner, noise to the outsider
+- [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md) — which part of a recording is signal flips with the label (purr = identity, meow = situation)

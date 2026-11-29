@@ -21,3 +21,4 @@ permalink: /tags/audio-processing/
 - [Animal Communication AI — Pattern Is Cheap, Meaning Needs an Oracle](../research/animal-communication-ai.md) — spectrogram-to-classifier on animal calls; acoustic similarity is not semantic similarity
 - [Cats — Faces for Each Other, a Voice Built for Us](../research/animal-communication-cats.md) — the begging purr hides a ~380 Hz cry-like component; filtering it out removes the urgency (separation by ablation)
 - [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
+- [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md) — detecting vs reconstructing; uncorrelated noise vs correlated layers; CETI separates overlapping whales by hand; separation by ablation (the purr's 380 Hz)

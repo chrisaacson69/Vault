@@ -68,7 +68,7 @@ that: a common generator, not a common finding.
 ## What the hub takes from this
 - **Which part is "signal" depends on the label.** For *who is this cat*, the purr is signal and the
   meow's variability is noise. For *what does it want*, the reverse. Same recordings, opposite split.
-  That's point 3 of the hub's [signal-vs-noise section](./animal-communication-ai.md#signal-vs-noise-and-signal-vs-signal-chris-2026-11-28).
+  That's point 3 of [Signal vs Noise](./signal-vs-noise-separation.md#four-distinctions).
 - **A stem inside one channel.** The 380 Hz component is a separable layer inside a single
   vocalization, found by asking what makes the purr urgent, then confirmed by removing it. That's
   separation done as an *ablation against a labeled effect*, not blind unmixing.

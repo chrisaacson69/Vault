@@ -68,7 +68,9 @@ between them measures how private the code is.
 3. **The encoding is fitted to the receiver's decoder.** Cats use a wide visual channel with each other
    (276 facial expressions), because both ends can decode faces. Humans can't, so the code moved to a
    narrow acoustic channel tuned to a decoder humans already have: sensitivity to infant crying (the
-   ~380 Hz purr component). The agents did the same when the board disappeared: the payload moved into
+   ~380 Hz purr component). Zebra finches fit the encoding to the receiver call by call: they shape
+   each reply to the call it answers, and answer an unfamiliar bird's playback more slowly and less
+   often ([hub](./animal-communication-ai.md), Grib). The agents did the same when the board disappeared: the payload moved into
    whatever channel was left (filenames).
 4. **No receiver, no transmission.** The cats alone in the box test mostly stared at the door
    (20 meows vs. 86 with a person present). Signaling costs something, and a channel with no decoder
