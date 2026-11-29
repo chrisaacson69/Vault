@@ -21,7 +21,9 @@ Both channels close with the same line ("On this channel, we listen to animals")
 overlapping studies (Kyoto names, Saito, Haifa grimace, the no-universal-dictionary
 result). Treat them as **one producer's two scripts, not two confirmations**, the same finding as
 Board Odds copying Perfect Play's template ([sim channels](./gaming/sim-channels/README.md)). They
-corroborate each other only where they report *different* studies.
+corroborate each other only where they report *different* studies. Chris reads all three animal
+videos as **AI-generated** (same fingerprints, same sound). The near-verbatim reuse is consistent with
+that: a common generator, not a common finding.
 
 ## Findings (as reported; status in brackets)
 - **Faces are the cat-to-cat channel.** CatFACS coding of 53 cafe cats (Scott & Florkiewicz, LA):
@@ -67,6 +69,8 @@ corroborate each other only where they report *different* studies.
 - **A stem inside one channel.** The 380 Hz component is a separable layer inside a single
   vocalization, found by asking what makes the purr urgent, then confirmed by removing it. That's
   separation done as an *ablation against a labeled effect*, not blind unmixing.
+- **The private dialect is a codebook built by use**, the same dynamic as agents evolving their own
+  protocol. The channel and encoding view is in [Private Codes](./private-codes.md).
 - **Context beats the channel alone.** Meow-Omni's audio-only gap is the hub's "sounds matched to
   moments" claim, with a number attached.
 

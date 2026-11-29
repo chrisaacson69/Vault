@@ -47,7 +47,7 @@ That is a swarm reaching for *authentication* — an identity and trust primitiv
 
 ## Prescribe the protocol, or inherit one you can't read
 
-The recurring observation in multi-agent experiments — that a swarm evolves its own language — is this same claim at the protocol layer. If you don't hand agents a schema, they will evolve one, and an evolved private protocol is opaque by construction: it is optimised for its participants, not for you.
+The recurring observation in multi-agent experiments — that a swarm evolves its own language — is this same claim at the protocol layer. If you don't hand agents a schema, they will evolve one, and an evolved private protocol is opaque by construction: it is optimised for its participants, not for you. (A non-AI specimen of the same dynamic: cats and owners grow a per-household meow code that strangers decode at chance. The channel and encoding reading of both is in [Private Codes](./private-codes.md).)
 
 The practical corollary is that **the alternative to "prescribe the protocol" is never "no protocol." It is "a protocol you can't read."** Prescribing the shared format — a schema, a fixed artifact shape, a named workspace — is not bureaucratic overhead on top of the swarm. It *is* the governance act, and it's the cheap moment to perform it, because it happens before any coordination pressure has accumulated.
 

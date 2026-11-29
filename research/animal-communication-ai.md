@@ -15,7 +15,7 @@ title: "Animal Communication AI — Pattern Is Cheap, Meaning Needs an Oracle"
 
 **Source:** [Mike Dino: *AI Listened to Cats*](../raw/videos/2026-11-20%20mike-dino-ai-listened-to-cats.md) ([YouTube](https://www.youtube.com/watch?v=j5sz2tT6kxA), 2026-11-20, ASR) · [Observator: *An AI Talked to a Bird. The Bird Talked Back.*](../raw/videos/2026-11-19%20observator-ai-talked-to-a-bird.md) ([YouTube](https://www.youtube.com/watch?v=TCTKx5gwj88), 2026-11-19, creator captions, cites its sources) · [MakeDos: *AI spoke to a cat. The cat answered back.*](../raw/videos/2026-11-26%20makedos-ai-spoke-to-a-cat.md) ([YouTube](https://www.youtube.com/watch?v=RGBGBm71f3Y), 2026-11-26, ASR captions only, so names are misspelled in the raw)
 
-**Links:** [Cats](./animal-communication-cats.md) (sub-page) · [Eyes and Ears for LLMs](./eyes-and-ears-for-llms.md) (animal sound as a fourth grounding regime) · [The Rosetta Stone Method](../method/rosetta-stone-method.md) ("animals have no Rosetta Stone": the method's precondition, missing) · [The LLM Grounding Problem](./llm-grounding-problem.md) (next-sound prediction = fluency without reference) · [Oracles Are Objective Functions](./oracles-as-objective-functions.md) · [LLMs as Praxeological Actors](./economics/llm-praxeology.md) (the animal borderline; Koko caveat) · [The Translation Problem](./philosophy/logic-and-math/the-translation-problem.md) · [PyTorch Audio Learning](../projects/pytorch-audio-learning/README.md) (same toolchain: spectrogram → classifier)
+**Links:** [Cats](./animal-communication-cats.md) (sub-page) · [Private Codes](./private-codes.md) (pair-specific codes as codebooks; why a universal dictionary is mis-posed) · [Eyes and Ears for LLMs](./eyes-and-ears-for-llms.md) (animal sound as a fourth grounding regime) · [The Rosetta Stone Method](../method/rosetta-stone-method.md) ("animals have no Rosetta Stone": the method's precondition, missing) · [The LLM Grounding Problem](./llm-grounding-problem.md) (next-sound prediction = fluency without reference) · [Oracles Are Objective Functions](./oracles-as-objective-functions.md) · [LLMs as Praxeological Actors](./economics/llm-praxeology.md) (the animal borderline; Koko caveat) · [The Translation Problem](./philosophy/logic-and-math/the-translation-problem.md) · [PyTorch Audio Learning](../projects/pytorch-audio-learning/README.md) (same toolchain: spectrogram → classifier)
 
 ## Status of the claims
 Popular-science videos, not papers. The finch conversation result is a **bioRxiv preprint (2026),
@@ -25,7 +25,9 @@ frontmatter); the MakeDos video lists none. **The videos aren't independent.** M
 Observator's script beats almost line for line ("we stopped being the teachers, we became the
 students"; "none of this is talking to [animals]… might matter more than any word"; the
 "ready to hear it" close). MakeDos and Mike Dino share a sign-off line. Count corroboration only
-where they cite *different* studies.
+where they cite *different* studies. Chris reads them as AI-generated videos; the shared phrasing is the
+fingerprint. Treat them as a derived summary and trace any claim the vault leans on to its primary
+paper.
 
 ## The ladder: what each level needs as its oracle
 

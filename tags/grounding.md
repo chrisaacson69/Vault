@@ -20,3 +20,4 @@ permalink: /tags/grounding/
 - [Animal Communication AI — Pattern Is Cheap, Meaning Needs an Oracle](../research/animal-communication-ai.md) — animal vocalization as a fourth sound regime: form learnable, meaning grounded only by situation labels, playback, or the animal's own confusion pattern
 - [Cats — Faces for Each Other, a Voice Built for Us](../research/animal-communication-cats.md) — context beats channel: you are the audio-only model; which part is signal depends on the label
 - [The AI Decomp Wave — Outside Confirmation](../research/ai-decomp-wave.md) — agent decompilation's "answer key" = the vault's correctness oracle; flashy ports/mods vs. mechanics; idea/expression legality
+- [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — the stranger is the session-based agent with no state: the same signal is message to the owner, noise to the outsider
