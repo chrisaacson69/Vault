@@ -6,7 +6,7 @@ layout: layouts/page.njk
 title: "Risk — The Attrition Constant, and Why Big Battles Are Predictable"
 ---
 # Risk — The Attrition Constant, and Why Big Battles Are Predictable
-> A Risk battle solved exactly as an absorbing Markov chain, and the three structural facts that collapse it. The headline is a design result, not a math result: because the engagement frontage is capped at 3-vs-2 dice *regardless of stack size*, Risk implements Lanchester's **linear** law — concentration of force buys nothing — and the attrition price is the exact rational **2387/2797 ≈ 0.853 attacker armies per defender killed**. Two consequences run in opposite directions: **there is no tactical deterrence** (matched stacks of 12+ favour the attacker, and the defensive premium needed to hold *shrinks* as borders grow, so a big border is an offensive asset), but **a won battle costs ~85% of the attacking force**, so in a symmetric three-player standoff the winner drops from a third of the board's force to 13.6% while the bystander rises to 86.4%. Risk omits tactical deterrence and recovers stability from the player count — and that stability **decays as players are eliminated**, since the restraint was always the bystander. Applied to two pieces of common table advice: matching an escalating border is the most expensive way to stay unprotected, and interior garrisons should be **2, never 3** (the 2nd army buys the defender's second die; the 3rd buys nothing). Solved as a decision, **"stop when you lose the third die" is the exact two-player rule**. Below the attrition constant (when a bystander discounts the armies you kill) only the territory's own value justifies a roll.
+> A Risk battle solved exactly as an absorbing Markov chain, and the three structural facts that collapse it. The headline is a design result, not a math result: because the engagement frontage is capped at 3-vs-2 dice *regardless of stack size*, Risk implements Lanchester's **linear** law — concentration of force buys nothing — and the attrition price is the exact rational **2387/2797 ≈ 0.853 attacker armies per defender killed**. Two consequences run in opposite directions: **there is no tactical deterrence** (matched stacks of 12+ favour the attacker, and the defensive premium needed to hold *shrinks* as borders grow, so a big border is an offensive asset), but **a won battle costs ~85% of the attacking force**, so in a symmetric three-player standoff the winner drops from a third of the board's force to 13.6% while the bystander rises to 86.4%. Risk omits tactical deterrence and recovers stability from the player count — and that stability **decays as players are eliminated**, since the restraint was always the bystander. Applied to two pieces of common table advice: matching an escalating border is the most expensive way to stay unprotected, and interior garrisons should be **2, never 3** (the 2nd army buys the defender's second die; the 3rd buys nothing). Solved as a decision, **"stop when you lose the third die" is the two-player rule for a worthless territory**. A card or an elimination moves the line by a computable amount, and below the attrition constant (when a bystander discounts the armies you kill) only the territory's own value justifies a roll. Concentration buys **reach**, not force: a single stack is what gets deep enough in one turn to finish a player.
 
 **Links:** [BattleValue](./battle-value.md) (**the direct contrast** — BV = sqrt(Attack × HP) is a *Square* Law metric; Risk is the linear-law counterexample), [D&D Monster Tournament — Exact Markov Chains Instead of Dice](./dnd-monster-tournament-markov.md) (same method, sibling specimen), [Yahtzee — 259 Trillion → 405 Million](./yahtzee-solved.md) (state-space collapse as the enabling move), [Battleship — 30 Billion Boards](./battleship-board-analysis.md) (structure creates norms, substrate fully enumerated), [D&D Spell Damage Model](./dnd-spell-damage-model.md), [Randomness as the Termination Mechanism](./n3-termination-and-randomization.md) (**the sibling stabilizer** — the brake here is the *cost of winning*, not randomness), [The Multiplayer Coalition Problem](./multiplayer-coalition-problem.md) (**where the strategic half of this page lives** — relative position is everything, and the bystander math below is that thesis with the arithmetic filled in), [The Three-Layer Method](../karpathy-three-layer-method.md), [Risk — Perfect Play vs Board Odds](./sim-channels/risk.md) (two simulation channels; Board Odds' battle odds match this page's solver)
 
@@ -172,10 +172,32 @@ Everything above fights to the death. Letting the attacker break off turns the c
 The attacker may stop at any point and may roll fewer dice. Three results:
 
 1. **Rolling fewer than the maximum dice is never optimal.** This was checked over every V, k and state up to 50 v 40.
-2. **Two players (k = 1): stop when you lose the third die.** The optimal attacker breaks off at **a ≤ 2 at-risk armies** (a stack of 3) against 4 or more defenders, whatever the stack sizes and almost whatever V. It presses on only to finish a nearly dead defender (d ≤ 3) when the territory is worth something. The table habit "stop at 2 attackers" is therefore the exact two-player policy. On 10 v 10 with V = 3 it is worth 2.69 against 2.63 for fighting to the death, and the optimum is 2.86.
+2. **Two players (k = 1): stop when you lose the third die, *unless the territory is worth it*.** With 3 or more at-risk armies, rolling always pays. At 2 or fewer, attrition alone never pays, and whether you push on depends on what the territory is worth:
+
+   | Minimum V to keep rolling (k = 1) | d = 1 | 2 | 3 | 4 | 5 | 6 | 8 |
+   |---|---|---|---|---|---|---|---|
+   | 2 at-risk armies | 0 | **1.4** | **2.5** | **6.7** | 12.3 | 29.5 | 123 |
+   | 1 at-risk army | 0.4 | 5.0 | 23 | 95 | never | never | never |
+
+   **Chris: the rule is a gradient, not a flat line.** A territory that earns the turn's card (only the first conquest of the turn does) clears the 2–3-defender cells. One that eliminates a player, taking their cards, can be worth pushing on into 4–5 defenders with two dice. The flat habit "stop at 2 attackers" is the V ≈ 0 row. On 10 v 10 with V = 3 the flat habit is worth 2.69 against 2.63 for fighting to the death, and the optimum is 2.86.
 3. **Below the attrition constant, only the territory justifies a roll.** A 3v2 round costs the attacker 0.921 armies and the defender 1.079, so grinding pays only when **k > c = 0.853**. *The attrition constant is the exchange rate at which attrition breaks even.* Below it, V = 0 means never attack. With V > 0 the stop point rises with the defender count. At k = 0.5 and V = 8 you abandon at 6 armies against 10 defenders and at 22 against 20, and at V = 3 the best play on 10 v 10 is not to attack at all.
 
-So **"stop at two dice" is a two-player rule**. At a real table, *when to stop* is the bystander question again, asked inside a single battle: how much of the attrition you inflict is yours to keep?
+At k = 0.5 the same table needs V ≥ 2.6 just to push a 2-army attack into 2 defenders, and the threshold reaches 3- and 4-army attacks too (V ≥ 6.5 for 3 armies against 6). So **"stop at two dice" is a two-player rule for worthless territory**. At a real table, *when to stop* is the bystander question again, asked inside a single battle: how much of the attrition you inflict is yours to keep?
+
+## Concentration buys reach, not force
+
+Linear attrition says massing buys nothing *per battle*. **Chris: the case for keeping armies together is mobility.** A strike that eliminates a player has to reach their last territory in a single turn, and only a single stack, plus the turn-in armies placed on it, carries that far. The exact chain through 1-army territories (leaving 1 behind each step):
+
+| Stack | E[territories taken] | P(reach ≥ 6 deep) | P(≥ 9) | P(≥ 12) |
+|---|---|---|---|---|
+| 6 | 2.97 | 0 | 0 | 0 |
+| 12 | 6.93 | 0.82 | 0.16 | 0 |
+| 18 | 10.89 | 1.00 | 0.89 | 0.39 |
+| 24 | 14.85 | 1.00 | 1.00 | 0.93 |
+
+**The count is linear and reach is a threshold.** Two 6-stacks take 5.94 territories against 6.93 for one 12-stack, close to additive (the gap is the extra army left home and a second endgame). But neither 6-stack ever gets 6 deep, while the 12-stack does 82% of the time. Two 12s take 13.9 against 14.9 for one 24, with P(12 deep) 0 against 0.93. An elimination is all-or-nothing on reaching the last territory, so it is priced by depth, not count. Against 2-army territories every figure roughly halves: a 12-stack gets 6 deep only 14% of the time.
+
+**It is not a hard rule either.** A weak player spread across the map can't be finished by one chain: their territories are not on one path, so you spread to meet them, and the question becomes how few stacks cover their territories within one turn's reach. The table above is the cost of a single path, so any route is priced as the sum of its legs.
 
 ## Verification ledger
 
@@ -193,7 +215,7 @@ Per-round dice odds are checked against the published Risk tables (3v2 = 2890/26
 
 ## Open threads
 
-- **Multi-territory campaigns.** One battle is solved; a chain of territories (each conquest leaving 1 behind, feeding the next attack) is the real strategic object and is not yet modelled.
+- **Multi-territory campaigns.** A single linear chain is now solved ([Concentration buys reach](#concentration-buys-reach-not-force)). Still open: branching routes, choosing which territory to take next, and the covering problem of eliminating a scattered player in one turn.
 - ~~**The stop-early decision.** This assumes fighting to the death. The genuine decision problem — when to break off — turns this from a chain into an MDP, the same fixed-policy-vs-decision boundary that makes the [D&D tournament](./dnd-monster-tournament-markov.md) tractable.~~ **Resolved 2026-11-29** → [When to stop attacking](#when-to-stop-attacking--the-battle-as-a-decision). Still open: deriving k from the board (bystander size, turn order) instead of setting it by hand.
 - **Does the linear-law finding generalize?** Any game with a capped engagement frontage should be linear-law. Candidate check across the vault's combat games — and a genuine falsifier for BV's Square-Law framing wherever frontage is capped.
 
