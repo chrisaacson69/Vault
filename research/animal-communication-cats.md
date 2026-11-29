@@ -35,8 +35,11 @@ that: a common generator, not a common finding.
   person present vs. 20 alone (odds of a meow ×16), with gaze alternating person → box → person.
   Alone, they mostly stared at the door. [small, hand-picked sample; authors' own caveat]
   Ankara: cats greeted male owners with more vocalizations (>4 vs. <2 in 100 s). [cause unknown]
-- **A private dialect.** Strangers guess a meow's context at chance; owners do better with their own
-  cat. Each pair builds its own code, so there may be no universal cat dictionary.
+- **A private dialect on a shared base.** Strangers guess a meow's *context* at chance; owners do
+  better with their own cat. But urgency and solicitation read across households: non-owners pick out
+  the begging purr, and urgency ratings agree. Cats share a human receiver, so the dialects share a
+  layer. A universal dictionary is plausible for coarse intent, not for the specific situation
+  ([two layers](./private-codes.md#two-layers-a-shared-base-under-a-private-dialect)).
 - **Learning filtered by relevance** (Chris's emphasis). Kyoto: house cats learned humans' names for
   their housemates without teaching (a mismatched face drew a longer stare). The effect was stronger
   with bigger families and longer residence, and absent in cafes. Saito: a cat habituates to words that

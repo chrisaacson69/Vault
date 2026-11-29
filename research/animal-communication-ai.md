@@ -62,7 +62,8 @@ similarity, which is exactly what Elie's confusion test shows from the other sid
   Cats learn *our* words when the signal is worth learning (Chris's emphasis). House cats pick up
   humans' names for their housemates in small homes, but not in 30+-cat cafes, and they respond more to
   their owner. The meow is aimed at humans (86 vs. 20 meows with vs. without a person) and varies by
-  listener, so there's no universal dictionary. Cat-to-cat talk is mostly facial (276 coded
+  listener. A shared layer (urgency, solicitation) reads across households, while the specific situation
+is a per-household dialect. Cat-to-cat talk is mostly facial (276 coded
   expressions, meanings unknown). **The cat separates signal from noise by how relevant it is, not by
   loudness or repetition.**
 

@@ -9,9 +9,11 @@ title: "Private Codes — Channels and Encoding Between Agents, and Between Cats
 > Chris's tie (2026-11-28): the cat videos claim for cats and owners what the vault already recorded
 > for AI agents. Two parties that interact repeatedly, under pressure to get something done, grow a
 > **private code**: shaped to the receiver, compressed by shared history, and unreadable to outsiders.
-> In Shannon's terms that's a codebook built by use. It explains three things at once: why strangers
-> decode at chance, why the "universal dictionary" target fails, and why prescribing the protocol is
-> the only cheap moment to keep a code readable.
+> In Shannon's terms that's a codebook built by use. **But the code isn't private all the way down**
+> (Chris's correction): every cat's receiver is a human with the same built-in sensitivities, so part of
+> the code is common across households, a shared layer under a private one. The two layers explain why
+> a stranger hears that a cat *wants* something but not *what*, and why prescribing the protocol is the
+> only cheap moment to keep a code readable.
 
 **Links:** [The Substrate Is the Governing Mechanism](./substrate-as-governance.md) (agents evolve a protocol you can't read) · [Cats](./animal-communication-cats.md) (the private meow dialect) · [Animal Communication AI](./animal-communication-ai.md) · [Computation and Information Theory](./computation-and-information.md) (Shannon) · [Building Swarms](../method/swarm-construction-rules.md)
 
@@ -29,10 +31,35 @@ Lewis signaling-game result: shared interest plus repeated play is enough for a 
 That's the honest common core; "cats built a language" and "AIs invented a secret language" are the
 hype versions of the same thing.
 
+## Two layers: a shared base under a private dialect
+Every cat's code is fitted to the *same kind* of receiver, so it can't drift arbitrarily far. Whatever
+plays on human hardware plays on any human's:
+
+| Layer | What it carries | Evidence (as reported) |
+|---|---|---|
+| **Shared**, fitted to the species-level decoder | urgency, solicitation, distress | the begging purr picked out by 50 listeners, non-owners included (McComb); urgency and pleasantness rated consistently across listeners (Nicastro); unhappy meows tend long, low and falling ("not every cat, but many", Meowsic); a pooled model separating 3 coarse situations across 21 cats (~96% in lab, Milan) |
+| **Private**, built per pair | *which* situation, in this household | strangers guess a meow's context at chance; owners do better with their own cat (and only theirs); meows vary most *within* a cat (Russo & Knörnschild) |
+
+So these are **dialects of a shared language, not separate languages.** They're consistent where the
+receiver's biology constrains them, and diverge where only the pair's history does. A stranger reads
+the shared layer ("this cat wants something, urgently") and misses the private one ("…and it's the
+door, not the bowl").
+
+The agents have the same structure. Their protocols drift from a common base (the same pretrained
+model, English), which is why the evolved board messages stayed telegraphic but partly legible rather
+than becoming cipher. Substrate Q3 asks how far a shared base can drift under pressure; the cat case
+suggests the drift is bounded by what the receiver can decode, and goes furthest where the receiver is
+also the one adapting.
+
+**Information-theory form:** a shared prior (the species decoder, or the base model) plus a per-pair
+adaptation on top, the speaker-adaptation picture. The proposed measurement below is exactly the split:
+a pooled decoder recovers the shared layer, an owner-conditioned one adds the private layer, and the gap
+between them measures how private the code is.
+
 ## Information-theory reading
 1. **The codebook is shared state.** A message only carries information relative to the receiver's
-   codebook. The owner holds it; the stranger doesn't. So the same meow is signal to one listener and
-   noise to another. The meow didn't change; the receiver's state did. This is the vault's through-line
+   codebook. The owner holds the private part; the stranger holds only the shared part. So much of the
+   same meow is signal to one listener and noise to another. The meow didn't change; the receiver's state did. This is the vault's through-line
    in a small case: accumulated state is what turns a signal into a checkable message, and the stranger
    is the session-based agent with no state.
 2. **Shared history buys compression.** The more context two parties share, the fewer bits each
@@ -54,8 +81,9 @@ hype versions of the same thing.
    cares about.
 
 ## What follows
-- **For translation:** if the code is pair-specific, the universal-dictionary target is mis-posed.
-  The decoder has to be conditioned on the pair (like speaker adaptation) or grounded in the shared
+- **For translation:** a universal dictionary is available for the **shared layer only**: coarse
+  intents like urgency, solicitation and distress (the pig good/bad and meow-situation classifiers live
+  here). The fine-grained layer needs a decoder conditioned on the pair, or grounded in the shared
   context that grew the code. That's the hub's "sounds matched to moments" argument, from the coding
   side.
 - **For agent governance:** an outsider can only read a grown code by rebuilding the history that
