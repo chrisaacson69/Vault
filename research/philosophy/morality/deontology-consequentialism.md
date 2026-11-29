@@ -8,7 +8,7 @@ title: "Deontology vs. Consequentialism: The False Dichotomy"
 # Deontology vs. Consequentialism: The False Dichotomy
 > They're not competing theories. They're two phases of the same loop.
 
-**Links:** [Morality](./README.md), [Emergence, Convergence, and the Strange Loop](../logic-and-math/emergence-and-convergence.md), [Scope Confusion](./scope-confusion.md), [The Birthmark](../epistemology/the-birthmark.md), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Computation and Information Theory](../../computation-and-information.md), [Business Cycles](../../economics/business-cycles.md)
+**Links:** [Morality](./README.md), [Emergence, Convergence, and the Strange Loop](../logic-and-math/emergence-and-convergence.md), [Scope Confusion](./scope-confusion.md), [The Birthmark](../epistemology/the-birthmark.md), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Computation and Information Theory](../../computation-and-information.md), [Business Cycles](../../economics/business-cycles.md), [Petri Planet (and Slow Planet) — Society Sims](../../gaming/petri-planet-society-sims.md) (toy versions of *running the experiment*: trait bundles on an island for 1,000 years. The consequence function is authored, so they show how a trait responds to a shock, not whether it is good)
 
 ---
 

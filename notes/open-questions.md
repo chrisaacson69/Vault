@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1100 questions on 234 pages — 1015 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1101 questions on 234 pages — 1016 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1114,10 +1114,11 @@ title: "Open Questions Registry"
 - `072334` L191 — The Rubinstein model assumes common knowledge of discount factors. What happens when patience is private information? This connects to the hidden inf…
 - `0b4596` L192 — Can the Nash bargaining framework be integrated into the EPT/relative position model? The surplus from a trade is the combined EPT gain; the split sh…
 
-### [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md)
-- `9ed38b` L62 — Would a side swap on the six earlier maps hold up their close tallies (kingdom 64, communists 58)?
-- `492747` L63 — Does the channel publish its engine or per-run tables? Without them the tallies can't be re-cut (e.g. pop vs land vs survival).
-- `2c9f10` L64 — Is "early cohesion, sudden break" emergent, or a direct readout of the split-rate and plan-failure multipliers? An ablation that equalizes split rate…
+### [Petri Planet (and Slow Planet) — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md)
+- `a02a89` L89 — Would a side swap on the other maps leave their close tallies standing (kingdom 64, communists 58)? Or is the 72/100 specific to the ring island?
+- `16dda0` L90 — Does either channel publish its engine or per-run tables? Without them the tallies can't be re-cut (e.g. pop vs land vs survival).
+- `2c9f10` L91 — Is "early cohesion, sudden break" emergent, or a direct readout of the split-rate and plan-failure multipliers? An ablation that equalizes split rate…
+- `61c4d0` L92 — Absorption vs recovery: is there a fertility rate at which a side with no reserve matches one with a granary? Both channels show the two resilience m…
 
 ### [Pokémon Gen 1 — 170,000 Sampled Battles a Fixed Policy Could Solve Exactly](../research/gaming/pokemon-gen1-1v1-tournament.md)
 - `9f2692` L82 — Does Matt publish the full ranking table

@@ -61,7 +61,7 @@ permalink: /tags/_index/
 - [metaphysics](./metaphysics.md) — 2 files
 - [methodology](./methodology.md) — 26 files
 - [mmc1](./mmc1.md) — 2 files
-- [morality](./morality.md) — 68 files
+- [morality](./morality.md) — 69 files
 - [music](./music.md) — 15 files
 - [natural-law](./natural-law.md) — 15 files
 - [nes](./nes.md) — 23 files
