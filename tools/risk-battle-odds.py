@@ -22,6 +22,7 @@ Usage
   py -3 tools/risk-battle-odds.py 298 300
   py -3 tools/risk-battle-odds.py 298 300 --observed 54
   py -3 tools/risk-battle-odds.py 10 10 --stack     # A given as a STACK size (N-1 attacks)
+  py -3 tools/risk-battle-odds.py --stop 3 1        # optimal stop-early table (V=3, k=1)
   py -3 tools/risk-battle-odds.py --selftest
 
 Output: P(win), the expected/median/modal number of surviving attackers, the
@@ -297,6 +298,53 @@ def report(A, D, observed=None):
 
 
 # --------------------------------------------------------------------------
+# The STOP-EARLY decision — the battle as an MDP instead of a fixed chain.
+#
+# Payoff when the battle ends:   V*[taken] + a_left - k*d_left
+#   V = what the territory itself is worth to you, in armies (card, bonus, denial)
+#   k = what one enemy army destroyed is worth to you, in your own armies.
+#       k = 1 at a two-player table (relative standing is zero-sum);
+#       k < 1 when a bystander pockets the attrition (the N>=3 brake).
+# Each turn the attacker may stop, or roll 1..min(3, a) dice; defender rolls max.
+# 3v2 attrition pays iff k > c = 2387/2797, so c is the exchange rate at which
+# grinding breaks even — below it, only V justifies rolling.
+# --------------------------------------------------------------------------
+
+
+def optimal_policy(V, k):
+    """Return W(a, d) -> (value, action); action in {'stop', 1, 2, 3, 'won', 'lost'}."""
+    from functools import lru_cache
+
+    @lru_cache(maxsize=None)
+    def W(a, d):
+        if d == 0:
+            return (V + a, "won")
+        if a == 0:
+            return (-k * d, "lost")
+        best = (a - k * d, "stop")
+        dd = min(2, d)
+        for ad in range(1, min(3, a) + 1):
+            n = min(ad, dd)
+            ev = sum(q * W(a - al, d - (n - al))[0] for al, q in ROUND[(ad, dd)].items())
+            if ev > best[0] + 1e-12:
+                best = (ev, ad)
+        return best
+    return W
+
+
+def stop_table(V, k, ds=(1, 2, 3, 4, 5, 6, 8, 10, 15, 20), amax=80):
+    """For each defender count d: the largest at-risk a at which stopping is optimal
+    (None = never stop, 'all' = stop at every a < amax, i.e. never attack)."""
+    sys.setrecursionlimit(max(10000, sys.getrecursionlimit()))
+    W = optimal_policy(V, k)
+    out = {}
+    for d in ds:
+        st = [a for a in range(1, amax) if W(a, d)[1] == "stop"]
+        out[d] = None if not st else ("all" if max(st) == amax - 1 else max(st))
+    return out
+
+
+# --------------------------------------------------------------------------
 # Self-test against published Risk dice odds (grounding check, not a rebuild)
 # --------------------------------------------------------------------------
 
@@ -344,6 +392,20 @@ def selftest():
     chk("martingale drift", -mo["mu"] + mo["c"] * (2 - mo["mu"]), 0.0, tol=1e-15)
     chk("loss rates sum to 2", mo["mu"] + mo["d_rate"], 2.0)
 
+    # MDP: a policy that may only "roll max dice" must reproduce the chain exactly
+    # (V=1, k=0 makes the value P(win) + E[survivors]; compare with stopping disabled
+    # by forcing k huge so stopping is never better than fighting to the end).
+    W = optimal_policy(1.0, 1e6)
+    w, l = solve(10, 10)
+    chk("MDP(k=inf) == chain 10v10", W(10, 10)[0],
+        sum(w) + sum(i * w[i] for i in range(len(w))) - 1e6 * sum(i * l[i] for i in range(len(l))),
+        tol=1e-6)
+    # Two-player rule (k=1): stop exactly when the third die is lost, for d >= 4.
+    t = stop_table(0.0, 1.0)
+    chk("k=1 stops at a<=2 for d>=4", float(all(t[d] == 2 for d in t if d >= 4)), 1.0)
+    # Below the attrition constant pure attrition never pays: V=0, k<c -> never attack.
+    chk("V=0, k=0.5 never attacks", float(all(v == "all" for v in stop_table(0.0, 0.5).values())), 1.0)
+
     print("\nSELFTEST", "PASSED" if ok else "FAILED")
     return 0 if ok else 1
 
@@ -358,10 +420,20 @@ def main():
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--reduced", action="store_true",
                     help="also solve with the parity-reduced engine and show what it trims")
+    ap.add_argument("--stop", nargs=2, type=float, metavar=("V", "K"),
+                    help="print the optimal stop-early table: territory worth V armies, "
+                         "an enemy army destroyed worth K of yours")
     args = ap.parse_args()
 
     if args.selftest:
         return selftest()
+    if args.stop:
+        V, K = args.stop
+        print(f"Optimal stopping, V={V} k={K}: largest at-risk a at which you STOP")
+        for d, a in stop_table(V, K).items():
+            print(f"  d={d:<3} " + ("never stop" if a is None else
+                                    "never attack" if a == "all" else f"stop at a<={a}"))
+        return 0
     if args.attackers is None or args.defenders is None:
         ap.error("need ATTACKERS and DEFENDERS (or --selftest)")
 

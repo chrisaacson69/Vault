@@ -9,6 +9,8 @@ discussion: folded-in
 **Source:** [Perfect Play — "The Best Risk Strategy, Tested on 128 Million Games"](../../../raw/videos/2026-10-22%20perfect-play-risk-128m-games.md) — <https://www.youtube.com/watch?v=h5k-Q-zsa94> (8:49, 2026-10-22; auto-captions)
 **Source:** [Board Odds — "Is Australia a Trap? I Played Risk 1 Million Times"](../../../raw/videos/2026-10-20%20board-odds-risk-australia-trap.md) — <https://www.youtube.com/watch?v=z9V-y4LWAjY> (25:25, 2026-10-20; auto-captions)
 
+**Source:** [Tabletop Tested — "10 vs 10 in Risk: Who Wins? I Rolled 259 Million Battles"](../../../raw/videos/2026-11-25%20tabletop-tested-risk-10v10-259m-battles.md) — <https://www.youtube.com/watch?v=UJNmtsNqHwI> (8:14, 2026-11-25; auto-captions). Battle-level only, no strategy bots; see [its section](#tabletop-tested--three-dice-habits-and-where-they-stop).
+
 **Links:** [Simulation channels hub](./README.md), [Risk — The Attrition Constant](../risk-attrition-odds.md), [The Multiplayer Coalition Problem](../multiplayer-coalition-problem.md), [`tools/risk-battle-odds.py`](../../../tools/risk-battle-odds.py)
 
 ---
@@ -88,6 +90,31 @@ Measured against the vault's [Risk — The Attrition Constant](../risk-attrition
 **Where the vault agrees with them:** big borders buy little. Perfect Play's all-to-borders bot scores 24 against 25.7 for none, and Board Odds finds thick borders cost about a point. The attrition page calls matching an escalating border "the most expensive way to stay unprotected."
 
 **Unreconciled:** Perfect Play's best attack ratio is 5:4. The vault's break-even for even battle odds is A/D ≈ 0.85, and its threshold for not falling behind a bystander is 1.853×. The 5:4 rule sits between them, which suggests the bots' tables reward winning fights more than winning the board.
+
+## Tabletop Tested — three dice habits, and where they stop
+
+A dice-level video: single battles plus one chained Australia test, no strategy bots. **Chris:** a Monte Carlo of 259 million battles is unnecessary when the chain is exact, but the habits it lands on are good. Every number it quotes reproduces exactly on [`risk-battle-odds.py`](../../../tools/risk-battle-odds.py) (run 2026-11-29), so the Monte Carlo is sound, just redundant.
+
+| Claim | Video | Exact |
+|---|---|---|
+| Losses per 100 rolls of 3v2 / 2v2 / 3v1 (attacker–defender) | 92–108 / 122–78 / 34–66 | 92.1–107.9 / 122.1–77.9 / 34.0–66.0 |
+| 10 v 10, all ten rolling / a stack of 10 (9 roll) | 57 / 48 | 56.76 / 47.99 |
+| Even stacks of 5 / 12 | 36 / 51 | 35.86 / 50.65 |
+| Stack needed for 90% vs 5 / vs 20 | 11 / 28 | 11 (91.6%) / 28 (90.5%) |
+| Stack of 3 / 4 attacking 2 | 36 / 66 | 36.27 / 65.60 |
+| Stack of 10 v 10, defender always rolls 1 die | 82 | 82.36 |
+| Stack of 11 v 10, stop once down to two dice | 48 vs 57, saves < 1 army | 47.85 vs 56.76, saves 0.76 |
+| Australia, 12 vs door (5+1+1+1) / spread (2×4): takes all | 70 / 61 | 70.29 / 60.83 |
+
+**The habits, against the vault:**
+
+- **Count the army that stays home** and **roll two dice on defence**: both already covered, and both stated in the vault's numbers.
+- **Start with four against two, to get the third die**: correct, and the same fact as the next point.
+- **Stop at two dice.** The video tests only a fixed rule. Solved as a decision on the [attrition page](../risk-attrition-odds.md#when-to-stop-attacking--the-battle-as-a-decision), it is **exactly the optimal two-player policy**. It is not a general rule: once a bystander discounts the armies you destroy below the attrition constant, only the territory's value justifies rolling, and the stop point moves with the defender count.
+- **"Keep your armies together so big attacks keep rolling three dice."** Right about winning a fight, and it needs one correction. Concentration buys **no** attrition efficiency (Risk is [Lanchester-linear](../risk-attrition-odds.md#the-design-result-risk-is-lanchester-linear)). What it buys is lower variance: the spread grows as √D, so at a fixed favourable ratio a bigger battle is a surer win. The video's "bigger battles need a smaller edge" is this variance effect, not a force multiplier.
+- **Door stack or spread: decide what you're saving.** This is the video's best point, and it is new to the vault. Spreading denies the sweep; the bonus is a weakest-link good that only the door protects. Folded into the [garrison section](../risk-attrition-odds.md#interior-garrisons-the-folk-advice-is-half-right-and-the-half-is-2-never-3).
+
+**Where it stops (N ≥ 3).** The video names its own limits (one turn, no cards, no reinforcements, no deals). It never prices a garrison's **mobility**, which is the vault's and Chris's argument against two-deep interiors: armies spread across a dozen territories can't be reassembled with one fortify. So "spread out" is a good answer to *this turn's* sweep and a bad standing posture. Like the other two channels, it never asks who gains from the attrition. At least it shows *why* the one-battle habits are only defaults: each is optimal for k = 1, and a third player is what changes k.
 
 ## Caveats
 

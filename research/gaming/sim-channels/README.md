@@ -19,7 +19,7 @@ discussion: pending
 |---|---|---|
 | Monopoly | Perfect Play, Board Odds | [monopoly.md](./monopoly.md) |
 | Catan | Perfect Play, Board Odds, Forced Win; DandyDrew's reaction to Perfect Play | [catan.md](./catan.md) |
-| Risk | Perfect Play, Board Odds | [risk.md](./risk.md) |
+| Risk | Perfect Play, Board Odds; Tabletop Tested (dice habits) | [risk.md](./risk.md) |
 | Ticket to Ride (+ Minesweeper) | Perfect Play, Board Odds; Perfect Play only | [ticket-to-ride.md](./ticket-to-ride.md) |
 | Checkers, Connect 4, Othello (solved) | Board Odds | [solved-games.md](./solved-games.md) |
 | Battleship, Yahtzee (vs the vault's exact solutions) | Board Odds; Ballpark Figures pages | [exact-solutions.md](./exact-solutions.md) |
