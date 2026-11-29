@@ -7,7 +7,7 @@ permalink: /INDEX/
 # Vault Index
 > Master map of everything in the vault.
 
-**Last updated:** 2026-11-28 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
+**Last updated:** 2026-11-29 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
 
 ## Projects
 - [Batch Resize](./projects/batch-resize/README.md) — CLI image batch resizer (complete)
@@ -279,6 +279,7 @@ permalink: /INDEX/
     - [Board Odds vs Exact Solutions — Battleship and Yahtzee](./research/gaming/sim-channels/exact-solutions.md) — Heatmap shooter within ~1.6 shots of exact greedy, but placement advice is best-response to non-adapting bots; Yahtzee best habit 215.48 vs solver 254.61 — the gap is pacing
     - [Guess Who — Board Odds vs Mark Rober (and Nica's Optimal Strategy)](./research/gaming/sim-channels/guess-who.md) — Board Odds solves it exactly; halving is right but the big edge is position-dependent (name when the opponent is at one; bold narrow bids when behind, Nica 2016); Rober's 96% not reproduced
     - [Clue — Board Odds' Monte Carlo vs the Deduction Videos](./research/gaming/sim-channels/clue.md) — the deduction videos have the stronger inference engine (two-way counts, case-file rules, multi-tag contradiction); only Board Odds measures the race (accusation timing +16 vs note-takers, +0.7 vs experts; seat ≈8 pts); nobody defines perfect play
+  - [Petri Planet — Trait-vs-Trait Island Society Sims](./research/gaming/petri-planet-society-sims.md) — YouTube agent-based society sims (communists vs democrats, kingdom vs republic, anarchists vs total government…), one showcase run + 100-run tallies per video. Pattern: the cohesive side leads early and breaks all at once; the loose side never collapses. Caveat: a side-swap control (east side won 72/100) shows map geography can matter as much as the traits, and the six earlier videos never swapped
   - [Gunboat Diplomacy and Diplodocus](./research/gaming/gunboat-diplomacy-diplodocus.md) — Meta's Gunboat-only AI wins a tournament against expert humans with no language model at all; moves as costly signals; the Denmark disband; the sharpest available confirmation of the planner-LM composite thesis
   - [CaptainMeme vs. 6 Cicero (Press Diplomacy)](./research/gaming/cicero-press-diplomacy-captain-meme.md) — expert human ties Cicero for board top; the human/AI split observations (no grudge, forward-looking pure, intent-appeals fail); the N≥3 self-balancing advantage of forward-looking-pure agents; complement to Diplodocus (LM-on vs LM-off bracketing the composite architecture)
   - MOO1 Theory — [research/gaming/moo1/](./research/gaming/moo1/)

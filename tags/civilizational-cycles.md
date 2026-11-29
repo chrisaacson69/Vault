@@ -23,3 +23,4 @@ permalink: /tags/civilizational-cycles/
 - [The Fiscal Pressure Must Leak Somehow — All of the Above](../notes/fiscal-pressure-must-leak-somehow.md) — Sketch-tier musing.
 - [Plato's Ship of State — Charisma Over Competence](../research/debates/plato-ship-of-state-charisma-ratchet.md) — delegation is the ratchet; charisma-over-competence is how grading fails
 - [Failure as Mandate](../research/philosophy/dynamics/failure-as-mandate.md) — failure becomes the case for more authority when competition and customer grading are both missing
+- [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md) — A YouTube channel that drops 100 people of one "type" and 100 of an opposing type on an island (or two), runs an agent-based society sim for 1,000 years, narrates one run, then…

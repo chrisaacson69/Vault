@@ -85,7 +85,7 @@ The conventional Platonic answer to "happiness vs longevity" is to find the righ
 
 - **What does "dignity in the cycle" mean operationally?** I keep wanting to use the phrase but I'm not sure I can cash it out. Probably: minimize cruelty during decline; preserve seed institutions for the next phase; don't pretend the decline isn't happening.
 - **Can the Aristotelian move be operationalized in policy?** Or is it inherently an attitude rather than a procedure? Maybe: prefer policies that maintain optionality over policies that lock in current preferences. Sunset clauses, federalism, exit rights as the meta-policy.
-- **The "vote yourself into oblivion" pattern** in democracies — is this universal or culture-specific? Greek democracy had it; Roman republic had it; modern Western democracies appear to be having it now. But Singapore's procedural-democratic / managerial blend might not. Worth tracing.
+- **The "vote yourself into oblivion" pattern** in democracies — is this universal or culture-specific? Greek democracy had it; Roman republic had it; modern Western democracies appear to be having it now. But Singapore's procedural-democratic / managerial blend might not. Worth tracing. *Toy specimen, not evidence: [Petri Planet](../research/gaming/petri-planet-society-sims.md), where the sim republic's emergency dictator keeps power in 41 of 96 runs. The mechanism is coded in.*
 - **Adaptability has a cost.** Constant correction is expensive; some stability is genuinely valuable for long-term investment. There's a tradeoff between adaptability and the kind of patience required for capital formation, scientific research, multi-generational projects. Maximizing adaptability isn't itself the answer.
 
 ## Tags

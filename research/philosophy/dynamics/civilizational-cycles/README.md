@@ -9,7 +9,7 @@ permalink: /research/philosophy/dynamics/civilizational-cycles/
 # Civilizational Cycles
 > Thirteen thinkers across three camps describing the same meta-pattern. Applied Trunk 4 at civilizational timescales.
 
-**Links:** [The Four Trunks](../../the-four-trunks.md), [Structural Dynamics](../README.md), [Opposing Forces](../opposing-forces.md), [Economics](../../../economics/README.md), [Legal Theory](../../morality/legal-theory/README.md), [Whatifalthist](../../tangents/whatifalthist.md)
+**Links:** [The Four Trunks](../../the-four-trunks.md), [Structural Dynamics](../README.md), [Opposing Forces](../opposing-forces.md), [Economics](../../../economics/README.md), [Legal Theory](../../morality/legal-theory/README.md), [Whatifalthist](../../tangents/whatifalthist.md), [Petri Planet — Society Sims](../../../gaming/petri-planet-society-sims.md) (toy specimen: cohesive factions lead early and break all at once, but the split rates are coded in)
 
 **Trunk:** Applied [Trunk 4 — Structural Dynamics](../../the-four-trunks.md#trunk-4--structural-dynamics) at civilizational timescales.
 

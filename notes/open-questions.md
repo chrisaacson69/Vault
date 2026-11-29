@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1097 questions on 233 pages — 1012 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1100 questions on 234 pages — 1015 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -134,7 +134,7 @@ title: "Open Questions Registry"
 ### [Convergence Is a Process, Not a Destination](../notes/convergence-as-process.md)
 - `469c9f` L86 — What does "dignity in the cycle" mean operationally?
 - `0a4661` L87 — Can the Aristotelian move be operationalized in policy?
-- `6942a0` L88 — The "vote yourself into oblivion" pattern
+- `a9333a` L88 — The "vote yourself into oblivion" pattern
 - `ae7b05` L89 — Adaptability has a cost.
 
 ### [Left and Right Are Positional, Not Substantive](../notes/left-right-as-positional.md)
@@ -1113,6 +1113,11 @@ title: "Open Questions Registry"
 - `881141` L190 — Does the empirical rejection behavior in ultimatum games (rejecting "unfair" offers) appear in AI agents? If Claude is asked to play the ultimatum ga…
 - `072334` L191 — The Rubinstein model assumes common knowledge of discount factors. What happens when patience is private information? This connects to the hidden inf…
 - `0b4596` L192 — Can the Nash bargaining framework be integrated into the EPT/relative position model? The surplus from a trade is the combined EPT gain; the split sh…
+
+### [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md)
+- `9ed38b` L62 — Would a side swap on the six earlier maps hold up their close tallies (kingdom 64, communists 58)?
+- `492747` L63 — Does the channel publish its engine or per-run tables? Without them the tallies can't be re-cut (e.g. pop vs land vs survival).
+- `2c9f10` L64 — Is "early cohesion, sudden break" emergent, or a direct readout of the split-rate and plan-failure multipliers? An ablation that equalizes split rate…
 
 ### [Pokémon Gen 1 — 170,000 Sampled Battles a Fixed Policy Could Solve Exactly](../research/gaming/pokemon-gen1-1v1-tournament.md)
 - `9f2692` L82 — Does Matt publish the full ranking table
