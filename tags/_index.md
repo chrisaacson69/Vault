@@ -14,7 +14,7 @@ permalink: /tags/_index/
 - [ai](./ai.md) — 67 files
 - [assembly](./assembly.md) — 17 files
 - [atari-2600](./atari-2600.md) — 2 files
-- [audio-processing](./audio-processing.md) — 14 files
+- [audio-processing](./audio-processing.md) — 15 files
 - [battletech](./battletech.md) — 1 file
 - [c](./c.md) — 1 file
 - [career](./career.md) — 8 files
@@ -46,7 +46,7 @@ permalink: /tags/_index/
 - [game-design](./game-design.md) — 11 files
 - [game-theory](./game-theory.md) — 53 files
 - [games](./games.md) — 84 files
-- [grounding](./grounding.md) — 14 files
+- [grounding](./grounding.md) — 15 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
 - [javascript](./javascript.md) — 1 file
@@ -55,14 +55,14 @@ permalink: /tags/_index/
 - [libertarian-law](./libertarian-law.md) — 45 files
 - [llm-limitations](./llm-limitations.md) — 17 files
 - [logic](./logic.md) — 31 files
-- [machine-learning](./machine-learning.md) — 9 files
+- [machine-learning](./machine-learning.md) — 10 files
 - [mathematics](./mathematics.md) — 36 files
 - [meta-musing](./meta-musing.md) — 17 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 26 files
+- [methodology](./methodology.md) — 27 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 69 files
-- [music](./music.md) — 15 files
+- [music](./music.md) — 16 files
 - [natural-law](./natural-law.md) — 15 files
 - [nes](./nes.md) — 23 files
 - [nobunagas-ambition](./nobunagas-ambition.md) — 3 files
@@ -76,11 +76,11 @@ permalink: /tags/_index/
 - [projects](./projects.md) — 3 files
 - [python](./python.md) — 22 files
 - [pytorch](./pytorch.md) — 2 files
-- [religion](./religion.md) — 17 files
+- [religion](./religion.md) — 18 files
 - [reverse-engineering](./reverse-engineering.md) — 51 files
 - [risk](./risk.md) — 6 files
 - [scope-confusion](./scope-confusion.md) — 15 files
-- [simulation](./simulation.md) — 21 files
+- [simulation](./simulation.md) — 22 files
 - [snes](./snes.md) — 13 files
 - [software-engineering](./software-engineering.md) — 10 files
 - [strategy](./strategy.md) — 34 files
@@ -88,4 +88,4 @@ permalink: /tags/_index/
 - [transcription](./transcription.md) — 1 file
 - [utility](./utility.md) — 2 files
 - [workflow](./workflow.md) — 5 files
-- [youtube](./youtube.md) — 16 files
+- [youtube](./youtube.md) — 17 files

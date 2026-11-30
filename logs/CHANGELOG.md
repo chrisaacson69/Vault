@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-11-30
+
+**Ingest: Simulated, *I Deleted Religion From Human History*** (ASR, publish date not retrieved; fetched with `tools/fetch-youtube-transcript.py`, title/channel via oEmbed), as its own page, [I Deleted Religion From Human History](../research/gaming/simulated-deleted-religion.md), not a Petri row. Chris's reason: this is an attack on the model, not on the results. Religion carried knowledge and plausibly let civilization form at all, so it isn't a +/- toggle. The page records the self-refuting ending ("they just redecorated" vs "nobody ever believed" with "the same human nature"), religion modeled as two numbers (budget transfer plus a bad-year survival dial the narrator admits flips the sign), carrier-not-competitor, god of the gaps, *why bury the dead* when burning uses land better, and the shared-framework reading of the 86M civil vs 5.5M interstate war deaths. External claims raised in discussion (Göbekli Tepe, Phillips & Axelrod, Hitler) are flagged as not yet sourced in the vault. Linked from the sim-channels hub and the Petri page; `tag-counts.py` also corrected 4 counts that had drifted.
+
 ## 2026-11-29
 
 **Ingest: Tabletop Tested, *10 vs 10 in Risk: Who Wins? I Rolled 259 Million Battles*** (ASR, published 2026-11-25), folded into [Risk — Perfect Play vs Board Odds](../research/gaming/sim-channels/risk.md) as a third, dice-level source. Every quoted number reproduces exactly on `risk-battle-odds.py`. Chris: the Monte Carlo is unnecessary where the chain is exact, but the habits are good. New on [Risk — The Attrition Constant](../research/gaming/risk-attrition-odds.md): (1) **door stack vs spread**: spreading denies the sweep, but the bonus is a weakest-link good that only the door protects; (2) **the stop-early open thread is resolved** as an MDP (`optimal_policy()` / `--stop V K`, plus three selftest checks). "Stop at two dice" is the exact two-player rule. Below the attrition constant c, only the territory's own value justifies a roll, so c is the exchange rate at which grinding breaks even. Still open: deriving the bystander discount k from the board.

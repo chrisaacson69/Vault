@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1104 questions on 235 pages — 1019 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1106 questions on 236 pages — 1021 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -664,9 +664,9 @@ title: "Open Questions Registry"
 - `130acf` L86 — The film's "figure it out in the middle" — is that a real answer, or just a feel-good dodge?
 
 ### [DJ Blend Tool Test Plan — Retrieve, Fit, Close the Gaps](../research/dj-blend-tool-test-plan.md)
-- `650e43` L204 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
-- `7417fc` L205 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
-- `9cf424` L206 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
+- `650e43` L197 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
+- `7417fc` L198 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
+- `9cf424` L199 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
 
 ### [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
 - `5c9df1` L107 — Once the renderer reads the library's comb grid, do the hand-set firstbeatsample overrides become unnecessary across the Preach set, or does the ear…
@@ -1162,6 +1162,10 @@ title: "Open Questions Registry"
 ### [Ticket to Ride — Perfect Play vs Board Odds (+ Perfect Play's Minesweeper)](../research/gaming/sim-channels/ticket-to-ride.md)
 - `ef86e3` L55 — Does Board Odds' Normal pace its games like real players? It reports no game lengths, and pace is the variable the hoarder result hinges on.
 - `dc2958` L56 — Is Perfect Play's map the USA base map, and does the 2025 box change starting tickets?
+
+### ["I Deleted Religion From Human History" — a Counterfactual That Removes the Cause and Keeps the Effects](../research/gaming/simulated-deleted-religion.md)
+- `ad3093` L41 — Is there a counterfactual design that tests religion at all? Every version that starts from an existing civilization inherits what religion built. On…
+- `1f307a` L42 — Chris's shared-framework claim makes a testable prediction: polity size and the interstate-vs-civil war mix should track how widely a common frame is…
 
 ### [Wordle — Solved for the List, Compressed for the Human](../research/gaming/wordle-solved.md)
 - `0e2a90` L78 — Adversarial Wordle is partly answered.
