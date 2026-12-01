@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-01
+
+**NA1: risk in MIRR was the dice, and the price wall** ([session log](./2026-12-01-na1-walls.md); na1-decompiler ledger #120-#123). The same player on the same boards moved 172-192 of 240 on the dice alone, so #118's r3/r5 gains, and which seeds each won, were noise; the baseline is about 77%. A forked insurance hire costs 1.9 points, and 373 of 379 such hires had no neighbour aiming at us (Chris: *the hire is more deterministic than the testing shows*); with SAFE hires off, risk pricing ties. Chris's "enemy growth is the interest": MIRR's rate runs 66-97% a year against a 4% pace, but neither the pace as the discount nor a lower attack hurdle sped expansion. The census of walls: price stops 59% of one-fief seasons, and behind it the line's keep is its largest part. New tools: `na1sim.dicerace`, `fork`, `walls`, `stepper`; the Season Stepper gained six cases and a pricing panel.
+
 ## 2026-11-30
 
 **Ingest: Simulated, *I Deleted Religion From Human History*** (ASR, publish date not retrieved; fetched with `tools/fetch-youtube-transcript.py`, title/channel via oEmbed), as its own page, [I Deleted Religion From Human History](../research/gaming/simulated-deleted-religion.md), not a Petri row. Chris's reason: this is an attack on the model, not on the results. Religion carried knowledge and plausibly let civilization form at all, so it isn't a +/- toggle. The page records the self-refuting ending ("they just redecorated" vs "nobody ever believed" with "the same human nature"), religion modeled as two numbers (budget transfer plus a bad-year survival dial the narrator admits flips the sign), carrier-not-competitor, god of the gaps, *why bury the dead* when burning uses land better, and the shared-framework reading of the 86M civil vs 5.5M interstate war deaths. External claims raised in discussion (Göbekli Tepe, Phillips & Axelrod, Hitler) are flagged as not yet sourced in the vault. Linked from the sim-channels hub and the Petri page; `tag-counts.py` also corrected 4 counts that had drifted.
