@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-03
+
+**NA1: empty-and-refill, the scoped gate, Assign ahead: all null** ([session log](./2026-12-03-na1-refill.md); na1-decompiler ledger #131). Empty-and-refill has little to act on: in the old-age games the header wall almost never binds. A gate scoped to neighbouring, unhandled fiefs unifies 0.78 years sooner (z −7.9) but wins exactly as many games, and Assign ahead of the strike is null. `dicerace` now refuses `@` settings that long_game overwrites, after one race came out identical to the preset in every game. The preset is still #130 (83.9%).
+
 ## 2026-12-01
 
 **NA1: risk in MIRR was the dice, and the price wall** ([session log](./2026-12-01-na1-walls.md); na1-decompiler ledger #120-#123). The same player on the same boards moved 172-192 of 240 on the dice alone, so #118's r3/r5 gains, and which seeds each won, were noise; the baseline is about 77%. A forked insurance hire costs 1.9 points, and 373 of 379 such hires had no neighbour aiming at us (Chris: *the hire is more deterministic than the testing shows*); with SAFE hires off, risk pricing ties. Chris's "enemy growth is the interest": MIRR's rate runs 66-97% a year against a 4% pace, but neither the pace as the discount nor a lower attack hurdle sped expansion. The census of walls: price stops 59% of one-fief seasons, and behind it the line's keep is its largest part. New tools: `na1sim.dicerace`, `fork`, `walls`, `stepper`; the Season Stepper gained six cases and a pricing panel. Then, stepping through with each command spelled out, Chris found a sim bug: a won defence reset the tax to 30, though the ROM caps only Honganji's. Fixed and checked against the ROM: 736 → 768 of 960. His Summer-rice rule (down to the least rice that keeps the fief SAFE by the AI's aim), with fall-hire, reaches **82%** and is promoted (#124). Then (#125-#130): a hire on a COMING first turn and men before rice in the Fall (83.5%); a logistics ceiling showing that stalled games are held by the striker's keep; and a capital whose output decayed to 0 under seven events and stalled a 13-fief empire for 25 years, fixed by promoting #98's recovery rung (**83.9%**).
