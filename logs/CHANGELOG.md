@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-04
+
+**NA1: the reserves spent, the bribe, and measuring one decision** ([session log](./2026-12-04-na1-measurement.md); na1-decompiler ledger #132). Chris saw the player keep 1 gold and 2 rice it never needed. The ROM agrees, and the change is adopted although the race can't measure it; the preset is now 83.0%. Suruga 7013's early attack failed in the Fall because the harvest gold funds the AI bribe, which takes the strongest unit. A bribe-aware rule fixed that game but lost 15 across the benchmark. Two new tools: `diverge`, where a flipped pair first parts, and `rulefork`, one decision played both ways over many dice. They show flips are mostly draws, since one changed decision re-rolls the game; that the dice can be quieted only from 13% to 9% discordance; and that the bribe rule delays the next attack (about −1.5% per decision). Chris: *we are fighting time.*
+
 ## 2026-12-03
 
 **NA1: empty-and-refill, the scoped gate, Assign ahead: all null** ([session log](./2026-12-03-na1-refill.md); na1-decompiler ledger #131). Empty-and-refill has little to act on: in the old-age games the header wall almost never binds. A gate scoped to neighbouring, unhandled fiefs unifies 0.78 years sooner (z −7.9) but wins exactly as many games, and Assign ahead of the strike is null. `dicerace` now refuses `@` settings that long_game overwrites, after one race came out identical to the preset in every game. The preset is still #130 (83.9%).
