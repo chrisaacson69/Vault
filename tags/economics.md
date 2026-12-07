@@ -128,3 +128,4 @@ permalink: /tags/economics/
 - [What Is Money?](../research/economics/what-is-money.md) — seed: store of value vs medium of exchange; free banking vs Rothbardian
 - [Arthur Laffer Interview — "All I Think About Is Incentives"](../research/debates/laffer-interview-incentives.md) — incentives as the whole of economics; pressed on monopoly, 2008, China and the pre-1913 tariff state
 - [Protection Against the Gradient](../research/philosophy/dynamics/protection-against-the-gradient.md) — Chris's entropy thesis: borders/tariffs/moats/trust as local order against equalizing flows; owners-vs-workers split; last-round reputation problem
+- [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) — when to derive vs. test an effect inside the noise; "no effect" vs. inside the margin of error; flat optima; gains that don't reach the outcome metric

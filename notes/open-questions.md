@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1106 questions on 236 pages — 1021 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1109 questions on 237 pages — 1024 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1292,6 +1292,11 @@ title: "Open Questions Registry"
 - `32cd2c` L412 — Does this subsume or merely neighbor Scope Confusion?
 - `d47254` L414 — Has falsification actually stopped costing anything?
 - `01dca7` L422 — Page size.
+
+### [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md)
+- `5396b3` L94 — The Give split as played: can one fief give twice in a season, or are the two gives in different seasons? If they span the Summer re-seed, the marks…
+- `898f51` L95 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
+- `e4cf54` L96 — Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
 ### [Reading Outcome Statistics — Six Diagnostics](../research/philosophy/epistemology/reading-outcome-statistics.md)
 - `ca0826` L130 — Where does #2 shade into #4?
