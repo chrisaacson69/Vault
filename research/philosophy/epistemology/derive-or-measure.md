@@ -65,14 +65,35 @@ economic gain → income (filtered by the Summer re-seeded marks; loyalty enters
 - **Compute the chain, and test it once.** If every link is derived, the win effect is their product. Then one race checks whether the chain is complete.
 - **A gain that does not convert means the bottleneck is elsewhere.** #132's bribe-aware rule was right about the battle and wrong about **tempo** (Chris: *we are fighting time*). The economy may simply not be the binding constraint on the boards being lost.
 
-## 6. When the math says X and the results keep saying Y
+## 6. Bundle the gains, price the costs
+
+Chris: *minor is still real; 1% here plus 1% there adds up.* It does, and it adds faster than the noise. From #132's own race (−17 of 1,920 at z −1.36), one standard error is about 12.5 games, or 0.65 points, so a single race needs about 1.3 points to show. One +1% change is z≈1.5, invisible. Three bundled are +3% against the same noise, z≈4.6. Testing them one at a time costs k races that cannot resolve anything; testing the bundle costs one race that can.
+
+This breaks the rule of changing one variable at a time, and that is deliberate. Fisher's case for factorial design was that one-at-a-time is the *less* efficient method, and it cannot see interactions at all.
+
+- **Interactions follow from the mechanism.** Two changes interact only if they compete for the same scarce input: the fief's command slot, the same gold, the Summer window, tempo. Draw that map from the formulas and test only the pairs that share an input. If a bundle disappoints, run it once without each piece (k + 1 races, not 2^k).
+- **Free changes vs. priced changes.** A change is mechanism-positive only *net of what it consumes*. A **free** change consumes nothing another action wants (zeroing the reserves). Adopt it on mechanism with a *not worse* check. A **priced** change consumes a slot or tempo. The split Give spends a second command before the same harvest, so it is two gives of a/2 against one give of a **plus the best other use of that slot**. The split bonus has to beat that use.
+- **Test the prices, derive the choices.** The missing number is a **shadow price**: what one more command slot, or one season of tempo, is worth in a given state. Prices are few and choices are combinatorial, so spend the races there: fork *a free extra action vs. none* (`rulefork` already plays one decision both ways). Then every micro-decision is arithmetic: formula gain minus the priced cost of what it consumes. This is the Austrian answer turned into method: prices carry the information so that no one has to test every trade.
+- **The bundle race checks the model, not the pieces.** Run it on a holdout set and compare it to the predicted sum. If it matches, keep deriving. If it falls short, a price is wrong or an interaction is missing, and a fork finds which.
+
+## 7. Why mechanism-positive changes keep measuring negative
+
+Chris: *in theory these should be gains, but empirically they usually have losses; even zeroing the reserves came out negative, and there seems to be no mechanism why.* There is a candidate mechanism, and it is in the benchmark rather than the game:
+
+- **The incumbent is selected on these seeds.** The baseline is what survived many races on the same 1,920 games. Each adoption kept whichever arm scored best, so part of the baseline's score is luck on these particular seeds.
+- **Any change re-rolls the games.** One more gold spent changed 1,808 of the 1,920 games (#132). A truly neutral change therefore gives up the incumbent's luck and regresses toward its true value. On a reused benchmark, **neutral changes are expected to measure slightly negative**, and small real gains get cancelled out.
+- **Co-adaptation is the second candidate.** Rules tuned with the old behaviour present (a threshold that silently assumed the 1-gold buffer) can lose a little when it goes, even if the ROM says the buffer was useless.
+
+This makes a sharp prediction, which is what §8 asks of a repair. **On a fresh holdout seed set, the losses of mechanism-positive changes should shrink toward zero or flip sign.** If they persist on fresh seeds, the benchmark is cleared and the missing variable is in the game (co-adaptation, tempo, an opportunity cost the formula left out). Either outcome is a finding.
+
+## 8. When the math says X and the results keep saying Y
 
 That is the signal that the model is missing something, but only if:
 1. **It beats the noise in aggregate**, even if no single test does. Keep a ledger: 8 of 10 small negatives has about a 5% chance by luck (56/1,024), though the arms are not fully independent.
 2. **It points to a missing variable, not to more volume.** Find it with a fork, not a bigger sample.
 3. **The repair predicts something new** (Lakatos: progressive vs. degenerating). A patch that only explains away the miss is an epicycle.
 
-## 7. Both schools fail at the same joint
+## 9. Both schools fail at the same joint
 
 - **Praxeology** is like the ROM: its deductive core follows from its definitions, so data cannot refute it. Applying it requires extra assumptions about real behaviour, and those are empirical. The fair criticism is not *"they deduce"*; it is the refusal to let a persistent miss count against those extra assumptions. Post-2008 forecasts that QE would produce high consumer-price inflation are the usual case. *"It went into asset prices"* is a repair if it predicts something new, and an epicycle if it does not.
 - **Mainstream empirics** has the mirror-image failure: regressions with no model behind them, forking paths, and nulls reported as *no effect*. The **Lucas critique** is the classic case where theory beat data: the Phillips curve was a real regularity and broke once policy leaned on it, because it left out expectations.
@@ -86,12 +107,16 @@ Neither owns the error. Each fails when one instrument is allowed to overrule th
 3. Pair and fork before adding samples.
 4. Test the model's large, sharp predictions, not each small conclusion.
 5. Measure each link at its own level, and compute the chain to the outcome.
-6. Keep a ledger of discrepancies. Same-signed nulls are evidence.
-7. When a discrepancy is real, look for the missing variable, and accept only repairs that predict something new.
+6. Bundle free, mechanism-positive changes; price the ones that consume a slot or tempo; spend races on the prices, not the choices.
+7. Judge every change on seeds the incumbent was not selected on.
+8. Keep a ledger of discrepancies. Same-signed nulls are evidence.
+9. When a discrepancy is real, look for the missing variable, and accept only repairs that predict something new.
 
 ## Open Questions
 
-- The Give split as played: can one fief give twice in a season, or are the two gives in different seasons? If they span the Summer re-seed, the marks (a Spring gift pays this Fall, a Summer gift pays next Fall) change the objective. Does loyalty cap, and does the shared amount's wealth gain shift the optimum?
+- The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both must land before the Summer banner's snapshot to pay the same Fall. Does loyalty cap, and does the shared amount's wealth gain shift the optimum?
+- What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes be derived instead of raced.
+- Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's selection luck is the mechanism; if no, the missing variable is in the game.
 - Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning can move wins at all.
 - Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
