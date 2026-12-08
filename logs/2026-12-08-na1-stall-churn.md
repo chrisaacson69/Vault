@@ -2,9 +2,9 @@
 status: completed
 created: 2026-12-08
 ---
-# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories (2026-12-08)
+# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3 (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#136**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#137**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -52,6 +52,12 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
 - **The early invasions are disasters.** A disaster hit our fief in the three seasons before the fatal attack in **40 of 55** losses in years 2-3. The matched win had one in the same seasons in only 1 of 55, and the loss itself a year earlier in 2 of 55. Most of these are no-exit: 24 had no turn between the disaster and the attack, and the rest faced 2-4 times our men with little gold.
 - **Old age is the east.** Takeda and Imagawa account for 41 of the 51. They are still one fief at year 10, beside a rival that out-harvests them twice over. Disasters are barely above the wins. A special start is the candidate.
 - **The race reads closer.** `dicerace` now reports the unification year (paired over the games both arms won) and splits the result by start. Both were checked by an independent recomputation. The year measure resolves about a fifth of a year on a full race.
+
+## Then: skill 3 (#137)
+- **We have gotten much better.** The #134 player won **818 of 1,920 at skill 3 (42.6%)**. The #57-#62 era won 0-1 of 340.
+- **No-out losses grow, as Chris expected.** Losses before our first turn rose from 46 to 75. But **two thirds of skill 3's losses are old age** (735).
+- **The lord's life is the deadline.** Wins need 28-40 years. Lords who start at 38-41 (Miyoshi, Takeda, Imagawa) die around game year 30-33, and those starts win only 7-24%. Asai (15) wins 125 of 160.
+- **Skill 3 is the tempo bench.** A change in tempo moves far more games there, and by Chris's theory the gain carries down to skill 2.
 
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
