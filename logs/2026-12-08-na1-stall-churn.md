@@ -2,9 +2,9 @@
 status: completed
 created: 2026-12-08
 ---
-# Session log: NA1, why the stalls: churn, not the cap; the switch point calculated (2026-12-08)
+# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134 and #135**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#136**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -44,6 +44,15 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
   - old age is two boards: starts 15 and 6, 41 of 51.
   - Chris expects a ceiling of 90-92%, so the playable losses are where to look.
 
+## Then: the stories of the losses (#136)
+- **Hojo has no exit.** He starts with 70 men, but Imagawa attacks before our first turn. Either it wins, or Hojo holds with about 34 men left and Uesugi finishes him. Turn order and the neighbours' coins decide it (Chris: *bad coin flips and dogpiles*).
+- **`na1sim.stories`** replays each loss beside a won game on the same start.
+  - Every one of the 258 replays ended as its race row did.
+  - The event labels match the ROM's own event code.
+- **The early invasions are disasters.** A disaster hit our fief in the three seasons before the fatal attack in **40 of 55** losses in years 2-3. The matched win had one in the same seasons in only 1 of 55, and the loss itself a year earlier in 2 of 55. Most of these are no-exit: 24 had no turn between the disaster and the attack, and the rest faced 2-4 times our men with little gold.
+- **Old age is the east.** Takeda and Imagawa account for 41 of the 51. They are still one fief at year 10, beside a rival that out-harvests them twice over. Disasters are barely above the wins. A special start is the candidate.
+- **The race reads closer.** `dicerace` now reports the unification year (paired over the games both arms won) and splits the result by start. Both were checked by an independent recomputation. The year measure resolves about a fifth of a year on a full race.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -52,12 +61,12 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
   - A Send before the striker's turn buys a second hire that year.
   - A Summer Send after the striker has moved waits for the Fall clamp.
-- **The playable losses by board** (#135): start 2's opening, which gets a turn or more before 54 of its 95 year-1 deaths; old age on starts 15 and 6.
+- **A special start for Takeda and Imagawa** (#136): their old age comes from a slow start beside a bigger rival in the east. Hojo and the plague-then-dogpile invasions are no-exit.
 - The netted hole price: COMING's excess over the background only.
 - Plague stays open, at lower priority (Chris).
