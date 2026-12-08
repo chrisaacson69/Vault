@@ -2,9 +2,9 @@
 status: completed
 created: 2026-12-08
 ---
-# Session log: NA1, why the stalls: churn, not the cap (2026-12-08)
+# Session log: NA1, why the stalls: churn, not the cap; the switch point calculated (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134 and #135**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -32,6 +32,18 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
 - **Measure the hypothesis, then follow the census.** Both hypotheses (the cap, then hire logistics) were measured, and neither was the block. The same census showed where the men went: they are hired and spent on prizes that are lost. Chris: *if you are going to attack, play for keeps unless you cannot.*
 - **Net out the background before pricing a hazard.** A rate measured after an action includes what would have happened without it.
 
+## Then: the switch point, calculated (#135)
+- **Chris's idea.** The lookahead should be calculated, not simmed: find the year a fief stops booming and switches to army. The code asked a narrower question. `strike_plan` compares "save now" with "give one season, then save" over 8 seasons. MIRR prices an attack as if it were funded now. Neither has a "boom for years, then hire" plan.
+- **The first calculation looked big.** On each game's own boom curve, the soonest strike came about 2-2.75 years before the actual first conquest.
+- **Measured, it shrank to nothing.** Each constraint cut the gain: upkeep, gold and rice kept apart (Chris's objections), the rice shield and the lone capital's capital line that the attack rule demands, the line's measured drift, and the Summer rice. The calibrated forecast predicts the strike without bias at every horizon, half within ±3 seasons. Its soonest strike is **1567.75 against #134's 1568.0**.
+- **In play, neither version of the rung struck sooner on 60 games.** The player strikes when a neighbour dips (the target at a median 40 men), and the MIRR line stands exactly then. **MIRR was already timing the turnover** (Chris: *yay for theory*). The rung (`expand.SWITCH`) is a measured null, not raced, and is kept off as an instrument.
+- **Where the losses are.** Of 338 losses in 2,880 games:
+  - 83 come before our first turn;
+  - 259 fall in years 1-3;
+  - start 2 alone is a third (114, 95 of them year-1 invasions by four different neighbours);
+  - old age is two boards: starts 15 and 6, 41 of 51.
+  - Chris expects a ceiling of 90-92%, so the playable losses are where to look.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -40,9 +52,12 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
+#135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
   - A Send before the striker's turn buys a second hire that year.
   - A Summer Send after the striker has moved waits for the Fall clamp.
+- **The playable losses by board** (#135): start 2's opening, which gets a turn or more before 54 of its 95 year-1 deaths; old age on starts 15 and 6.
 - The netted hole price: COMING's excess over the background only.
 - Plague stays open, at lower priority (Chris).

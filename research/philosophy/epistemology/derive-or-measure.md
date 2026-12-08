@@ -70,6 +70,7 @@ economic gain → income (filtered by the Summer re-seeded marks; loyalty enters
 
 - **Measure each link where its signal is largest.** Measure a Give by its loyalty and harvest, not by wins. The #121 hire fork shows the pattern: harvest 5-9% behind for 8 years and fewer men from the second year, all clear at the level of the economy, while the game-level total was −1.9 points at z −2.3.
 - **Compute the chain, and test it once.** If every link is derived, the win effect is their product. Then one race checks whether the chain is complete.
+- **Calibrate the derivation before trusting its gain** ([NA1 #135](../../../logs/2026-12-08-na1-stall-churn.md)). A calculated boom-then-hire plan promised the first conquest 2-2.75 years sooner. Each constraint added cut into that gain: upkeep, gold and rice kept apart, the rice shield and capital line the attack rule demands, the measured drift of the line, and the Summer rice. Calibrated, the forecast predicted the strike without bias at every horizon (half within ±3 seasons). Its optimum then fell 1-3 seasons ahead of what the existing rule already did, inside the noise. Measuring each link's prediction error by horizon is what told a real gain from model optimism, and it took no race.
 - **A gain that does not convert means the bottleneck is elsewhere.** #132's bribe-aware rule was right about the battle and wrong about **tempo** (Chris: *we are fighting time*). The economy may simply not be the binding constraint on the boards being lost.
 
 ## 6. Bundle the gains, price the costs
