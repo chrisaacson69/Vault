@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1111 questions on 237 pages — 1026 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1111 questions on 237 pages — 1025 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -32,6 +32,7 @@ title: "Open Questions Registry"
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
 
+- `76c62b` [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) L124 — The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both mus… *(2026-12-07)*
 - `096c65` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L86 — Does pricing a target by what its fall costs its owner (the jump in the owner's army bill), beside its harves… *(2026-11-20)*
 - `b6b318` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L85 — How does a combined attack (several fiefs in one season, or one fief over several years) break a stall agains… *(2026-11-18)*
 - `a11d5d` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L84 — What lets a one-fief player strike before year 10 at skills 2-3? Hire straight to the attack and accept being… *(2026-11-17)*
@@ -1294,11 +1295,10 @@ title: "Open Questions Registry"
 - `01dca7` L422 — Page size.
 
 ### [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md)
-- `76c62b` L117 — The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both must land before the Summer banner's snapsh…
-- `b74d87` L118 — What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes…
-- `98a756` L119 — Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's…
-- `898f51` L120 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
-- `e4cf54` L121 — Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
+- `79f6ef` L125 — What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes…
+- `adefc8` L126 — Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's…
+- `898f51` L127 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
+- `e4cf54` L128 — Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
 ### [Reading Outcome Statistics — Six Diagnostics](../research/philosophy/epistemology/reading-outcome-statistics.md)
 - `ca0826` L130 — Where does #2 shade into #4?

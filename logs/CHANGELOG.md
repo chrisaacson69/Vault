@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-07
+
+**NA1: training was the leak, and the Give calculated** ([session log](./2026-12-07-na1-training-gifts.md); na1-decompiler ledger #133). A new macro timeline (`na1sim.timeline`) shows the old-age losses stalling at about 5 fiefs without the economic lead. The smaller keep, the strike horizon and depot growth are all null. Chris doubted that training turns were worth anything. We trail the enemy's skill in every battle, so a Train buys about 1% of his strength. Never training while the peasants have room gained +68 of 1,920, and +52 of 960 on unseen holdout seeds. Chris then asked to calculate the Give's split rather than race it. The answer is equal pieces over the Gives left before the Summer reset, with the cap's fill amount in closed form; one confirming race gained +28, and +9 on the holdout. **The preset is now 88.0%** (from 83.0%). [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md) §4 gains the played split, and its first open question is resolved.
+
 ## 2026-12-04
 
 **NA1: the reserves spent, the bribe, and measuring one decision** ([session log](./2026-12-04-na1-measurement.md); na1-decompiler ledger #132). Chris saw the player keep 1 gold and 2 rice it never needed. The ROM agrees, and the change is adopted although the race can't measure it; the preset is now 83.0%. Suruga 7013's early attack failed in the Fall because the harvest gold funds the AI bribe, which takes the strongest unit. A bribe-aware rule fixed that game but lost 15 across the benchmark. Two new tools: `diverge`, where a flipped pair first parts, and `rulefork`, one decision played both ways over many dice. They show flips are mostly draws, since one changed decision re-rolls the game; that the dice can be quieted only from 13% to 9% discordance; and that the bribe rule delays the next attack (about −1.5% per decision). Chris: *we are fighting time.*

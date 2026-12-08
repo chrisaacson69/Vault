@@ -10,7 +10,7 @@ title: "Derive or Measure — When the Test Can't See the Effect"
 
 **Links:** [Reading Outcome Statistics](./reading-outcome-statistics.md) (single-number failures; this page is the *method* one level up), [The Weighting Problem](./weighting-problem.md), [LLMs as Praxeological Actors](../../economics/llm-praxeology.md), [Weinstein x Murphy — Gauge Theory Applied to Economics](../../debates/weinstein-murphy-gauge-theory-economics.md), [Karpathy Three-Layer Method](../../karpathy-three-layer-method.md), [Epistemology](./README.md)
 
-**Specimen source:** the NA1 strategy-sim work, [`na1-decompiler`](https://github.com/chrisaacson69/na1-decompiler) (`docs/appendix-formulas.md`, `docs/synthesis-frontier.md`), and the session log [NA1 #132: measuring one decision](../../../logs/2026-12-04-na1-measurement.md). Chris (2026-12-07): *we are too quick to go to the "let's test it" mentality; the economic gains we are finding are real, but there are other factors that mean these gains are not impacting wins.*
+**Specimen source:** the NA1 strategy-sim work, [`na1-decompiler`](https://github.com/chrisaacson69/na1-decompiler) (`docs/appendix-formulas.md`, `docs/synthesis-frontier.md`), and the session logs [NA1 #132: measuring one decision](../../../logs/2026-12-04-na1-measurement.md) and [NA1 #133: training and the Give calculated](../../../logs/2026-12-07-na1-training-gifts.md). Chris (2026-12-07): *we are too quick to go to the "let's test it" mentality; the economic gains we are finding are real, but there are other factors that mean these gains are not impacting wins.*
 
 ## 1. "No effect" usually means "inside the margin of error"
 
@@ -52,6 +52,13 @@ Give-Peasants (ROM `$891D`): `gain = 2·⌊5a ÷ √(⌊(output + loyalty)/2⌋ 
 Two lessons follow, and no race could have given either:
 - **Splitting is worth 10-20%; tuning the split is worth 0-5%.** Near an optimum, a first-order error costs only second-order loss (the envelope theorem), so the curve is flat. Integer flooring turns the top into a **plateau**, where many splits tie exactly.
 - **A test could never find 35/65 against 50/50.** The difference is a few points of loyalty, far below what a game-level race can resolve. The derivation also tells you the question barely matters, which is itself the answer.
+
+**Played (NA1 #133, 2026-12-07).**
+- **Three Gives, not two.** The harvest marks reset at the start of Summer, so a Fall, a Winter and a Spring Give all pay the next Fall. Each Give raises both stats, and the harvest values them as wealth + 0.4 loyalty.
+- **Equal pieces.** The concave gain makes equal pieces best: Fall ⅓, Winter ½ of the rest, Spring all. (6 − skill) cancels out of the split. The stat's rise between Gives moves the optimum only to about 37/54%, worth 0.8%.
+- **The cap binds.** The gain wanted is (cap − stat)/2, so the amount that fills it has a closed form, and more buys nothing. From year 10, a quarter of the budget would buy nothing.
+- **One race, as a check.** Built as one rule and raced once to check it, not to search: +28 of 1,920 (z +2.30) and +9 of 960 on a holdout (z +1.32). Adopted.
+- **Close to a free change.** The slot it consumes was mostly the fallback Train, which the same entry found worth less than a gift in that slot. So in §6's terms the split was close to a free change.
 
 The derivation also has limits the formula alone can't settle. These are listed under Open Questions.
 
@@ -114,9 +121,9 @@ Neither owns the error. Each fails when one instrument is allowed to overrule th
 
 ## Open Questions
 
-- The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both must land before the Summer banner's snapshot to pay the same Fall. Does loyalty cap, and does the shared amount's wealth gain shift the optimum?
-- What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes be derived instead of raced.
-- Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's selection luck is the mechanism; if no, the missing variable is in the game.
+- ~~The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both must land before the Summer banner's snapshot to pay the same Fall. Does loyalty cap, and does the shared amount's wealth gain shift the optimum?~~ **Resolved 2026-12-07** → [§4, Played](#4-derive-the-optimum-and-how-flat-it-is-the-give-split): up to three Gives before the reset, equal pieces (about 37/54% with the stat's rise, worth 0.8%); the cap binds from year 10.
+- What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes be derived instead of raced. *Partial (2026-12-07, NA1 #133):* in the fallback Train's slot, a gift was worth more (+68 of 1,920; holdout +52 of 960).
+- Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's selection luck is the mechanism; if no, the missing variable is in the game. *Partial (2026-12-07, NA1 #133):* the holdout now exists (seeds 8000-8019). #132's preset scored 81.1% there against 83.0% on the benchmark (z about 1.2, unpaired), and both #133 gains held. The reserves have not been rerun there yet.
 - Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning can move wins at all.
 - Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
