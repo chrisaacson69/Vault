@@ -2,9 +2,9 @@
 status: completed
 created: 2026-12-08
 ---
-# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3 (2026-12-08)
+# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#137**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#138**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -59,6 +59,16 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
 - **The lord's life is the deadline.** Wins need 28-40 years. Lords who start at 38-41 (Miyoshi, Takeda, Imagawa) die around game year 30-33, and those starts win only 7-24%. Asai (15) wins 125 of 160.
 - **Skill 3 is the tempo bench.** A change in tempo moves far more games there, and by Chris's theory the gain carries down to skill 2.
 
+## Then: the growth race and the bribe (#138)
+- **At skill 3 the old-age losses are outgrown in the mid-game.** For years 0-10 they grow like the wins. In years 10-25 they expand at half the speed while their largest rival grows to 30% of the map. It shows by year 15.
+- **The battle odds miss the bribe.** The lab's win table uses the men ratio only, so it is overconfident: at skill 2 it predicts 0.93 where we won 0.78. The gap looked like a season effect (Fall). Chris: *combat is season agnostic; harvest brings in gold, so powerful leaders can use all of it for bribes.*
+- **Measured, the gate is the whole story.** The bribe gate is open at the start of 18% of our attacks. Those battles win 41-50%, against 85-90% with it shut. With the gate in the model, Fall's effect vanishes.
+- **The levers, to be priced on the engine.**
+  - Morale past 100 × skill shuts the gate: 530-874 gold or rice at skill 2, about 2,000+ over three turns at skill 3.
+  - Spread formation instead of heavy: six targets still get the heavy 1/99 split, the whole army in the one unit a bribe takes.
+  - Waiting until the AI has spent its harvest gold.
+  - Chris: *there is a price where morale beats men.*
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -67,7 +77,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
