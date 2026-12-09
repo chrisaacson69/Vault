@@ -2,9 +2,9 @@
 status: completed
 created: 2026-12-08
 ---
-# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe (2026-12-08)
+# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#138**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#139**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -68,6 +68,15 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
   - Spread formation instead of heavy: six targets still get the heavy 1/99 split, the whole army in the one unit a bribe takes.
   - Waiting until the AI has spent its harvest gold.
   - Chris: *there is a price where morale beats men.*
+
+## Then: the price lab (#139)
+- **`na1sim.price_lab`** fights each real open-gate attack 40 times on the battle map, five ways at one budget.
+- **Morale shuts the bribe; men hold the prize.**
+  - At skill 2 (393 attacks): as played 0.72; the budget as men 0.87, keeping 160 men in the prize; as morale 0.94, keeping 126.
+  - At skill 3: 0.69 played; 0.90 as men; 0.97 as morale.
+- **The price point Chris asked for.** Small armies should take the bribe and bring men. From about 200 men sent, morale wins, and by 12-17 points at 500+.
+- **Winter** helps at skill 2 (the bigger army is the gain) and barely at skill 3, where the defender still holds about 800 gold.
+- **Spread instead of heavy** is a wash.
 
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
