@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#140**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#141**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -85,6 +85,14 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
   - Training adds nothing against a skill gap of about 90 against 930.
   - **The five collapse to two: morale shuts the gate (the win), men hold the prize (the survivors).**
 
+## Then: the rung split, the gate priced, promoted (#141)
+Chris: *I think we can try 2/3 and then confirm it with the skill-2 race.*
+- **The split.** Under 200 men sent, the rung spends the morale's price on one hire instead; from 200 up, it Gives.
+- **The pricing.** The planner's `attack_mirr` now sees the gate it will meet at the strike, and prices the season's wait and the Gives' cost.
+- **The races.** At skill 3: +16 of 1,920 (z +0.74), the same as the Gives alone. At skill 2: −3 (z −0.38), unified 0.16 years sooner (z −1.43). The holdout: +0 of 960, 0.24 years sooner. Pooled, skill 2 unifies 0.19 years sooner (z −2.02): borderline, and one of many figures looked at.
+- **Promoted** as correct in principle and not shown worse. The new default replays the race rows exactly both ways.
+- **Why so small.** An open gate loses about one battle in four (shut, one in twenty), but few game losses run through it: 125 of the 228 skill-2 losses are year-1 invasions, and at skill 3, 717 of 1,086 are old age.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -93,7 +101,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.

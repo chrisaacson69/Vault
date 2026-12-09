@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-09
+
+**NA1: the gate rung, promoted** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #141). Under 200 men sent, the rung now hires the morale's price instead of Giving it. The planner prices the gate it will meet. Skill 3: +16 of 1,920 (z +0.74); skill 2: −3 (z −0.38), +0 on the holdout, unification 0.19 years sooner pooled (z −2.02, borderline). Not shown worse at either skill, so it is on by default: the preset is 1,692 of 1,920 (88.1%), skill 3 is 43.4%. Few losses run through the gate: year-1 invasions at skill 2, old age at skill 3.
+
 ## 2026-12-08
 
 **NA1: why the stalls: churn, not the cap** ([session log](./2026-12-08-na1-stall-churn.md); na1-decompiler ledger #134). Chris guessed the planner never hires toward a line over the header cap. A read-only census of every border pair (`na1sim.stall`) finds the cap rarely binds: 93% of stalled seasons had a target in reach. Hire logistics are thin too: one buy a year, no Sends in 77% of years, no depots behind a 3-fief front. But an attack line stands in 73.5% of stalled seasons, and men do arrive. They go to churn: 65% of the fiefs lost fall within a season of our conquest, mostly prizes left COMING. The planner priced those as kept a year 76% / 57% of the time; re-measured on the current player, it is 31% / 37%. The new hold table gains +6 of 1,920 and +7 of 960 on the holdout. **The preset is now 88.3%.** Pricing the source's loss after a win (the "hole") is null, and as built it counted the background hazard. Next is Chris's logistics: multi-year hires and timed Sends toward a line that holds. [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md) gains a §8 specimen (a measured price belongs to the player that generated it).
