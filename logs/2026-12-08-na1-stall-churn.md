@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#139**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#140**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -78,6 +78,13 @@ Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md)
 - **Winter** helps at skill 2 (the bigger army is the gain) and barely at skill 3, where the defender still holds about 800 gold.
 - **Spread instead of heavy** is a wash.
 
+## Then: the gate rung and the five levers (#140)
+- **The gate rung** (`expand.GATE`, off) Gives to the men before a big strike into an open bribe gate. At skill 3 it won 834 of 1,920 against 818 (z +0.88), with old age 735 → 721. Positive but within noise; it needs a skill-2 race before any promotion.
+- **The five levers at one budget.** Chris: *I am having a hard time thinking in 4 dimensions, let alone 5.*
+  - Arms are bought through the ROM's own `effect_buy_arms`. They add only 1-4 points: at 6-9 gold a unit the budget buys about 95-178 arms, and each 100 pays only 1-2% of our men.
+  - Training adds nothing against a skill gap of about 90 against 930.
+  - **The five collapse to two: morale shuts the gate (the win), men hold the prize (the survivors).**
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -86,7 +93,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
