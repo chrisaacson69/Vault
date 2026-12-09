@@ -99,7 +99,13 @@ Chris: *test for what the issue is instead of trying good ideas* … *buying dec
 - **The race, skill 3.** The campaign gained +16 of 1,920 (z +0.73); the honest price lost 18 (z −0.83). Both unify about 0.7 years later among the games both arms won. Neither is promoted.
 - **The issue, measured.** The time to the second fief decides the game: +2.54 win points for each year sooner (se 0.24). Whichever arm got there two years or more sooner stayed ahead to unification. *Fell behind and couldn't catch up* is real, and it starts at the second fief. The campaign's +16 is exactly what its 0.3-year gain predicts.
 - **Why it is late where it is late.** It is never the dice. The plan sits in army mode for six Falls while its predicted strike recedes a year each year.
-- **The forecast audit.** The target's line is projected well. Our men fall behind from the second Fall. Part of that is the price of men, rolled each Spring and rising about 7% a year; the rest is open.
+- **The forecast audit.** The target's line is projected well. Our men fall behind from the second Fall. Part of that is the price of men, rolled each Spring and rising about 7% a year.
+- **Where the men go: nowhere.** Chris: *if we are "losing" men, we need to find out.* The striker's men are conserved between Falls, and when the campaign buys, it buys what the plan said. What is lost is the buys.
+  - At the lone capital, 27% of army Falls skip the buy at the rung's morale floor (55).
+  - Recruits arrive at morale 40-59, blended by headcount, so a fief built by buying drifts to about 50. Nothing restores it.
+  - The blocked Falls sit at 50-54, between the floor and the preset's morale guard (50). There the turn gives the year's gold to the peasants or does nothing.
+  - The projection has no morale. Next: the campaign owns its striker's morale.
+- **One striker per empire** is right for now (Chris). Several strikers would be win-more, perhaps only for an aging daimyo.
 
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
@@ -109,7 +115,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#142, pushed: `fc4e5e9` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
