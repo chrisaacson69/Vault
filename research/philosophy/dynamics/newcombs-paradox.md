@@ -12,7 +12,7 @@ title: "Newcomb's Paradox — Pre-commitment, Decision Theory, and Agent Type"
 
 **Source:** [This Paradox Splits Smart People 50/50](https://www.youtube.com/watch?v=Ol18JoeXlVI) — Veritasium (Derek Muller)
 **Transcript:** [newcomb-paradox-transcript.txt](../../../raw/videos/newcomb-paradox-transcript.txt)
-**Links:** [Measurement, Causality, and Free Will](../metaphysics/measurement-causality.md), [The Gödel Governance Problem](./the-godel-governance-problem.md), [Gaming — Game Theory](../../gaming/README.md), [The Nash Bargaining Problem](../../gaming/nash-bargaining-problem.md), [The Multiplayer Coalition Problem](../../gaming/multiplayer-coalition-problem.md), [Morality](../morality/README.md), [Performative Grounding](../morality/performative-grounding-lineage.md), [The SAVE Act and the Suffrage Question](../../debates/save-act-suffrage-hoppian.md), [Legal Theory](../morality/legal-theory/README.md), [D&D Spell Damage Model](../../gaming/dnd-spell-damage-model.md)
+**Links:** [Measurement, Causality, and Free Will](../metaphysics/measurement-causality.md), [The Gödel Governance Problem](./the-godel-governance-problem.md), [Gaming — Game Theory](../../gaming/README.md), [The Nash Bargaining Problem](../../gaming/nash-bargaining-problem.md), [The Multiplayer Coalition Problem](../../gaming/multiplayer-coalition-problem.md), [Morality](../morality/README.md), [Performative Grounding](../morality/performative-grounding-lineage.md), [The SAVE Act and the Suffrage Question](../../debates/save-act-suffrage-hoppian.md), [Legal Theory](../morality/legal-theory/README.md), [D&D Spell Damage Model](../../gaming/dnd-spell-damage-model.md), [Act, Commit, Price, Constrain](./act-commit-price-constrain.md)
 
 ## The Setup
 

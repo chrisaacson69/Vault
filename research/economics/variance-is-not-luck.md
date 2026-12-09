@@ -8,7 +8,7 @@ title: "Variance Is Not Luck"
 # Variance Is Not Luck
 > Variance is everywhere, universal, and neutral. Luck is what happens when an agent engages it. Collapse the two and you get a term that applies to every case — and **a predicate true of everything carries no information about anything.**
 
-**Links:** [Economics](./README.md), [Risk and Entrepreneurship](./risk-and-entrepreneurship.md), [Value and Profit](./value-and-profit.md), [Insurance](./insurance.md), [The Weighting Problem](../philosophy/epistemology/weighting-problem.md), [Reading Outcome Statistics](../philosophy/epistemology/reading-outcome-statistics.md), [The Coconut Island](../debates/coconut-island-and-manufactured-option-space.md)
+**Links:** [Economics](./README.md), [Risk and Entrepreneurship](./risk-and-entrepreneurship.md), [Value and Profit](./value-and-profit.md), [Insurance](./insurance.md), [The Weighting Problem](../philosophy/epistemology/weighting-problem.md), [Reading Outcome Statistics](../philosophy/epistemology/reading-outcome-statistics.md), [The Coconut Island](../debates/coconut-island-and-manufactured-option-space.md), [Act, Commit, Price, Constrain](../philosophy/dynamics/act-commit-price-constrain.md)
 
 **Origin:** the Word War round *"Is It Impossible to Get Rich Without Luck?"* ([review](../debates/wordwar-rich-without-luck-constable-aftermath.md), 2026-08-11) — where the affirmative won the room by inflating "luck" until it meant *"essentially anything that happens,"* and the negative could feel the inflation without ever naming it. This page is the naming.
 

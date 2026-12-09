@@ -8,7 +8,7 @@ title: "Structure vs Adaptability"
 # Structure vs Adaptability
 > Maximum structure (rigid order, total state) and maximum adaptability (anarchy, ancap, no rules) both fail. They fail in opposite ways but at the same point — the elimination of the other pole. "Liberty and justice for all" reveals the tension precisely: the "for all" phrase universalizes both poles simultaneously, which is impossible. Same shape as individual-vs-collective, tradition-vs-progress, universal-vs-particular — all instances of [Opposing Forces](../research/philosophy/dynamics/opposing-forces.md).
 
-**Links:** [Convergence Is a Process, Not a Destination](./convergence-as-process.md), [Opposing Forces](../research/philosophy/dynamics/opposing-forces.md), [Individual vs. Collective](./individual-collective.md), [Directional Truth and the Discrete Trap](./directional-truth-and-the-discrete-trap.md), [The Gödel Governance Problem](../research/philosophy/dynamics/the-godel-governance-problem.md)
+**Links:** [Convergence Is a Process, Not a Destination](./convergence-as-process.md), [Opposing Forces](../research/philosophy/dynamics/opposing-forces.md), [Individual vs. Collective](./individual-collective.md), [Directional Truth and the Discrete Trap](./directional-truth-and-the-discrete-trap.md), [The Gödel Governance Problem](../research/philosophy/dynamics/the-godel-governance-problem.md), [Act, Commit, Price, Constrain](../research/philosophy/dynamics/act-commit-price-constrain.md)
 
 ## The dichotomy
 

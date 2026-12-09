@@ -32,7 +32,7 @@ permalink: /tags/_index/
 - [debates](./debates.md) — 97 files
 - [decompilation](./decompilation.md) — 6 files
 - [defi](./defi.md) — 1 file
-- [economics](./economics.md) — 122 files
+- [economics](./economics.md) — 123 files
 - [education](./education.md) — 3 files
 - [entrepreneurship](./entrepreneurship.md) — 1 file
 - [epistemology](./epistemology.md) — 111 files
@@ -44,7 +44,7 @@ permalink: /tags/_index/
 - [free-will](./free-will.md) — 7 files
 - [game-ai](./game-ai.md) — 34 files
 - [game-design](./game-design.md) — 11 files
-- [game-theory](./game-theory.md) — 53 files
+- [game-theory](./game-theory.md) — 54 files
 - [games](./games.md) — 84 files
 - [grounding](./grounding.md) — 15 files
 - [history](./history.md) — 28 files
@@ -57,7 +57,7 @@ permalink: /tags/_index/
 - [logic](./logic.md) — 31 files
 - [machine-learning](./machine-learning.md) — 10 files
 - [mathematics](./mathematics.md) — 37 files
-- [meta-musing](./meta-musing.md) — 17 files
+- [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
 - [methodology](./methodology.md) — 28 files
 - [mmc1](./mmc1.md) — 2 files
@@ -65,11 +65,11 @@ permalink: /tags/_index/
 - [music](./music.md) — 16 files
 - [natural-law](./natural-law.md) — 15 files
 - [nes](./nes.md) — 23 files
-- [nobunagas-ambition](./nobunagas-ambition.md) — 4 files
+- [nobunagas-ambition](./nobunagas-ambition.md) — 5 files
 - [objectivism](./objectivism.md) — 30 files
 - [opus-4-6](./opus-4-6.md) — 1 file
 - [peikoff](./peikoff.md) — 17 files
-- [philosophy](./philosophy.md) — 219 files
+- [philosophy](./philosophy.md) — 220 files
 - [politics](./politics.md) — 57 files
 - [praxis](./praxis.md) — 3 files
 - [profit](./profit.md) — 1 file
@@ -83,7 +83,7 @@ permalink: /tags/_index/
 - [simulation](./simulation.md) — 23 files
 - [snes](./snes.md) — 13 files
 - [software-engineering](./software-engineering.md) — 10 files
-- [strategy](./strategy.md) — 34 files
+- [strategy](./strategy.md) — 35 files
 - [tools](./tools.md) — 6 files
 - [transcription](./transcription.md) — 1 file
 - [utility](./utility.md) — 2 files

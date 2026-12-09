@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1111 questions on 237 pages — 1025 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1114 questions on 238 pages — 1028 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -136,7 +136,7 @@ title: "Open Questions Registry"
 - `469c9f` L86 — What does "dignity in the cycle" mean operationally?
 - `0a4661` L87 — Can the Aristotelian move be operationalized in policy?
 - `a9333a` L88 — The "vote yourself into oblivion" pattern
-- `ae7b05` L89 — Adaptability has a cost.
+- `fc0f87` L89 — Adaptability has a cost.
 
 ### [Left and Right Are Positional, Not Substantive](../notes/left-right-as-positional.md)
 - `012a4a` L65 — Are there any substantive properties that are stable across the rotation?
@@ -1216,6 +1216,11 @@ title: "Open Questions Registry"
 - `8dcb1e` L218 — Does this collapse into functionalism about everything?
 - `a5703f` L219 — Convergence for non-normative constructions.
 - `3e16df` L220 — Engineered desire (Brave New World).
+
+### [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md)
+- `ee5373` L65 — Is the information-renewal period always the right scope for commitment? NA1 has a clean clock (the harvest). Where information arrives continuously…
+- `1863a2` L66 — Does the four-job split carry over to the life question? The constraint scope there (mortality, health floors) is clear, but there's no MIRR-like pri…
+- `38554d` L67 — When should a scope be re-measured rather than re-planned? #134's stale price suggests re-measuring stored prices on a schedule. What sets the schedu…
 
 ### [Civilizational Cycles](../research/philosophy/dynamics/civilizational-cycles/README.md)
 - `f4abbc` L71 — Is the cycle breakable?
