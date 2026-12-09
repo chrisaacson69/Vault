@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#141**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#142**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -93,6 +93,14 @@ Chris: *I think we can try 2/3 and then confirm it with the skill-2 race.*
 - **Promoted** as correct in principle and not shown worse. The new default replays the race rows exactly both ways.
 - **Why so small.** An open gate loses about one battle in four (shut, one in twenty), but few game losses run through it: 125 of the 228 skill-2 losses are year-1 invasions, and at skill 3, 717 of 1,086 are old age.
 
+## Then: the campaign, and the second fief (#142)
+Chris: *test for what the issue is instead of trying good ideas* … *buying decisions are usually fiscal-year choices.*
+- **The campaign.** The switch point's plan for empires of 1-3 fiefs: planned and committed each Fall, one buy a year. Separately, an honest price for the strike's hires.
+- **The race, skill 3.** The campaign gained +16 of 1,920 (z +0.73); the honest price lost 18 (z −0.83). Both unify about 0.7 years later among the games both arms won. Neither is promoted.
+- **The issue, measured.** The time to the second fief decides the game: +2.54 win points for each year sooner (se 0.24). Whichever arm got there two years or more sooner stayed ahead to unification. *Fell behind and couldn't catch up* is real, and it starts at the second fief. The campaign's +16 is exactly what its 0.3-year gain predicts.
+- **Why it is late where it is late.** It is never the dice. The plan sits in army mode for six Falls while its predicted strike recedes a year each year.
+- **The forecast audit.** The target's line is projected well. Our men fall behind from the second Fall. Part of that is the price of men, rolled each Spring and rising about 7% a year; the rest is open.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -101,7 +109,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#142, pushed: `fc4e5e9` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
