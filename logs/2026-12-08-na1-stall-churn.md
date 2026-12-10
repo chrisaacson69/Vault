@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#145**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#147**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -130,6 +130,31 @@ Chris: *I am concerned about the receding strike lines, this seems to be a probl
 - **Skill 3's battle odds are 14 points high** (99% priced, 85% won). At skill 2 they are calibrated.
 - **Chris's other points.** Morale against men at 2-3 fiefs: the price lab already says men win as often under about 200 sent. A second striker: no case recorded yet, so measure it with the new log.
 
+## Then: fixing the projections (#146, 2026-12-10)
+Chris: *we rely heavily on prediction, so the better we can make this the easier it will be to find improvements.*
+- **The turn against the world.** The prediction log now records each planned fief after its turn as well as before. So the projection's error splits into what we did against the plan and what the world did after. In the boom years our own turns are most of it. The world's part is the harvest the missing economy would have bought.
+- **The boom forecast** (`BOOM_CAL`, off). Playing the ladder's measured shares fixes skill 3's gold forecast (−87 → +25 twenty seasons on) and cuts the recede a re-plan (+3.76 → +2.30 seasons). It over-projects men and changes no decisions: +18 and −9 games, the second fief at the same time.
+- **The receding strikes are retargeting.** When a plan's target falls years late, the fief nearly always struck something else first. Scored on the fief's first strike at any target, near-term plans are on time (median +1 season). The log and the viewer now score plans both ways.
+- **Skill 3's battle odds.** The bribe gate is closed now (open in 51 of 1,744 attacks). The missing term is the defender's morale lead: 0.97 → 0.81 → 0.69 at the usual ratio, where the lab says 0.99. Small garrisons are the worst of it.
+  - Neither the lead counted as men (the melee formula's shape) nor a logistic fits.
+  - A table of the outcomes does, out of sample: 1,554 predicted against 1,535 won, where the lab says 1,676.
+- **No change in play from the right odds** (`PWIN_MORALE`, off: −1 and −6 games). The planner sizes by its line, not its odds; it needs a lever at the strike, morale or men, to use them.
+
+## Then: one game viewer from the race rows (#147, 2026-12-10)
+Chris: *hook the stepper and timeline directly into results and keep them in sync ... they already take up almost 1 GB.* His choices: replay on demand, capture everything with pricing opt-in, one viewer.
+- `na1sim.replay` replays race rows with every recorder on and checks each against its row. Records are cached gzipped, about 43 KB a game, keyed by the row and the code that plays it.
+- The **NA1 Game Viewer** artifact puts the macro timeline over the stepper's seasons, with the predictions and pricing panels. It holds 28 games, both skills, all reproducing their rows.
+
+## Then: the opening, and the order of the fixes (2026-12-10, running)
+Chris, from the viewer's Yamashiro s7006: *a small rice give in Spring that does little when the gold give solves the problem instantly ... could we have gotten loyalty up higher first and done it in one shot?*
+- **The Spring turn is the morale guard (#85).** It gives the rice above the men's count first (here 5, +2 morale) and gold only when there is none, and the Give takes the turn. The 43 gold that fixes morale waits until Summer.
+- **On draw 0** the preset enters Fall 1561 worth 298 (treasury plus the next harvest). The alternatives:
+  - gold to the men, then the tax straight to 55: 438;
+  - 45 gold to the peasants (loyalty 68), then one riot-free jump to 55: 474. This leaves morale under the revolt line for three seasons.
+  - all the Summer rice to the peasants: invaded on four draws of four, since the army starves at the harvest and Fall finds no rice.
+- **The tax.** `pct_op` floors, so small raises cost nothing at the riot line (Chris's free last 2%). A one-shot 20 → 55 is safe only from loyalty 68.
+- **`na1sim.opening`** searches the first six turns on one board over 20 draws, with riots and losses counted. It is running on Yamashiro s7006.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -138,7 +163,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#145, pushed: `5ea6365` (`na1sim.predlog`; the stepper's predictions panel and a new case list). #144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#146-#147, pushed: `a82ae34` (`BOOM_CAL`, off; the turn/world split; `na1sim.replay` and the viewer), `ab898d5` (`PWIN_MORALE`, off; plans scored on the fief's strike; `na1sim.opening`). #145, pushed: `5ea6365` (`na1sim.predlog`; the stepper's predictions panel and a new case list). #144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
