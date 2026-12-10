@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#142**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#143**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -107,6 +107,14 @@ Chris: *test for what the issue is instead of trying good ideas* … *buying dec
   - The projection has no morale. Next: the campaign owns its striker's morale.
 - **One striker per empire** is right for now (Chris). Several strikers would be win-more, perhaps only for an aging daimyo.
 
+## Then: the campaign's morale, and the ladder's balance (#143)
+Chris: *we can give rice to improve morale :) this does slow growth, but prevents revolts.*
+- **The fix works as built.** The campaign keeps its striker over the morale floor, and the lone capital now buys at 91% of its army Falls (73% before).
+- **The lever moves, the wins don't.** The second fief comes 0.83 years sooner at skill 3 (+26 of 1,920, z +1.21). At skill 2 it is −4; the holdout is −7, with unification 0.47 years later (z +2.82). Not promoted.
+- **Where the head start goes:** fresh conquests are taken back. At equal men, they were held at morale 71 against base's 114. Base's fiefs fill to the cap, and the Summer clamp gives the overflow rice to the men. The campaign had been giving its spare rice to the peasants: about 300,000 rice moved from the men to growth.
+- **Both extremes are worse.** All spare rice to the men holds the conquests but slows growth (−23, z −2.37). Keeping it for the clamp starves the peasants (−31, z −3.32). Chris's trade, measured: the ladder already balances the two, and the campaign's turns get neither half right.
+- **Open.** A campaign at skill 3 only (Chris's call), and the campaign's idle turns handed back to the ladder with the War's gold fenced.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -115,7 +123,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
