@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-10
+
+**NA1: the campaign keeps the year, the ladder keeps the present** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #144). Chris: invest in morale when it stops a hire or beats men, and stay mindful of the present. The campaign now keeps only its yearly buy and the morale that buy needs. Its striker's other turns go back to the ladder, with the War's gold hidden from it. The second fief comes 0.78 years sooner and the lead holds to unification: skill 2 +14 of 1,920 (z +1.84), unification 0.59 years sooner (z −5.45); holdout −1, 0.47 years sooner; skill 3 +67 (z +3.28). Promoted: the preset is 88.9% at skill 2 and 46.9% at skill 3.
+
 ## 2026-12-09
 
 **NA1: the campaign's morale, and the ladder's balance** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #143). Following Chris's *we can give rice to improve morale*, the campaign keeps its striker over the morale floor, so the lone capital buys at 91% of its army Falls (73%). The second fief comes 0.83 years sooner at skill 3 (+26, z +1.21), but at skill 2 the holdout unifies 0.47 years later (z +2.82), so it is not promoted. The fresh conquests are lost at morale 71 against base's 114: the campaign gave its spare rice to the peasants, where base's fiefs fill to the cap and the Summer clamp gives the overflow to the men. All spare rice to the men holds the conquests but slows growth (−23); keeping it starves the peasants (−31). The ladder already balances the two.
