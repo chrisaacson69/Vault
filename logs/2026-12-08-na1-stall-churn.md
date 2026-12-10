@@ -4,7 +4,7 @@ created: 2026-12-08
 ---
 # Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
 
-Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#144**; this log is the map.
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#145**; this log is the map.
 
 **Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
 
@@ -122,6 +122,14 @@ Chris: *I don't think the goal is to always keep morale up, but to invest in it 
 - **Why.** The second fief comes 0.78 years sooner, and this time the lead holds to unification (0.56-0.63 years at 8-17 fiefs). The gain is what the exchange rate predicts (+13.7 against +14). Fiefs lost are back at base's level.
 - **Promoted.** The campaign is on by default: the preset is 88.9% at skill 2 and 46.9% at skill 3.
 
+## Then: the predictions against what happened (#145, 2026-12-10)
+Chris: *I am concerned about the receding strike lines, this seems to be a problem with our predictions … a running total of how far off our predictions are from what happened.*
+- **The instrument.** `na1sim.predlog` records each campaign plan and each season's MIRR attack line where the planner makes it, and scores them against the game. The stepper now has a predictions panel: each plan against the fief's actuals, how far re-plans moved the strike, and each strike against its odds. It was republished in place with six games of the #144 player.
+- **The striker's plan is right.** A year on, its men are on the projection and its line is close. At skill 3 the strike is slow because the economy is: the line is a median 231 men away, and the plan correctly says four years.
+- **The boom years are where it misses.** The ladder's boom builds less gold than the projection assumes: −18 a year on, and −86 two years on when the switch is pushed back. That accounts for the recede: +3.76 seasons a re-plan at skill 3.
+- **Skill 3's battle odds are 14 points high** (99% priced, 85% won). At skill 2 they are calibrated.
+- **Chris's other points.** Morale against men at 2-3 fiefs: the price lab already says men win as often under about 200 sent. A second striker: no case recorded yet, so measure it with the new log.
+
 ## Commits
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
@@ -130,7 +138,7 @@ na1-decompiler `main`, pushed: `c21be9a`.
 
 New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
 
-#144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+#145, pushed: `5ea6365` (`na1sim.predlog`; the stepper's predictions panel and a new case list). #144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
 - **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.

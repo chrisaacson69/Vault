@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-10
 
+**NA1: the predictions against what happened** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #145). Chris asked why the strike lines recede. A new prediction log scores each campaign plan and MIRR line against the game, and the stepper now shows it season by season. The striker's own plan tracks its men and line. The miss is in the boom years, which build less gold than the projection assumes (−86 gold two years on when the switch is pushed back), so at skill 3 each re-plan moves the strike almost a year later. Skill 3's battle odds are also priced 14 points too high.
+
 **NA1: the campaign keeps the year, the ladder keeps the present** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #144). Chris: invest in morale when it stops a hire or beats men, and stay mindful of the present. The campaign now keeps only its yearly buy and the morale that buy needs. Its striker's other turns go back to the ladder, with the War's gold hidden from it. The second fief comes 0.78 years sooner and the lead holds to unification: skill 2 +14 of 1,920 (z +1.84), unification 0.59 years sooner (z −5.45); holdout −1, 0.47 years sooner; skill 3 +67 (z +3.28). Promoted: the preset is 88.9% at skill 2 and 46.9% at skill 3.
 
 ## 2026-12-09
