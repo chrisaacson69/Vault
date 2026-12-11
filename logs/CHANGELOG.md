@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-11
+
+**NA1: the opening's rules on every start** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #148-#149). The search on Yamashiro found the order: morale in one Give, the tax before the first harvest, then the peasants. Raced as rules on every start, they move only Yamashiro, the one start under the riot and revolt lines: +54 of 400 at skill 3 and +23 at skill 2 on fresh boards. Promoted. Gifts before the tax reach the second fief sooner but lose year-one invasions with the treasury spent, as #115 found; a version that keeps the hire's reserve is racing.
+
 ## 2026-12-10
 
 **NA1: the opening's order of fixes** (log [2026-12-08](./2026-12-08-na1-stall-churn.md)). Chris spotted the Yamashiro opening fixing morale with 5 rice when the gold would do it at once. The cause is the morale guard, which gives rice first whatever the amount. A new search plays a board's first six turns over 20 draws with riots counted, and is running on that seed.
