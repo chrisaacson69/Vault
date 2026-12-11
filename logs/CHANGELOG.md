@@ -13,7 +13,7 @@ created: 2026-07-20
 
 ## 2026-12-11
 
-**NA1: the opening's rules on every start** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #148-#149). The search on Yamashiro found the order: morale in one Give, the tax before the first harvest, then the peasants. Raced as rules on every start, they move only Yamashiro, the one start under the riot and revolt lines: +54 of 400 at skill 3 and +23 at skill 2 on fresh boards. Promoted. Gifts before the tax reach the second fief sooner but lose year-one invasions with the treasury spent, as #115 found; a version that keeps the hire's reserve is racing.
+**NA1: the opening's rules on every start** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #148-#149). The search on Yamashiro found the order: morale in one Give, the tax before the first harvest, then the peasants. Raced as rules on every start, they move only Yamashiro, the one start under the riot and revolt lines: +54 of 400 at skill 3 and +23 at skill 2 on fresh boards. Promoted. Gifts before the tax reach the second fief sooner but lose year-one invasions with the treasury spent, as #115 found. Keeping the hire's reserve loses the speed as well, because a tax raise drains a percentage of loyalty and wealth: gifts made before the raise lose a third of themselves. The preset's order, raise first and then give, was already the efficient one.
 
 ## 2026-12-10
 
