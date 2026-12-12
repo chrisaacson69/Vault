@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-11
 
+**NA1: the empty depot hires** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #151). An empty depot next to the striker can now hire for it: unification 0.2 years sooner at both skills and 0.35 on fresh boards at skill 2, with no more invasions. Promoted. Rice to the men at the exact cap is null, as Chris expected.
+
 **NA1: a full fief's spare rice** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #150). Chris asked whether the 1-rice Gives to fiefs at their cap would do better as rice to the men. Stopping them costs time (0.26 years to unify at skill 2). Rice to the men on top earns 0.2-0.6 years back, as he predicted, so the fill at the exact cap races next, with an empty depot next to the striker allowed to hire: its morale reads 0, under the floor, and it never hired.
 
 **NA1: the opening's rules on every start** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #148-#149). The search on Yamashiro found the order: morale in one Give, the tax before the first harvest, then the peasants. Raced as rules on every start, they move only Yamashiro, the one start under the riot and revolt lines: +54 of 400 at skill 3 and +23 at skill 2 on fresh boards. Promoted. Gifts before the tax reach the second fief sooner but lose year-one invasions with the treasury spent, as #115 found. Keeping the hire's reserve loses the speed as well, because a tax raise drains a percentage of loyalty and wealth: gifts made before the raise lose a third of themselves. The preset's order, raise first and then give, was already the efficient one.
