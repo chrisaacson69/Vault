@@ -1,0 +1,200 @@
+---
+status: completed
+created: 2026-12-08
+---
+# Session log: NA1, why the stalls: churn, not the cap; the switch point; the loss stories; skill 3; the bribe and its price (2026-12-08)
+
+Continues [training and the Give calculated](./2026-12-07-na1-training-gifts.md) (#133, 88.0%). The numbers are in **`na1-decompiler/docs/synthesis-frontier.md` #134-#149**; this log is the map.
+
+**Links:** [previous session](./2026-12-07-na1-training-gifts.md), [Derive or Measure](../research/philosophy/epistemology/derive-or-measure.md), [changelog](./CHANGELOG.md)
+
+## What happened
+- **Chris's guess: the cap.** *Maybe the predictor sees the goal is past the cap, so it never hires; those need several attacks to bring the goal under it.*
+  - Every attack predictor does drop a target whose line is over the source's header.
+  - A census of every border pair at each season's end (`na1sim.stall`, read-only; all replays reproduce their race rows) says it rarely binds: **93% of stalled seasons in the old-age losses had a target in reach**, 1% a true wall.
+- **Why we can't hire.** Chris: *a solo fief might have to hire over several years; depots can refill gold several times a year; it is a matter of coordinating the hires and sends.*
+  - The front fief short of its line buys once a year, and no gold is Sent to it in 77% of those years.
+  - The stalled empire is 3 fiefs, all front: there are no depots to coordinate.
+  - The predictor is not the block either: an attack line stands in 73.5% of stalled seasons, and men do reach it.
+- **Where the men go: churn.** In the stalls we take 0.53 fiefs a year and lose 0.37.
+  - 65% of the fiefs lost fall within a season of our conquest, three in four to the clan we took them from.
+  - 54% of stall conquests left the prize COMING (the AI aiming at it), and 79% of those fell within a season.
+- **The stale price.** The planner priced a COMING prize as kept a year 76% / 57% of the time (2-4 / 5-8 fiefs), from round 2's games on an older player. Re-measured on 240 games of the current one (4,282 conquests): **31% / 37%**.
+  - The new table (`RISK_ROUND3`): **+6 of 1,920 and +7 of 960 on the holdout**; old-age losses 43 → 37 and 22 → 14.
+  - Promoted. **The preset is now 88.3%** (1,695 of 1,920; holdout 88.2%).
+- **The hole: null.** Chris: *if a frontline fief overextends, it might create a hole and collapse.*
+  - The source fief is lost within a year after a win 9-17% of the time when the prize is left COMING.
+  - Pricing that: +5 of 1,920, −4 of 960, so null.
+  - As built it also counted the background: a border fief that launched nothing is lost within a year 2-3% of the time anyway. It stays off; the netted price is the version to try.
+
+## Takeaways
+- **A measured price belongs to the player that generated it.** The hold table was measured on an older player, and the current one keeps a COMING prize about half as often. Why it changed is not traced. If the cause is the player's later changes to which fights it picks, this is the Lucas critique in miniature. Either way, re-measure the hazard tables with each player generation.
+- **Measure the hypothesis, then follow the census.** Both hypotheses (the cap, then hire logistics) were measured, and neither was the block. The same census showed where the men went: they are hired and spent on prizes that are lost. Chris: *if you are going to attack, play for keeps unless you cannot.*
+- **Net out the background before pricing a hazard.** A rate measured after an action includes what would have happened without it.
+
+## Then: the switch point, calculated (#135)
+- **Chris's idea.** The lookahead should be calculated, not simmed: find the year a fief stops booming and switches to army. The code asked a narrower question. `strike_plan` compares "save now" with "give one season, then save" over 8 seasons. MIRR prices an attack as if it were funded now. Neither has a "boom for years, then hire" plan.
+- **The first calculation looked big.** On each game's own boom curve, the soonest strike came about 2-2.75 years before the actual first conquest.
+- **Measured, it shrank to nothing.** Each constraint cut the gain: upkeep, gold and rice kept apart (Chris's objections), the rice shield and the lone capital's capital line that the attack rule demands, the line's measured drift, and the Summer rice. The calibrated forecast predicts the strike without bias at every horizon, half within ±3 seasons. Its soonest strike is **1567.75 against #134's 1568.0**.
+- **In play, neither version of the rung struck sooner on 60 games.** The player strikes when a neighbour dips (the target at a median 40 men), and the MIRR line stands exactly then. **MIRR was already timing the turnover** (Chris: *yay for theory*). The rung (`expand.SWITCH`) is a measured null, not raced, and is kept off as an instrument.
+- **Where the losses are.** Of 338 losses in 2,880 games:
+  - 83 come before our first turn;
+  - 259 fall in years 1-3;
+  - start 2 alone is a third (114, 95 of them year-1 invasions by four different neighbours);
+  - old age is two boards: starts 15 and 6, 41 of 51.
+  - Chris expects a ceiling of 90-92%, so the playable losses are where to look.
+
+## Then: the stories of the losses (#136)
+- **Hojo has no exit.** He starts with 70 men, but Imagawa attacks before our first turn. Either it wins, or Hojo holds with about 34 men left and Uesugi finishes him. Turn order and the neighbours' coins decide it (Chris: *bad coin flips and dogpiles*).
+- **`na1sim.stories`** replays each loss beside a won game on the same start.
+  - Every one of the 258 replays ended as its race row did.
+  - The event labels match the ROM's own event code.
+- **The early invasions are disasters.** A disaster hit our fief in the three seasons before the fatal attack in **40 of 55** losses in years 2-3. The matched win had one in the same seasons in only 1 of 55, and the loss itself a year earlier in 2 of 55. Most of these are no-exit: 24 had no turn between the disaster and the attack, and the rest faced 2-4 times our men with little gold.
+- **Old age is the east.** Takeda and Imagawa account for 41 of the 51. They are still one fief at year 10, beside a rival that out-harvests them twice over. Disasters are barely above the wins. A special start is the candidate.
+- **The race reads closer.** `dicerace` now reports the unification year (paired over the games both arms won) and splits the result by start. Both were checked by an independent recomputation. The year measure resolves about a fifth of a year on a full race.
+
+## Then: skill 3 (#137)
+- **We have gotten much better.** The #134 player won **818 of 1,920 at skill 3 (42.6%)**. The #57-#62 era won 0-1 of 340.
+- **No-out losses grow, as Chris expected.** Losses before our first turn rose from 46 to 75. But **two thirds of skill 3's losses are old age** (735).
+- **The lord's life is the deadline.** Wins need 28-40 years. Lords who start at 38-41 (Miyoshi, Takeda, Imagawa) die around game year 30-33, and those starts win only 7-24%. Asai (15) wins 125 of 160.
+- **Skill 3 is the tempo bench.** A change in tempo moves far more games there, and by Chris's theory the gain carries down to skill 2.
+
+## Then: the growth race and the bribe (#138)
+- **At skill 3 the old-age losses are outgrown in the mid-game.** For years 0-10 they grow like the wins. In years 10-25 they expand at half the speed while their largest rival grows to 30% of the map. It shows by year 15.
+- **The battle odds miss the bribe.** The lab's win table uses the men ratio only, so it is overconfident: at skill 2 it predicts 0.93 where we won 0.78. The gap looked like a season effect (Fall). Chris: *combat is season agnostic; harvest brings in gold, so powerful leaders can use all of it for bribes.*
+- **Measured, the gate is the whole story.** The bribe gate is open at the start of 18% of our attacks. Those battles win 41-50%, against 85-90% with it shut. With the gate in the model, Fall's effect vanishes.
+- **The levers, to be priced on the engine.**
+  - Morale past 100 × skill shuts the gate: 530-874 gold or rice at skill 2, about 2,000+ over three turns at skill 3.
+  - Spread formation instead of heavy: six targets still get the heavy 1/99 split, the whole army in the one unit a bribe takes.
+  - Waiting until the AI has spent its harvest gold.
+  - Chris: *there is a price where morale beats men.*
+
+## Then: the price lab (#139)
+- **`na1sim.price_lab`** fights each real open-gate attack 40 times on the battle map, five ways at one budget.
+- **Morale shuts the bribe; men hold the prize.**
+  - At skill 2 (393 attacks): as played 0.72; the budget as men 0.87, keeping 160 men in the prize; as morale 0.94, keeping 126.
+  - At skill 3: 0.69 played; 0.90 as men; 0.97 as morale.
+- **The price point Chris asked for.** Small armies should take the bribe and bring men. From about 200 men sent, morale wins, and by 12-17 points at 500+.
+- **Winter** helps at skill 2 (the bigger army is the gain) and barely at skill 3, where the defender still holds about 800 gold.
+- **Spread instead of heavy** is a wash.
+
+## Then: the gate rung and the five levers (#140)
+- **The gate rung** (`expand.GATE`, off) Gives to the men before a big strike into an open bribe gate. At skill 3 it won 834 of 1,920 against 818 (z +0.88), with old age 735 → 721. Positive but within noise; it needs a skill-2 race before any promotion.
+- **The five levers at one budget.** Chris: *I am having a hard time thinking in 4 dimensions, let alone 5.*
+  - Arms are bought through the ROM's own `effect_buy_arms`. They add only 1-4 points: at 6-9 gold a unit the budget buys about 95-178 arms, and each 100 pays only 1-2% of our men.
+  - Training adds nothing against a skill gap of about 90 against 930.
+  - **The five collapse to two: morale shuts the gate (the win), men hold the prize (the survivors).**
+
+## Then: the rung split, the gate priced, promoted (#141)
+Chris: *I think we can try 2/3 and then confirm it with the skill-2 race.*
+- **The split.** Under 200 men sent, the rung spends the morale's price on one hire instead; from 200 up, it Gives.
+- **The pricing.** The planner's `attack_mirr` now sees the gate it will meet at the strike, and prices the season's wait and the Gives' cost.
+- **The races.** At skill 3: +16 of 1,920 (z +0.74), the same as the Gives alone. At skill 2: −3 (z −0.38), unified 0.16 years sooner (z −1.43). The holdout: +0 of 960, 0.24 years sooner. Pooled, skill 2 unifies 0.19 years sooner (z −2.02): borderline, and one of many figures looked at.
+- **Promoted** as correct in principle and not shown worse. The new default replays the race rows exactly both ways.
+- **Why so small.** An open gate loses about one battle in four (shut, one in twenty), but few game losses run through it: 125 of the 228 skill-2 losses are year-1 invasions, and at skill 3, 717 of 1,086 are old age.
+
+## Then: the campaign, and the second fief (#142)
+Chris: *test for what the issue is instead of trying good ideas* … *buying decisions are usually fiscal-year choices.*
+- **The campaign.** The switch point's plan for empires of 1-3 fiefs: planned and committed each Fall, one buy a year. Separately, an honest price for the strike's hires.
+- **The race, skill 3.** The campaign gained +16 of 1,920 (z +0.73); the honest price lost 18 (z −0.83). Both unify about 0.7 years later among the games both arms won. Neither is promoted.
+- **The issue, measured.** The time to the second fief decides the game: +2.54 win points for each year sooner (se 0.24). Whichever arm got there two years or more sooner stayed ahead to unification. *Fell behind and couldn't catch up* is real, and it starts at the second fief. The campaign's +16 is exactly what its 0.3-year gain predicts.
+- **Why it is late where it is late.** It is never the dice. The plan sits in army mode for six Falls while its predicted strike recedes a year each year.
+- **The forecast audit.** The target's line is projected well. Our men fall behind from the second Fall. Part of that is the price of men, rolled each Spring and rising about 7% a year.
+- **Where the men go: nowhere.** Chris: *if we are "losing" men, we need to find out.* The striker's men are conserved between Falls, and when the campaign buys, it buys what the plan said. What is lost is the buys.
+  - At the lone capital, 27% of army Falls skip the buy at the rung's morale floor (55).
+  - Recruits arrive at morale 40-59, blended by headcount, so a fief built by buying drifts to about 50. Nothing restores it.
+  - The blocked Falls sit at 50-54, between the floor and the preset's morale guard (50). There the turn gives the year's gold to the peasants or does nothing.
+  - The projection has no morale. Next: the campaign owns its striker's morale.
+- **One striker per empire** is right for now (Chris). Several strikers would be win-more, perhaps only for an aging daimyo.
+
+## Then: the campaign's morale, and the ladder's balance (#143)
+Chris: *we can give rice to improve morale :) this does slow growth, but prevents revolts.*
+- **The fix works as built.** The campaign keeps its striker over the morale floor, and the lone capital now buys at 91% of its army Falls (73% before).
+- **The lever moves, the wins don't.** The second fief comes 0.83 years sooner at skill 3 (+26 of 1,920, z +1.21). At skill 2 it is −4; the holdout is −7, with unification 0.47 years later (z +2.82). Not promoted.
+- **Where the head start goes:** fresh conquests are taken back. At equal men, they were held at morale 71 against base's 114. Base's fiefs fill to the cap, and the Summer clamp gives the overflow rice to the men. The campaign had been giving its spare rice to the peasants: about 300,000 rice moved from the men to growth.
+- **Both extremes are worse.** All spare rice to the men holds the conquests but slows growth (−23, z −2.37). Keeping it for the clamp starves the peasants (−31, z −3.32). Chris's trade, measured: the ladder already balances the two, and the campaign's turns get neither half right.
+- **Open.** A campaign at skill 3 only (Chris's call), and the campaign's idle turns handed back to the ladder with the War's gold fenced.
+
+## Then: the campaign keeps the year, the ladder keeps the present (#144, 2026-12-10)
+Chris: *I don't think the goal is to always keep morale up, but to invest in it when it is stopping hiring or is more cost effective than more men … we still need to be mindful of the present :)*
+- **The split.** The campaign keeps the year's buy and the morale Give that buy needs. Every other turn of its striker goes back to the ladder (rice keep, the Summer clamp, the gifts), with the War's gold hidden from it for the turn. Morale gets invested where it stops a hire (the campaign) or where it beats men (the gate rung at the strike).
+- **It wins at both skills.** Skill 2: +14 of 1,920 (z +1.84), unification 0.59 years sooner (z −5.45). Holdout: −1, 0.47 years sooner (z −2.70). Skill 3: +67 (z +3.28), with old age 717 → 649.
+- **Why.** The second fief comes 0.78 years sooner, and this time the lead holds to unification (0.56-0.63 years at 8-17 fiefs). The gain is what the exchange rate predicts (+13.7 against +14). Fiefs lost are back at base's level.
+- **Promoted.** The campaign is on by default: the preset is 88.9% at skill 2 and 46.9% at skill 3.
+
+## Then: the predictions against what happened (#145, 2026-12-10)
+Chris: *I am concerned about the receding strike lines, this seems to be a problem with our predictions … a running total of how far off our predictions are from what happened.*
+- **The instrument.** `na1sim.predlog` records each campaign plan and each season's MIRR attack line where the planner makes it, and scores them against the game. The stepper now has a predictions panel: each plan against the fief's actuals, how far re-plans moved the strike, and each strike against its odds. It was republished in place with six games of the #144 player.
+- **The striker's plan is right.** A year on, its men are on the projection and its line is close. At skill 3 the strike is slow because the economy is: the line is a median 231 men away, and the plan correctly says four years.
+- **The boom years are where it misses.** The ladder's boom builds less gold than the projection assumes: −18 a year on, and −86 two years on when the switch is pushed back. That accounts for the recede: +3.76 seasons a re-plan at skill 3.
+- **Skill 3's battle odds are 14 points high** (99% priced, 85% won). At skill 2 they are calibrated.
+- **Chris's other points.** Morale against men at 2-3 fiefs: the price lab already says men win as often under about 200 sent. A second striker: no case recorded yet, so measure it with the new log.
+
+## Then: fixing the projections (#146, 2026-12-10)
+Chris: *we rely heavily on prediction, so the better we can make this the easier it will be to find improvements.*
+- **The turn against the world.** The prediction log now records each planned fief after its turn as well as before. So the projection's error splits into what we did against the plan and what the world did after. In the boom years our own turns are most of it. The world's part is the harvest the missing economy would have bought.
+- **The boom forecast** (`BOOM_CAL`, off). Playing the ladder's measured shares fixes skill 3's gold forecast (−87 → +25 twenty seasons on) and cuts the recede a re-plan (+3.76 → +2.30 seasons). It over-projects men and changes no decisions: +18 and −9 games, the second fief at the same time.
+- **The receding strikes are retargeting.** When a plan's target falls years late, the fief nearly always struck something else first. Scored on the fief's first strike at any target, near-term plans are on time (median +1 season). The log and the viewer now score plans both ways.
+- **Skill 3's battle odds.** The bribe gate is closed now (open in 51 of 1,744 attacks). The missing term is the defender's morale lead: 0.97 → 0.81 → 0.69 at the usual ratio, where the lab says 0.99. Small garrisons are the worst of it.
+  - Neither the lead counted as men (the melee formula's shape) nor a logistic fits.
+  - A table of the outcomes does, out of sample: 1,554 predicted against 1,535 won, where the lab says 1,676.
+- **No change in play from the right odds** (`PWIN_MORALE`, off: −1 and −6 games). The planner sizes by its line, not its odds; it needs a lever at the strike, morale or men, to use them.
+
+## Then: one game viewer from the race rows (#147, 2026-12-10)
+Chris: *hook the stepper and timeline directly into results and keep them in sync ... they already take up almost 1 GB.* His choices: replay on demand, capture everything with pricing opt-in, one viewer.
+- `na1sim.replay` replays race rows with every recorder on and checks each against its row. Records are cached gzipped, about 43 KB a game, keyed by the row and the code that plays it.
+- The **NA1 Game Viewer** artifact puts the macro timeline over the stepper's seasons, with the predictions and pricing panels. It holds 28 games, both skills, all reproducing their rows.
+
+## Then: the opening, and the order of the fixes (#148, 2026-12-10)
+Chris, from the viewer's Yamashiro s7006: *a small rice give in Spring that does little when the gold give solves the problem instantly ... could we have gotten loyalty up higher first and done it in one shot?*
+- **The Spring turn is the morale guard (#85).** It gives the rice above the men's count first (here 5, +2 morale) and gold only when there is none, and the Give takes the turn. The 43 gold that fixes morale waits until Summer.
+- **On draw 0** the preset enters Fall 1561 worth 298 (treasury plus the next harvest). The alternatives:
+  - gold to the men, then the tax straight to 55: 438;
+  - 45 gold to the peasants (loyalty 68), then one riot-free jump to 55: 474. This leaves morale under the revolt line for three seasons.
+  - all the Summer rice to the peasants: invaded on four draws of four, since the army starves at the harvest and Fall finds no rice.
+- **The tax.** `pct_op` floors, so small raises cost nothing at the riot line (Chris's free last 2%). A one-shot 20 → 55 is safe only from loyalty 68.
+- **`na1sim.opening`** searches the first six turns on one board over 20 draws, with riots and losses counted.
+- **The search on Yamashiro s7006** (1,105 plans): morale first, then the tax to 55 before the first harvest, then the peasants. Over 200 full games the best scripted opening wins 142 against the preset's 125 (z +2.16) and unifies about 3 years sooner.
+  - **The revolt kills, the riot does not.** Every jump made after morale was fixed saw one riot in 20 games and lost none. Loyalty first, with morale left at 36 for three seasons, lost 5 of 20.
+  - **Keep some gold in Fall.** Chris's own plan gave all of it to the peasants and lost the draw a Winter attack decided: the planner has no reset button.
+
+## Then: the opening's rules on every start (#149, 2026-12-11)
+Chris: *let's race them and see what pops up ... it is likely it won't affect all of the starts as Yamashiro was special.*
+- **Only Yamashiro moves.** The player's opening stats are fixed by the scenario, and Yamashiro alone starts under the riot and revolt lines (loyalty 38, morale 36).
+  - The pair, morale in one Give and the tax before the first harvest, wins Yamashiro +19 of 160 at skill 3 and +15 at skill 2. The other 11 starts net −3 and −2.
+  - Holdout, on fresh boards: +54 of 400 at skill 3 (z +4.28) and +23 at skill 2 (z +3.26). **Promoted.**
+  - Traced: the preset's 5-rice Give leaves morale at 38. A Spring revolt costs 31 of 52 men, and Yamato takes the fief in Summer. The gold Give reaches 50 on turn 1.
+- **Gifts before the tax reach the second fief sooner and lose games** (−20 at skill 2, z −1.99). The extra losses are year-one invasions of an empty treasury: the gifts spend the gold the threat hire needs, #115's finding again. Gifting through #115's reserve stops those invasions and loses the speed too (−21 at skill 2; the second fief 0.3 years later at skill 3).
+- **Why: the tax drain is a percentage.** A raise of Δ points takes Δ% of loyalty and of wealth (`pct_op`), so a gift made before a 20 → 55 raise loses 35% of itself. Traced on Mikawa: the preset raises first and gives after, reaching wealth 241 by Winter 1562; gifting first reaches 102.
+  - So the preset's split (the largest safe raise, the gifts, then the rest) is the least drain without a riot, and #103 had already measured the one-shot gamble.
+  - Yamashiro is the exception because its loyalty starts under the line: the riot risk is paid either way, so the raise goes first. Chris's own plan for it was the same: tax first, then everything to the peasants.
+
+## Then: a full fief's spare rice (#150, 2026-12-11)
+Chris, on Yamashiro s7006's Spring 1580: two Gives of 1 rice to fiefs already at their cap; *these "extra rice" turns might be best to feed morale.* He expected a small return, a few more men at the next conquest.
+- **The last 1% of growth is not free.** Counting a fief within 1% of its cap as full costs 0.26 years to unify at skill 2 (z +4.3). That switch moves three branches, not just the 1-rice Give, and which one costs the time is not traced.
+- **Rice to the men pays where the fief is full.** On the same cap test it brings unification 0.6 years sooner at skill 3 and 0.2 at skill 2 (both z about −3), as Chris predicted. Netted with the near-cap cost it is a wash against the preset, so the fill at the exact cap is raced next (#151).
+- **The 1587 regression** (Chris: would more morale have held it?). Not by itself: the first wave lost a fight priced at 0.69 and garrisoned Musashi with its survivors, the second wave attacked without a re-check (#80, by design), and the interior had been emptied to feed the striker. The wave plan prices the men a loss costs, not what the fed target does next.
+- **The empty depot** (Chris's one-step depot rule). The rule that has a depot next to the striker hire for it skips any donor under the morale floor, and an empty fief reads morale 0, so empty depots never hired. In the #149 viewer games that was 158 of 718 striker-short seasons.
+
+## Then: the empty depot hires (#151, 2026-12-11)
+- **Letting an empty depot next to the striker hire** brings unification 0.2 years sooner at both skills, with wins flat or up. On fresh boards: 0.35 years sooner at skill 2 (z −4.9), every start sooner, and +15 of 960 at skill 3. Invasions and revolts do not rise. **Promoted.**
+- **Rice to the men at the exact cap is null**, and it rarely fires (204 of 1,920 games changed at skill 2). Chris: it *wins more, and probably quicker*, but too little to see, and *usually ... when the game is already won.*
+- **Not logistics yet.** The hire fires whenever the striker is short, untimed. Chris: *having more men both opens up more options and protects against disaster*, but logistics needs timing and planning. The timed hire and Sends stay the next step.
+
+## Commits
+na1-decompiler `main`, pushed: `c21be9a`.
+- `stall.py` is new: the stall census and its report.
+- `RISK_ROUND3` is on (`risk=3` in the preset).
+- `RISK_HOLE` is off.
+
+New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`.
+
+#150-#151, pushed: `a650874` (`NEAR_CAP` and `MORALE_FILL`, off), `01ba309` (`HIRE_EMPTY`, off), `33cae22` (`HIRE_EMPTY` on by default; the new preset's rows are arm HE in the #141 bases and the new skill-3 holdout `ho3_151.jsonl`). #148-#149, pushed: `79c3ab6` (`na1sim.opening`'s scripted moves), `741df02`, `6211555` (`GUARD_PICK` and `TAX_UNDER_LINE` on by default; `TAX_AFTER_GIFTS` off; the new preset's rows are arm OA in the #141 bases). #146-#147, pushed: `a82ae34` (`BOOM_CAL`, off; the turn/world split; `na1sim.replay` and the viewer), `ab898d5` (`PWIN_MORALE`, off; plans scored on the fief's strike; `na1sim.opening`). #145, pushed: `5ea6365` (`na1sim.predlog`; the stepper's predictions panel and a new case list). #144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
+
+## Open
+- **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
+  - A Send before the striker's turn buys a second hire that year.
+  - A Summer Send after the striker has moved waits for the Fall clamp.
+- **A special start for Takeda and Imagawa** (#136): their old age comes from a slow start beside a bigger rival in the east. Hojo and the plague-then-dogpile invasions are no-exit.
+- The netted hole price: COMING's excess over the background only.
+- Plague stays open, at lower priority (Chris).

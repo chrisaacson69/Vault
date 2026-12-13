@@ -117,3 +117,4 @@ permalink: /tags/epistemology/
 - [LiquidZulu vs Liam Stayton — Open or Closed Objectivism?](../research/debates/lz-stayton-open-closed-objectivism.md) — what fixes the reference of a philosophy's name: its essence, or the corpus its author designated
 - [The Blind Pill (Ruelas vs. AVG)](../research/debates/blind-pill-ruelas-avg.md) — a coiner defending his definition against a clip of himself; a "dilemma" whose two answers get their consequences by stipulation
 - [Chris vs. a Deontologist — "One Should Not Torture Unicorns"](../research/debates/deontologist-unicorn-torture.md) — priors as induction: application by analogy can be overturned; rule certainty does not carry over to application
+- [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) — when to derive vs. test an effect inside the noise; "no effect" vs. inside the margin of error; flat optima; gains that don't reach the outcome metric

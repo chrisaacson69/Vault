@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1107 questions on 236 pages — 1022 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1117 questions on 239 pages — 1031 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -32,6 +32,7 @@ title: "Open Questions Registry"
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
 
+- `76c62b` [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) L127 — The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both mus… *(2026-12-07)*
 - `096c65` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L86 — Does pricing a target by what its fall costs its owner (the jump in the owner's army bill), beside its harves… *(2026-11-20)*
 - `b6b318` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L85 — How does a combined attack (several fiefs in one season, or one fief over several years) break a stall agains… *(2026-11-18)*
 - `a11d5d` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L84 — What lets a one-fief player strike before year 10 at skills 2-3? Hire straight to the attack and accept being… *(2026-11-17)*
@@ -135,7 +136,7 @@ title: "Open Questions Registry"
 - `469c9f` L86 — What does "dignity in the cycle" mean operationally?
 - `0a4661` L87 — Can the Aristotelian move be operationalized in policy?
 - `a9333a` L88 — The "vote yourself into oblivion" pattern
-- `ae7b05` L89 — Adaptability has a cost.
+- `fc0f87` L89 — Adaptability has a cost.
 
 ### [Left and Right Are Positional, Not Substantive](../notes/left-right-as-positional.md)
 - `012a4a` L65 — Are there any substantive properties that are stable across the rotation?
@@ -1163,6 +1164,10 @@ title: "Open Questions Registry"
 - `ef86e3` L55 — Does Board Odds' Normal pace its games like real players? It reports no game lengths, and pace is the variable the hoarder result hinges on.
 - `dc2958` L56 — Is Perfect Play's map the USA base map, and does the 2025 box change starting tickets?
 
+### ["I Deleted Religion From Human History" — a Counterfactual That Removes the Cause and Keeps the Effects](../research/gaming/simulated-deleted-religion.md)
+- `ad3093` L41 — Is there a counterfactual design that tests religion at all? Every version that starts from an existing civilization inherits what religion built. On…
+- `1f307a` L42 — Chris's shared-framework claim makes a testable prediction: polity size and the interstate-vs-civil war mix should track how widely a common frame is…
+
 ### [Wordle — Solved for the List, Compressed for the Human](../research/gaming/wordle-solved.md)
 - `0e2a90` L78 — Adversarial Wordle is partly answered.
 - `2f9c5a` L79 — Does LEDGE PAWNS ROCKY THUMB survive the NYT list edits?
@@ -1216,6 +1221,11 @@ title: "Open Questions Registry"
 - `8dcb1e` L218 — Does this collapse into functionalism about everything?
 - `a5703f` L219 — Convergence for non-normative constructions.
 - `3e16df` L220 — Engineered desire (Brave New World).
+
+### [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md)
+- `ee5373` L65 — Is the information-renewal period always the right scope for commitment? NA1 has a clean clock (the harvest). Where information arrives continuously…
+- `1863a2` L66 — Does the four-job split carry over to the life question? The constraint scope there (mortality, health floors) is clear, but there's no MIRR-like pri…
+- `38554d` L67 — When should a scope be re-measured rather than re-planned? #134's stale price suggests re-measuring stored prices on a schedule. What sets the schedu…
 
 ### [Civilizational Cycles](../research/philosophy/dynamics/civilizational-cycles/README.md)
 - `f4abbc` L71 — Is the cycle breakable?
@@ -1293,6 +1303,12 @@ title: "Open Questions Registry"
 - `32cd2c` L412 — Does this subsume or merely neighbor Scope Confusion?
 - `d47254` L414 — Has falsification actually stopped costing anything?
 - `01dca7` L422 — Page size.
+
+### [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md)
+- `79f6ef` L128 — What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes…
+- `adefc8` L129 — Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's…
+- `09bf3f` L130 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
+- `e4cf54` L131 — Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
 ### [Reading Outcome Statistics — Six Diagnostics](../research/philosophy/epistemology/reading-outcome-statistics.md)
 - `ca0826` L130 — Where does #2 shade into #4?
