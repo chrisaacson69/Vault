@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1104 questions on 235 pages — 1019 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1107 questions on 236 pages — 1022 open, 76 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1192,6 +1192,11 @@ title: "Open Questions Registry"
 - `df6ac2` L145 — Regulatory and liability implications.
 - `7b1422` L146 — The self-modifying agent.
 - `eed2cd` L147 — Timeline.
+
+### [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md)
+- `07d5c2` L61 — Do the model signatures survive a sandbox without human-shaped affordances (no punch tool, no death meter)? If Claude still never votes no and Grok s…
+- `4c941e` L62 — Does the mixed-world dampening hold across seeds, or was it one lucky composition?
+- `3ce48a` L63 — Is the opacity drift real compression (agents more efficient with each other) or degradation? A held-out task that needs the jargon would tell them a…
 
 ### [The LLM Grounding Problem](../research/llm-grounding-problem.md)
 - `0ddce9` L143 — What's the minimum set of hard-coded constraints an agent team needs to prevent the "talked out of reality" failure?
