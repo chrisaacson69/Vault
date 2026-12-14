@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-14
 
+**NA1: just-in-time War gold** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #153). Spending the War's gold on men until the last buy delays the second fief by 0.32 years. Most first strikes go before the planned line, the moment the target is beatable, and the War command can send only as many men as there is gold. Stopping the ladder's strike hires in the campaign's boom years is neutral.
+
 **NA1: the striker's wait** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #152). A census of every gap between conquests at skill 3. Half the seasons are a shortfall too big for one treasury of hire gold, mostly because the striker's treasury is low while the rest of the empire holds the gold. Early hires before the first strike pay 30% of their cost again in upkeep, and the hire price climbs 0.35 gold a man every year.
 
 ## 2026-12-11
