@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1114 questions on 238 pages — 1028 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1117 questions on 239 pages — 1031 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -665,9 +665,9 @@ title: "Open Questions Registry"
 - `130acf` L86 — The film's "figure it out in the middle" — is that a real answer, or just a feel-good dodge?
 
 ### [DJ Blend Tool Test Plan — Retrieve, Fit, Close the Gaps](../research/dj-blend-tool-test-plan.md)
-- `650e43` L197 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
-- `7417fc` L198 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
-- `9cf424` L199 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
+- `650e43` L204 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
+- `7417fc` L205 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
+- `9cf424` L206 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
 
 ### [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
 - `5c9df1` L107 — Once the renderer reads the library's comb grid, do the hand-set firstbeatsample overrides become unnecessary across the Preach set, or does the ear…
@@ -1197,6 +1197,11 @@ title: "Open Questions Registry"
 - `df6ac2` L145 — Regulatory and liability implications.
 - `7b1422` L146 — The self-modifying agent.
 - `eed2cd` L147 — Timeline.
+
+### [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md)
+- `07d5c2` L61 — Do the model signatures survive a sandbox without human-shaped affordances (no punch tool, no death meter)? If Claude still never votes no and Grok s…
+- `4c941e` L62 — Does the mixed-world dampening hold across seeds, or was it one lucky composition?
+- `3ce48a` L63 — Is the opacity drift real compression (agents more efficient with each other) or degradation? A held-out task that needs the jargon would tell them a…
 
 ### [The LLM Grounding Problem](../research/llm-grounding-problem.md)
 - `0ddce9` L143 — What's the minimum set of hard-coded constraints an agent team needs to prevent the "talked out of reality" failure?

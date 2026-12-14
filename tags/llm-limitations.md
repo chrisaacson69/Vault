@@ -24,3 +24,4 @@ permalink: /tags/llm-limitations/
 - [Oracles Are Objective Functions](../research/oracles-as-objective-functions.md) — greedy left-to-right decoding is hill-climbing with no restart, so self-sycophancy is a local minimum — and more samples or more agents is the *same landscape*, which is why headcount cannot substitute for altitude
 - [Eyes and Ears for LLMs — the Audio Translator](../research/eyes-and-ears-for-llms.md) — VLM "distance judging" is partly illusion — semantic content strong, metric/spatial weak; native-audio LLMs are secretly speech models
 - [Animal Communication AI — Pattern Is Cheap, Meaning Needs an Oracle](../research/animal-communication-ai.md) — DolphinGemma predicts the next sound like a chatbot; generated whale codas are fluent and unreadable
+- [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
