@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-14
+
+**NA1: the striker's wait** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #152). A census of every gap between conquests at skill 3. Half the seasons are a shortfall too big for one treasury of hire gold, mostly because the striker's treasury is low while the rest of the empire holds the gold. Early hires before the first strike pay 30% of their cost again in upkeep, and the hire price climbs 0.35 gold a man every year.
+
 ## 2026-12-11
 
 **NA1: the empty depot hires** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #151). An empty depot next to the striker can now hire for it: unification 0.2 years sooner at both skills and 0.35 on fresh boards at skill 2, with no more invasions. Promoted. Rice to the men at the exact cap is null, as Chris expected.
