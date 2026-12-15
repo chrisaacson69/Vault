@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-15
+
+**NA1: the economy is the harvest** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #156; [NA1 Turn Economy](../research/gaming/na1-turn-economy.md)). The game viewer gained a board on the cartridge's own map, and Chris's reading of it showed the Economic Index misreads the sim. The harvest replaces it, and the skill-3 bench was rerun. Our fiefs out-harvest the AI's about twice from year 5, so "the economy is the wall at skill 3" (#59) does not hold. The board's harvest share predicts the win better than fiefs held. Chris's winning position holds and loses only to the lord's age. Two of the Turn Economy page's open questions are resolved.
+
 ## 2026-12-14
 
 **NA1: strike odds** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #155). Capitals need 3.5 times their men to win reliably, and a lord's last fief keeps half the survivors. Waiting for those odds delays the second fief by a quarter year and loses games to old age. Not promoted.

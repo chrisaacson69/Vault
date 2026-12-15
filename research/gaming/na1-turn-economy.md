@@ -19,6 +19,8 @@ Chris's index for a clan: **E = Σ over owned fiefs of ∛(town × output × wea
 
 **Theorem (Chris, 2026-05-22).** A player is in a *winning position* once **E(self) > Σ E(all others)**: no alliance of the rest can out-compound the leader, so the outcome is decided by execution, not contention. Observed, Fall 1597 (Tokugawa playthrough): Tokugawa 10,009 against Oda 3,971 + "Uewa" 885 (as recorded) + Hojo 676 = 5,532, a ratio of 1.81 — over the threshold. Analogues: a dominant market position, a winning coalition, a material-won chess endgame.
 
+**In the checked sim, E is the harvest, and the theorem holds** (2026-12-15, [`synthesis-frontier` #156](https://github.com/chrisaacson69/na1-decompiler/blob/main/docs/synthesis-frontier.md)). The index misreads a sim player who takes the peasant shortcut: town and output stay at their start, and a battle razes town to 0. With E as each fief's harvest (gold + rice), 1,307 of 1,920 skill-3 games passed half the board's harvest. 921 of them won, and 384 of the 386 that lost lost to the lord's age. Unification came a median 10 years after passing it, so the threshold is an endgame entry with a deadline: won 0.99 if passed by age 40, 0.70 at 55, 0.32 at 60.
+
 ## Boom vs rush, and the hurdle rate
 | Vector | Index | Time scale |
 |---|---|---|
@@ -32,8 +34,8 @@ The winning line was **boom with minimum viable defense**: Mikawa held, the rear
 The two scenarios encode two unification scopes: the 17-fief map is central Honshu around Kyoto (what Oda achieved before Honnō-ji, 1582); the 50-fief map adds the periphery Oda never reached (Mōri, Ryūzōji, Kyushu) — Hideyoshi's and Tokugawa's project. The boom line is Tokugawa's: patient development while neighbours exhausted each other, then a territorial advantage no rival could match by Sekigahara. The rush line is Oda's. That a game built in 1986 reproduces this ordering is part of why NA1 earns its [crucible](./nobunaga-crucible.md).
 
 ## Open Questions
-- Does the theorem hold under the AI's actual behaviour (it attacks only its weakest neighbour; [Hollow Opponent](./hollow-opponent-perceived-depth.md)), or only against rational coalitions? A sim run (na1sim) could test the threshold directly.
-- Is ∛(town·output·wealth) the right index? It omits rice and dams, which drive the rice harvest (output × dams); an index fitted to the harvest formula might predict better.
+- ~~Does the theorem hold under the AI's actual behaviour (it attacks only its weakest neighbour; [Hollow Opponent](./hollow-opponent-perceived-depth.md)), or only against rational coalitions? A sim run (na1sim) could test the threshold directly.~~ **Resolved 2026-12-15** → against the ROM's AI it holds, with E as the harvest: past the threshold only the clock loses ([#156](https://github.com/chrisaacson69/na1-decompiler/blob/main/docs/synthesis-frontier.md)).
+- ~~Is ∛(town·output·wealth) the right index? It omits rice and dams, which drive the rice harvest (output × dams); an index fitted to the harvest formula might predict better.~~ **Resolved 2026-12-15** → no: the harvest itself is the index. The board's harvest share predicts the win better than fiefs held on unseen seeds (Brier 0.147 against 0.154), and our fiefs out-harvest the AI's about twice from year 5 where the cube root had us at 0.6-0.7 ([#156](https://github.com/chrisaacson69/na1-decompiler/blob/main/docs/synthesis-frontier.md)).
   **Evidence, 2026-11-04:** Chris's peasant shortcut beats balance. Leaving town and output alone and giving gold and rice to the peasants reached about 3.5 times the June rotation's income by year 10 in the checked sim, because wealth feeds both harvests and the gift costs no other stat. The index scores that fief poorly, so it measures balance, not income ([`synthesis-frontier` #36](https://github.com/chrisaacson69/na1-decompiler/blob/main/docs/synthesis-frontier.md)).
 - The CAGR is from one playthrough; its spread across starts and cap rolls is unmeasured.
 
