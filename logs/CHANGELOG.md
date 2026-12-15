@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-14
 
+**NA1: strike odds** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #155). Capitals need 3.5 times their men to win reliably, and a lord's last fief keeps half the survivors. Waiting for those odds delays the second fief by a quarter year and loses games to old age. Not promoted.
+
 **NA1: misfires are planning** (ledger #154). Strikes priced at 99% win 90%. Half the losses are strikes sent at exactly the planned army while more men were available. The predicted strike season is biased by how far ahead it is, and scattered by 4-10 seasons.
 
 **NA1: just-in-time War gold** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #153). Spending the War's gold on men until the last buy delays the second fief by 0.32 years. Most first strikes go before the planned line, the moment the target is beatable, and the War command can send only as many men as there is gold. Stopping the ladder's strike hires in the campaign's boom years is neutral.
