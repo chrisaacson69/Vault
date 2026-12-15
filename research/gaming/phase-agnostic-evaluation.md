@@ -1,0 +1,61 @@
+---
+status: active
+created: 2026-12-15
+published: true
+layout: layouts/page.njk
+title: "The Phase-Agnostic Engine — One Evaluation Across Every Time Scale"
+---
+# The Phase-Agnostic Engine — One Evaluation Across Every Time Scale
+> A chess engine does not split the game into opening, middlegame and endgame, yet it balances the present against the future at every move. It does this by computing phase *from the position* as a continuous weight, and by pricing the future in present-tense features of one currency. Applied to NA1, the phases the sim keeps finding (the second fief, the 50% threshold, the 9-fief cycle) become checks on a single evaluation rather than modes to program. The open question is the currency: Chris's observation that the economy was bought at the expense of conquest, with the clock real, points to **time**.
+
+**Links:** [Board-Game Simulation Channels](./sim-channels/README.md#thesis--chess-not-chutes-and-ladders) (the thesis this extends: chess, not chutes and ladders) · [The Multiplayer Coalition Problem](./multiplayer-coalition-problem.md#phase-decomposition--a-tractable-approximation) (the phase-decomposition proposal this revises) · [NA1 Turn Economy](./na1-turn-economy.md) (the winning position, the harvest as the economy) · [The MIRR 4X Framework](./mirr-4x-framework.md) (one rate across time) · [Randomness as Termination (N≥3)](./n3-termination-and-randomization.md) · [The Margin Sets the Intelligence](./margin-sets-player-intelligence.md) · [Act, Commit, Price, Constrain](../philosophy/dynamics/act-commit-price-constrain.md) (the time scopes: one currency across them, not one plan)
+**Grounding:** chess technique from the Chess Programming Wiki ([Tapered Eval](https://www.chessprogramming.org/Tapered_Eval)) and [Wikipedia: Quiescence search](https://en.wikipedia.org/wiki/Quiescence_search) / [Horizon effect](https://en.wikipedia.org/wiki/Horizon_effect). NA1 figures are from the [`na1-decompiler`](https://github.com/chrisaacson69/na1-decompiler) repo's `docs/synthesis-frontier.md` (entries cited as #N), measured in the ROM-checked sim. The mapping is Chris's question and a discussion of it (2026-12-15), not a built player.
+
+## Chris's question
+Monte Carlo tuning of fixed-rule players finds the best *average* move, and the best move depends on the position. Splitting NA1 into opening, middle and endgame helped because the needs vary over time. But a chess engine, books and tablebases aside (they add Elo; they are not the engine), does not split the game, though piece values and positional needs change. It handles every time scale as one. What can we learn?
+
+## What the engine actually does
+1. **Phase is a number read off the position.** A tapered eval keeps a middlegame and an endgame score for each term and blends them by a phase value computed from the material left, to remove the discontinuity a mode switch would cause. Phase lives *inside* the evaluation; nothing upstream asks which phase it is.
+2. **The future is priced in the present.** The evaluation scores durable features (material, pawn structure, king safety) that predict outcomes; search handles the near term exactly; everything is one currency. No term looks at the future directly.
+3. **The horizon is handled by extension, not by length.** Quiescence search keeps searching unstable lines (captures pending) until they settle, because a fixed depth stops mid-exchange (the horizon effect, named by Berliner, 1973).
+4. **The plan is re-searched every move.** The principal variation orders the next search; it never commits the engine.
+
+## Mapped onto NA1
+| Engine idea | NA1, already found | What it suggests |
+|---|---|---|
+| Phase computed from position | #158: a wasted attack costs 16 / 8 / 4 seasons at 1 / 2-4 / 5-8 fiefs held, under a year from 9 on, a tapered weight; #156: the winning threshold is a place reached, not a date | Keep the phases as tests: one evaluation should reproduce them with no phase logic coded in |
+| One currency | MIRR with r = the pace of the game; #156's V = P(win \| age, harvest share) | Choose the currency deliberately (below) |
+| Opponent replies in the tree | The ev player's long horizon got worse while it "held the world still", better once the neighbours grew (44 → 53 of 600) | The far end of a horizon is only as good as the opponent model there |
+| Quiescence | MIRR "does not see past the horizon of one conquest"; #157-#158: about one conquest in five is lost within a year | Value a conquest only after its retake window settles |
+| Re-search every move | #144: the campaign keeps the fiscal year, the ladder keeps the present | The plan orders moves; it does not own the turn |
+| Saturating score | The ev player's survival score was "blind exactly where the position is safe" | Search in a currency that does not saturate |
+
+**Where the analogy breaks, mostly in NA1's favour.** The opponent is not adversarial: the sim runs the ROM's AI exactly, and it does not gang up (#157). The search is expectimax over a known stochastic policy, closer to backgammon than to chess, and the N≥3 coalition problem largely does not arise. Against that, the branching factor (a command per fief per season) rules out deep search, so the evaluation carries the weight; the hand-written rules (the reader, the ladder) are better read as move ordering than as the decision.
+
+**The Monte Carlo point, sharpened.** Engines are tuned by Monte Carlo too (self-play test farms). What differs is what gets averaged: a fixed rule averages the *decision*; a tuned evaluation averages the *judgment*, which still decides per position. And tuning against your own field is overfitting for the YouTube bots, but not in NA1, where the field is the ROM's AI, i.e. the real game.
+
+## The currency (under discussion)
+Harvest share is the best position measure found (#156: Brier 0.147, against 0.154 for fiefs held), yet past 50% of the board's harvest the game is technically won and still converts slowly: won games unify a median **10 years** later (quartiles 8 / 13), and **384 of the 386** that lose lose to the lord's age. Meanwhile the levers that moved results were tempo: each year sooner to the second fief is worth **+2.54 win points** (#142), and #158's decision rule is written in seasons. Chris (2026-12-15): *part of the issue early on was focusing on economy at the expense of conquest, as the clock is real.*
+
+**Proposal: the currency is time.** Let T be the seasons to unification from a position (∞ if we are invaded) and D the seasons the lord has left. Then **P(win) = P(T < D)**, and every quantity becomes a statement about T:
+- harvest, men and fiefs are material: worth exactly the seasons they take off T;
+- the milestones are where T falls steeply: the second fief, and the 9-fief point where the conquest cycle drops under a year;
+- survival is the T = ∞ tail, so the early game's invasion risk and the late game's clock are one term, tapering by itself as the tail thins;
+- economy at the expense of conquest is material bought while T grows: in chess terms, grabbing pawns while the mate drifts past the fifty-move rule (distance-to-zeroing, not material, is what a clocked endgame minimizes).
+
+The score stays **% win, not the fastest win** ([Act, Commit, Price, Constrain](../philosophy/dynamics/act-commit-price-constrain.md)): time is the *unit* the features are priced in, and P(T < D) is the score. Minimizing E[T] alone would trade the ∞ tail for speed. The two agree past the threshold, where that tail is nearly empty (2 of 386 losses were not the clock), so there the score is governed by T and **conversion technique is speed**. Early on they part, and the tail dominates.
+
+**The scopes do not merge; the currency does.** The time-scopes page holds that improvement sharpens each scope and never merges them. A chess engine agrees: the move acts, the evaluation prices, the rules and the clock constrain, and the evaluation is the bridge, as MIRR is in NA1. "One across all time scopes" is one *currency* across them, not one plan.
+
+## Books and the database
+- **Opening books:** the searched openings for the hard starts (Hatakeyama, Saito, #45-#47, #149) are books in the chess sense: positions solved offline by search, played by lookup.
+- **The endgame database:** past the threshold the opponent is weak, does not coordinate, and the hold line holds against any number of neighbours once met (#157). So the endgame may be a *scheduling* problem (conquest order and parallel fronts over the map's graph) rather than a search, and solvable as one. Whether the 10 years are serial is unmeasured.
+
+## Open Questions
+- Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest share and fiefs held (#156's table read as time)?
+- Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
+- Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a scheduling problem with an exact answer?
+- Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
+
+## Tags
+[games](../../tags/games.md), [strategy](../../tags/strategy.md), [game-theory](../../tags/game-theory.md), [koei](../../tags/koei.md), [nobunagas-ambition](../../tags/nobunagas-ambition.md)
