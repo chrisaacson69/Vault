@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1117 questions on 239 pages — 1031 open, 77 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1117 questions on 239 pages — 1029 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -32,6 +32,8 @@ title: "Open Questions Registry"
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
 
+- `b44b18` [NA1 Turn Economy — Action Slots, the Economic Index and the Winning Position](../research/gaming/na1-turn-economy.md) L38 — Is ∛(town·output·wealth) the right index? It omits rice and dams, which drive the rice harvest (output × dams… *(2026-12-15)*
+- `bc2bc4` [NA1 Turn Economy — Action Slots, the Economic Index and the Winning Position](../research/gaming/na1-turn-economy.md) L37 — Does the theorem hold under the AI's actual behaviour (it attacks only its weakest neighbour; Hollow Opponent… *(2026-12-15)*
 - `76c62b` [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) L127 — The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both mus… *(2026-12-07)*
 - `096c65` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L86 — Does pricing a target by what its fall costs its owner (the jump in the owner's army bill), beside its harves… *(2026-11-20)*
 - `b6b318` [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) L85 — How does a combined attack (several fiefs in one season, or one fief over several years) break a stall agains… *(2026-11-18)*
@@ -665,9 +667,9 @@ title: "Open Questions Registry"
 - `130acf` L86 — The film's "figure it out in the middle" — is that a real answer, or just a feel-good dodge?
 
 ### [DJ Blend Tool Test Plan — Retrieve, Fit, Close the Gaps](../research/dj-blend-tool-test-plan.md)
-- `650e43` L204 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
-- `7417fc` L205 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
-- `9cf424` L206 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
+- `650e43` L197 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
+- `7417fc` L198 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
+- `9cf424` L199 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
 
 ### [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
 - `5c9df1` L107 — Once the renderer reads the library's comb grid, do the hand-set firstbeatsample overrides become unnecessary across the Preach set, or does the ear…
@@ -1099,15 +1101,13 @@ title: "Open Questions Registry"
 - `20951c` L269 — What's the minimum information an AI needs about opponents' strategies to make good coalition decisions? Leader identification is easy in these games…
 - `b02917` L270 — Can the interest rate framework be formalized enough to serve as a meta-heuristic — an AI that explicitly models its effective interest rate and adju…
 - `0baeb6` L271 — Is the Stockfish NN eval + algorithmic search split sufficient for multiplayer, or does the search itself need to be learned?
-- `9b3904` L272 — How much of the coalition behaviour (gang-up on the leader, kingmaking, stalemate) appears when every seat is a sophisticated player rather than a ga…
+- `37008a` L272 — How much of the coalition behaviour (gang-up on the leader, kingmaking, stalemate) appears when every seat is a sophisticated player rather than a ga…
 - `0fdacd` L273 — Relative position as objective function:
 - `dd5c63` L274 — Fudge factor analysis:
 - `752d4c` L275 — Cross-game generalization:
 
 ### [NA1 Turn Economy — Action Slots, the Economic Index and the Winning Position](../research/gaming/na1-turn-economy.md)
-- `bc2bc4` L35 — Does the theorem hold under the AI's actual behaviour (it attacks only its weakest neighbour; Hollow Opponent), or only against rational coalitions?…
-- `a007ae` L36 — Is ∛(town·output·wealth) the right index? It omits rice and dams, which drive the rice harvest (output × dams); an index fitted to the harvest formul…
-- `0be77a` L38 — The CAGR is from one playthrough; its spread across starts and cap rolls is unmeasured.
+- `0be77a` L40 — The CAGR is from one playthrough; its spread across starts and cap rolls is unmeasured.
 
 ### [The Nash Bargaining Problem](../research/gaming/nash-bargaining-problem.md)
 - `109f2b` L188 — Can the Monopoly AI's trade stagnation be fixed by giving each AI a different δ (discount factor / time preference)? The Nash framework predicts this…
@@ -1307,7 +1307,7 @@ title: "Open Questions Registry"
 ### [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md)
 - `79f6ef` L128 — What is one command slot worth, and one season of tempo, by season and position? Measured by a fork, these shadow prices would let the priced changes…
 - `adefc8` L129 — Do the slight losses of mechanism-positive changes (#132's reserves, 8 of the last 10 arms) disappear on a holdout seed set? If yes, the incumbent's…
-- `09bf3f` L130 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
+- `fd3cd6` L130 — Which link of the economy → win chain is the binding constraint on the boards NA1 still loses? Measuring that may say whether further economic tuning…
 - `e4cf54` L131 — Can the minimum detectable effect of the 1,920-game race be stated as a standing number, so every proposed tweak is first checked against it?
 
 ### [Reading Outcome Statistics — Six Diagnostics](../research/philosophy/epistemology/reading-outcome-statistics.md)
