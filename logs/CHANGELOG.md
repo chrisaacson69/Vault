@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-15
 
+**NA1: the price of an attack that does not stick** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #158). A retaken conquest or a lost battle costs about one conquest cycle: four years with one fief, under one from nine. Priced through the value table, that is 0.030 of win chance per waste, and the replays' actual outcomes agree. It is dear when we are small and on the clock's front late, and cheap when we are ahead. The rule that follows: strike short only when the expected delay is less than the wait for a strike that holds.
+
 **NA1: third-party retakes** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #157). The hold line counts the prize's enemy neighbours one at a time. Once a conquest meets it against every neighbour, it holds whatever the number of neighbours. The losses are conquests that came in short of it, 55% of all conquests. Short of the line, each extra attacker adds about half the first one's risk. The AI does not gang up.
 
 **NA1: the economy is the harvest** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #156; [NA1 Turn Economy](../research/gaming/na1-turn-economy.md)). The game viewer gained a board on the cartridge's own map, and Chris's reading of it showed the Economic Index misreads the sim. The harvest replaces it, and the skill-3 bench was rerun. Our fiefs out-harvest the AI's about twice from year 5, so "the economy is the wall at skill 3" (#59) does not hold. The board's harvest share predicts the win better than fiefs held. Chris's winning position holds and loses only to the lord's age. Two of the Turn Economy page's open questions are resolved.
