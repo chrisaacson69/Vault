@@ -101,9 +101,14 @@ The policy layer is where the minimum lives. Each rule was tuned against the rul
 | 2 years | u ≤ 0.45 | 14% |
 | 3+ years | never | 0% |
 
+- **Correction: the header clamp** (the #159 session; `cap_fief_stats` $D836 closes every harvest, clamping gold and rice to the header). Idle gold is only idle while gold plus the next Fall's income stays under the header; overflow is destroyed, so hiring before that harvest is forced, not a price choice. The threshold above applies only to gold that can ride through the next Fall. The army build mostly costs more than one treasury, so it is paid in installments, one hire a Fall, and most early campaign hires are those installments.
 - **These are upper bounds.** Waiting keeps the option of a cheap year in between, and with gold growing at the Give's rate (about 0.2 a season in the opening, #135) buying ahead never pays. So the rule belongs to the army build, when gold is being saved anyway, not the boom.
 - **Price does not explain the 3+-harvest-early hires** (48% of the men before the first strike, #152). Those are worth only what they buy in safety, which is the defensive hires' job (about 90% upkeep), and should be priced as defence.
 - Unverified: whether the AI's recruiting also bumps the price mid-year (the formulas appendix says anyone's hire does, +0.1 a man; the sim's port bumps only ours); each of our Hire commands bumps it for the year's later hires.
+
+**The first gap by plan** (`cen160.py`, 1,578 first attacks, 49.5 seasons): boom 32.6 seasons a gap (8 years), army build 14.5 (3.6 years), no plan 2.4. Ready-but-waiting and had-the-gold-did-else are small (1.3 and 1.9 seasons). Receding plans are mostly fixed (0.10 army-to-boom flips a gap). The target's line grew a median 18% of the men added (438 → 539 against men 68 → 532), a moderate factor. **Target drift is the larger plan fault:** 2.53 planned targets a gap, and the strike hit the plan's last target in only 55%, the measured face of Chris's target-selection problem.
+
+**A derived bound on the switch.** Under the clamp, the army build's speed is capped by what one harvest can deliver: gold income up to the header, plus rice income sold during the year. Once a fief's income reaches the header on both, further boom cannot speed the build, so the switch should come **no later than income saturation**. Next check, on existing replays: how often the campaign booms past it. A candidate for the installment pace: a Loan cannot exceed the header (#54: refused at gold ≥ header, at most header − gold), but hire, loan, hire could fund a second installment inside a year.
 
 ## Open Questions
 - Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest share and fiefs held (#156's table read as time)?
