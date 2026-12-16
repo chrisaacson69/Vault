@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1124 questions on 240 pages — 1036 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1127 questions on 241 pages — 1039 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1123,13 +1123,13 @@ title: "Open Questions Registry"
 - `61c4d0` L106 — Absorption vs recovery: is there a fertility rate at which a side with no reserve matches one with a granary? Both channels show the two resilience m…
 
 ### [The Phase-Agnostic Engine — One Evaluation Across Every Time Scale](../research/gaming/phase-agnostic-evaluation.md)
-- `20b840` L95 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
-- `977156` L96 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
-- `5b232f` L97 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
-- `e3e471` L98 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
-- `467e1f` L99 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
-- `a2fd6d` L100 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
-- `eb2e62` L101 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
+- `20b840` L114 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
+- `977156` L115 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
+- `5b232f` L116 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
+- `e3e471` L117 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
+- `467e1f` L118 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
+- `a2fd6d` L119 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
+- `eb2e62` L120 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
 
 ### [Pokémon Gen 1 — 170,000 Sampled Battles a Fixed Policy Could Solve Exactly](../research/gaming/pokemon-gen1-1v1-tournament.md)
 - `9f2692` L82 — Does Matt publish the full ranking table
@@ -1468,10 +1468,10 @@ title: "Open Questions Registry"
 - `78bb1c` L229 — Can you get someone to accept this reframe in a live debate?
 
 ### [Deontology vs. Consequentialism: The False Dichotomy](../research/philosophy/morality/deontology-consequentialism.md)
-- `6c8a28` L160 — How fast can the cache update?
-- `9bd059` L161 — Are any rules truly environment-independent?
-- `65d473` L162 — Who decides when the cache is stale?
-- `1a1bed` L163 — Is the loop itself a moral principle?
+- `6c8a28` L162 — How fast can the cache update?
+- `9bd059` L163 — Are any rules truly environment-independent?
+- `65d473` L164 — Who decides when the cache is stale?
+- `1a1bed` L165 — Is the loop itself a moral principle?
 
 ### [Philippa Foot — Natural Goodness, Read Against the Vault](../research/philosophy/morality/foot-natural-goodness.md)
 - `2f3a86` L72 — Bystander trolley:
@@ -1615,6 +1615,11 @@ title: "Open Questions Registry"
 ### [REA (Reverse Engineer Anything) — Candidate Tool and Harness Teardown](../research/reverse-engineering/rea-candidate-tool.md)
 - `ca7ed2` L51 — Would an FBOV overlay splitter (one raw image per overlay, loaded by Ghidra) unlock Ghidra for MOO1? Is anything in 1oom or zappatic's notes already…
 - `2433f8` L54 — Does REA add anything over a bare Ghidra MCP (e.g. ReVa)? The video suggests not much.
+
+### [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md)
+- `a305c5` L45 — Can the remainder be predicted from the constraints?
+- `362692` L46 — Does distilling search back into rules converge, or does each wider rule expose a new remainder at its edge, as in the Minesweeper windows?
+- `435bed` L47 — Which moral dilemmas are "non-local": decided by consequences outside any rule's window? Is that what makes a case hard rather than merely rare?
 
 ### [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md)
 - `dab86b` L52 — Does a discriminative probe on the full mix detect layer events (lead change, pad entry) that Demucs' other stem smears? It's cheap to test on the G7…

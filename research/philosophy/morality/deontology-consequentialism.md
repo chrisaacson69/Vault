@@ -8,7 +8,7 @@ title: "Deontology vs. Consequentialism: The False Dichotomy"
 # Deontology vs. Consequentialism: The False Dichotomy
 > They're not competing theories. They're two phases of the same loop.
 
-**Links:** [Morality](./README.md), [Emergence, Convergence, and the Strange Loop](../logic-and-math/emergence-and-convergence.md), [Scope Confusion](./scope-confusion.md), [The Birthmark](../epistemology/the-birthmark.md), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Computation and Information Theory](../../computation-and-information.md), [Business Cycles](../../economics/business-cycles.md), [Petri Planet (and Slow Planet) — Society Sims](../../gaming/petri-planet-society-sims.md) (toy versions of *running the experiment*: trait bundles on an island for 1,000 years. The consequence function is authored, so they show how a trait responds to a shock, not whether it is good)
+**Links:** [Morality](./README.md), [Emergence, Convergence, and the Strange Loop](../logic-and-math/emergence-and-convergence.md), [Scope Confusion](./scope-confusion.md), [The Birthmark](../epistemology/the-birthmark.md), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Computation and Information Theory](../../computation-and-information.md), [Business Cycles](../../economics/business-cycles.md), [Petri Planet (and Slow Planet) — Society Sims](../../gaming/petri-planet-society-sims.md) (toy versions of *running the experiment*: trait bundles on an island for 1,000 years. The consequence function is authored, so they show how a trait responds to a shock, not whether it is good), [Rules Are Cached Search](../../rules-and-search.md) (the cache as a rules engine; the remainder needs search)
 
 ---
 
@@ -106,6 +106,8 @@ This is the vault's strange loop applied to ethics:
 **Consequentialism is the testing phase.** When the rules produce bad outcomes (the cache is stale), you need to re-examine the consequences and update the rules. This happens during moral crises — when the environment changes enough that the cached rules no longer fit.
 
 **Moral crisis is the cache invalidation phase.** Birth control changed the fitness landscape for sexual morality. The internet changed the fitness landscape for trust and information. AI is changing the fitness landscape for work and human value. In each case, some cached rules stop producing good outcomes, and the loop has to iterate.
+
+**The engine view** ([Rules Are Cached Search](../../rules-and-search.md), 2026-12-16): the cache is a rules engine, and a rules engine is a partial lookup table over bounded windows. It leaves a remainder of cases decided by consequences outside any rule's window, and those must be worked out case by case ("one still must live the concrete"). Three refinements: the rules *order* the options rather than decide them; each cache entry is valid only under the conditions it was derived in; and a rule's weight tapers with the situation while its form stays fixed.
 
 ## The Phases in Practice
 
