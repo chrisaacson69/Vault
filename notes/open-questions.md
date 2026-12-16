@@ -1123,13 +1123,13 @@ title: "Open Questions Registry"
 - `61c4d0` L106 — Absorption vs recovery: is there a fertility rate at which a side with no reserve matches one with a granary? Both channels show the two resilience m…
 
 ### [The Phase-Agnostic Engine — One Evaluation Across Every Time Scale](../research/gaming/phase-agnostic-evaluation.md)
-- `20b840` L114 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
-- `977156` L115 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
-- `5b232f` L116 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
-- `e3e471` L117 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
-- `467e1f` L118 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
-- `a2fd6d` L119 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
-- `eb2e62` L120 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
+- `20b840` L128 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
+- `977156` L129 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
+- `5b232f` L130 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
+- `e3e471` L131 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
+- `467e1f` L132 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
+- `a2fd6d` L133 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
+- `eb2e62` L134 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
 
 ### [Pokémon Gen 1 — 170,000 Sampled Battles a Fixed Policy Could Solve Exactly](../research/gaming/pokemon-gen1-1v1-tournament.md)
 - `9f2692` L82 — Does Matt publish the full ranking table
@@ -1617,9 +1617,9 @@ title: "Open Questions Registry"
 - `2433f8` L54 — Does REA add anything over a bare Ghidra MCP (e.g. ReVa)? The video suggests not much.
 
 ### [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md)
-- `a305c5` L45 — Can the remainder be predicted from the constraints?
-- `362692` L46 — Does distilling search back into rules converge, or does each wider rule expose a new remainder at its edge, as in the Minesweeper windows?
-- `435bed` L47 — Which moral dilemmas are "non-local": decided by consequences outside any rule's window? Is that what makes a case hard rather than merely rare?
+- `a305c5` L46 — Can the remainder be predicted from the constraints?
+- `362692` L47 — Does distilling search back into rules converge, or does each wider rule expose a new remainder at its edge, as in the Minesweeper windows?
+- `435bed` L48 — Which moral dilemmas are "non-local": decided by consequences outside any rule's window? Is that what makes a case hard rather than merely rare?
 
 ### [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md)
 - `dab86b` L52 — Does a discriminative probe on the full mix detect layer events (lead change, pad entry) that Demucs' other stem smears? It's cheap to test on the G7…
