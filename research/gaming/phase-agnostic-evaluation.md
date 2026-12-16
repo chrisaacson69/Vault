@@ -64,6 +64,20 @@ The score stays **% win, not the fastest win** ([Act, Commit, Price, Constrain](
 - **Cornering the lord multiplies a target's worth.** Killing the daimyo hands over his whole faction (a led loss gives the faction to the winner, `$DED4`). But a lord flees when out-strengthened if he owns a fief beside the battle (`combat_flee_to_fief_command` $AAA7; the AI in `ai_claim_province_when_strong_enough`), and the winner keeps only the spoils. The kill test (#91) saw the lord flee in 20 of 21. So a capital is worth its face value plus the faction **when he has nowhere to run**, or can be cornered in a few attacks: a graph property (his owned fiefs adjacent to the capital) the evaluation can read. Whether the current attack pricing counts it is unconfirmed; "faction collapse" was listed next in the frontier's 2026-11-12 plan and priced only in the calculated battle.
 - **Method (Chris):** for predictable mechanisms like these, calculation beats racing.
 
+## Escaping the local minimum (2026-12-16)
+#159's situational hold did what it was built to do (wastes 3.77 → 3.17 a game; one-fief retakes 19% → 11.5%) and won 921 to 921. Every pricing error pointed toward the veto: the wait was priced at most 3 seasons and came at 5.3, because the projection hires every turn and play booms; P(waste) was priced 0.485 and came at 0.21, because a veto fires where the estimate is highest and so selects the overestimates (the optimizer's curse); a waste's delay was priced 16 seasons and measured about 9, because #158 compared positions that differ anyway. The estimates assumed a player that does not exist. Chris: *a lot of this was made on certain assumptions, and this is keeping us stuck in a local minimum.*
+
+**Keep what was learned by sorting it by layer**, as an engine separates rules, evaluation and search:
+| Layer | NA1 | Fate in a fresh engine |
+|---|---|---|
+| Rules (move generator) | ROM-verified formulas and the AI's own logic: combat, flee, recruit schedule, harvest | Kept whole: the game itself |
+| Evaluation data | measured rates: odds, retakes, delays, the harvest-share table | Kept, tagged with the player that produced it; re-measured as play changes |
+| Policy | promoted rules and presets | Demoted to candidate moves and move ordering; their measured effects become regression tests |
+
+The policy layer is where the minimum lives. Each rule was tuned against the rules already in place, so they are co-adapted: change one and the others absorb it, which reads as "neutral" without meaning "no effect". Search replaces the policy layer; it does not add another rule to it.
+
+**Start narrow and grow outward** (replace the player one decision at a time): let the engine own one decision in the slice where the measurement is cleanest and the stakes largest, the step from one fief to two (+2.54 win points a year, readable at z +24), with the current player playing everything else, and score it by ΔT at that stage. Widen its scope a stage at a time. Every price the engine uses is calibrated **on the decisions it actually takes**, as #159's `spell158.py` did, since a search maximizing over noisy prices selects their errors.
+
 ## Open Questions
 - Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest share and fiefs held (#156's table read as time)?
 - Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
