@@ -239,7 +239,39 @@ Chris: measure the third-party retakes. This was a read-only pass over the bench
 - **The model game** (Echizen s6010) had seven retakes priced 0.48 together, among the worst few percent: Iga four times (0.31), Yamato, Hida and Shinano.
 - **The rule.** A short strike and a wait are both delays at the same position, so strike short only if P(waste) × the stage's delay is less than the wait for a holding strike. With one fief that is worth waiting up to a year and a half for; from nine fiefs on, waiting more than a season is not worth it.
 
+## Then: the situational hold (#159, 2026-12-15)
+Chris: *a failed conquest hurts much more early than it does late, so let's try the situational planner.*
+
+**The switch**, `HOLD_PRICE`, applies #158's rule at each decision. Each line costs the wait plus P(waste) × the stage's delay, and the planner hires toward the cheapest line. It vetoes a strike when waiting for that line is the smaller expected delay.
+
+**Same win rate.** It won 921 games of 1,920, the same as the preset.
+
+**What it did:**
+- **It kept more conquests.** Wastes fell at every stage, 3.77 → 3.17 a game. With one fief, retakes fell from 19% to 11.5%.
+- **It lost time early.** The first attack came 1.5 seasons later and the second kept fief 1.2 seasons later. The later stages ran about even.
+- **Where the veto decided the first strike** (513 games), waiting 5.3 seasons bought back 1.0.
+
+**Why.** Each part of the price was off in the same direction, toward waiting:
+
+| | Priced | Actual |
+|---|---|---|
+| The wait for the stricter line | 3 seasons at most | 5.3 seasons |
+| Chance the vetoed strike is wasted | 0.49 | 0.21 |
+| What a waste costs at one fief | 16 seasons | about 9 |
+
+- **The wait:** the projection assumes a hire every turn, which play doesn't do.
+- **The chance of a waste:** the retake rule is roughly calibrated overall. But the veto acts where the estimate is highest, so it picks out the estimates that are too high.
+- **The cost of a waste:** #158 measured it across positions, and wastes happen in slow positions anyway. Racing the switch measured the waste alone and found about half.
+
+**What it says.** A waste does hurt more early, as Chris said, but waiting early costs even more. With the actual numbers, every vetoed strike should have gone ahead. What could still pay is making the hold cheaper after the strike: reinforcing the prize the next season (the parked logistics), rather than striking bigger.
+
+**Found on the way: a cache bug.** The first race's caches were keyed on part of what the price reads. The race itself was deterministic, but replaying a game with the viewer's recorder on could play it differently. Fixed, and the race rerun on the fixed code.
+
+**The model game.** HP avoided Iga's four retakes and held five fiefs two years sooner, then fell behind late. Both lords died at the same age.
+
 ## Commits
+#159, pushed: `5832240` (`HOLD_PRICE`, off), `001a0f0` (its cache keys), `ec57729` (the ledger; race `traces/refill/h158b.jsonl`, scripts `race158.py`, `cmp158.py`, `kept158.py`, `spell158.py`, `wait158.py`, `surv158.py`, `det158.py`, `replay158.py`).
+
 na1-decompiler `main`, pushed: `c21be9a`.
 - `stall.py` is new: the stall census and its report.
 - `RISK_ROUND3` is on (`risk=3` in the preset).
@@ -250,7 +282,7 @@ New race bases (gitignored): `traces/refill/base134.jsonl` and `base134ho.jsonl`
 #158, pushed: `bad2891` (the ledger, and #157 reframed; script `price157.py` in `traces/refill`). #157, pushed: `b4f0113` (the ledger; scripts `retake3.py`, `retake3b.py` in `traces/refill`). #156, pushed: `f625c25` (the board), `83f5aef` (the harvest bar), `d43b2ba` (`forecast.harvest_yields` everywhere, battle order), `30e2243` (the ledger; race `traces/refill/h156.jsonl`, scripts `econ156.py`, `econ156b.py`, `retake.py`). #155, pushed: `b4864d6` (`STRIKE_ODDS`, off; scripts `realgrid2.py`, `statlab.py` in `traces/refill`). #154, pushed: `7fd72d8`, `4a70af6` (the measurement and Chris's Iga run; scripts in `traces/refill`). #153, pushed: `33174f2` (`CAMP_WAR_LATE` and `CAMP_BOOM_PURE`, off). #152, pushed: `4f46b03` (`na1sim.wait`, the census; `trace` records every target's line). #150-#151, pushed: `a650874` (`NEAR_CAP` and `MORALE_FILL`, off), `01ba309` (`HIRE_EMPTY`, off), `33cae22` (`HIRE_EMPTY` on by default; the new preset's rows are arm HE in the #141 bases and the new skill-3 holdout `ho3_151.jsonl`). #148-#149, pushed: `79c3ab6` (`na1sim.opening`'s scripted moves), `741df02`, `6211555` (`GUARD_PICK` and `TAX_UNDER_LINE` on by default; `TAX_AFTER_GIFTS` off; the new preset's rows are arm OA in the #141 bases). #146-#147, pushed: `a82ae34` (`BOOM_CAL`, off; the turn/world split; `na1sim.replay` and the viewer), `ab898d5` (`PWIN_MORALE`, off; plans scored on the fief's strike; `na1sim.opening`). #145, pushed: `5ea6365` (`na1sim.predlog`; the stepper's predictions panel and a new case list). #144, pushed: `e0c64b6` (`CAMP_YIELD`; `CAMPAIGN`, `CAMPAIGN_MORALE` 2 and `CAMP_YIELD` on by default; the new preset's rows are arm CY in the #141 bases). #143, pushed: `ca6f0e7` (`CAMPAIGN_MORALE`, `CAMP_RICE_KEEP`, off). #142, pushed: `fc4e5e9`, `df90e69` (`CAMPAIGN`, `CAMPAIGN_HONEST` and `SWITCH_DRIFT_SK`, off). #141, pushed: `0018d67` (`GATE = 2` and `GATE_ODDS` on by default; new bases `base141.jsonl`, `s3_141.jsonl`, `ho141.jsonl`). #140, pushed: `362956d`. #139: `4103882`. #138, pushed: `231ac6e`. #137: `e888748`. #136, pushed: `5e461ef` (`stories.py`, `dicerace --by-start`). #135, pushed: `f3aa211`. `expand.SWITCH`, `SWITCH_DRIFT` and `SWITCH_SUMMER` are new and off; the scripts are in `traces/refill` (`pred_line.py`, `pred_econ.py` and others).
 
 ## Open
-- **The multi-year hire and the timed Sends** (Chris's logistics, the next step). With honest odds the planner should want the bigger line that holds, which may take an extra hire year.
+- **The multi-year hire and the timed Sends** (Chris's logistics, the next step). #159 measured that waiting for the bigger line that holds does not pay. What remains is reinforcing the prize the season after the strike.
   - A Send before the striker's turn buys a second hire that year.
   - A Summer Send after the striker has moved waits for the Fall clamp.
 - **A special start for Takeda and Imagawa** (#136): their old age comes from a slow start beside a bigger rival in the east. Hojo and the plague-then-dogpile invasions are no-exit.

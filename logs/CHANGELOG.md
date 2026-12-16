@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-15
 
+**NA1: the situational hold** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #159). A planner that waits for a strike that holds whenever waiting is the smaller expected delay. It won exactly as often as the preset: it kept more conquests (wastes 3.77 → 3.17 a game) and lost that time early. Each part of the price was off toward waiting. The wait ran 5.3 seasons against at most 3 priced. The veto picked strikes whose risk the rule overstated (0.49 priced, 0.21 came). And a waste at one fief cost about 9 seasons, not 16. Waiting to hold does not pay at our hiring pace.
+
 **NA1: the price of an attack that does not stick** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #158). A retaken conquest or a lost battle costs about one conquest cycle: four years with one fief, under one from nine. Priced through the value table, that is 0.030 of win chance per waste, and the replays' actual outcomes agree. It is dear when we are small and on the clock's front late, and cheap when we are ahead. The rule that follows: strike short only when the expected delay is less than the wait for a strike that holds.
 
 **NA1: third-party retakes** (log [2026-12-08](./2026-12-08-na1-stall-churn.md); ledger #157). The hold line counts the prize's enemy neighbours one at a time. Once a conquest meets it against every neighbour, it holds whatever the number of neighbours. The losses are conquests that came in short of it, 55% of all conquests. Short of the line, each extra attacker adds about half the first one's risk. The AI does not gang up.
