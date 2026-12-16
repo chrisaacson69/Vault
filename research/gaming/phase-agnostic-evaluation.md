@@ -155,7 +155,17 @@ The policy layer is where the minimum lives. Each rule was tuned against the rul
 - **The same switch point and direction as never-COMING.** Below 5 fiefs, play cautious and serial (no COMING prizes, the empire-wide gate). From 5, play loose and parallel (COMING prizes, the scoped gate). #158's waste price (16/8/4/3 seasons) explains why the switch falls there: a loss is dear while the empire is small.
 - **The taper won again.** Choosing per site by search equalled the band's best fixed choice (15.07 against 15.10 seasons).
 - **One decision's gain does not reach unification at 5+.** #131's always-on version unified 0.78 years sooner while losing at 2-4. This suggests the gains compound when the rule holds at every decision, and the 2-4 losses hid them. So the next test is the combined taper as a policy, not one decision: below 5 fiefs RISK's COMING pass off and the empire-wide gate on; from 5, both loosened, for the rest of the game.
-  - *Running (Chris approved):* `expand.TAPER_N` switches both rules at N fiefs. The policy holds from each board's first two-fief turn to the end, against the base, on 96 boards × 5 streams.
+  - **Result: as a policy, the taper wins** (`expand.TAPER_N` = 5, held from each board's first two-fief turn to the end; 82 boards × 5 streams, paired per board). The gain builds through the conquest:
+
+    | Measure (taper − base) | Change | Boards better / worse |
+    |---|---|---|
+    | Seasons to 5 fiefs kept | −0.9 (se 0.8) | 34 / 34 |
+    | Seasons to 9 fiefs kept | **−2.8 (se 1.4)** | 53 / 28 |
+    | Seasons to 13 fiefs kept | **−4.2 (se 1.6)** | 55 / 23 |
+    | Unification, both unified | **−0.59 years (se 0.30)** | |
+    | Wins | .663 → .688 (+0.024, se 0.019) | 21 / 15 |
+
+    Ten games move from the lord's death to a win, with no more invasions. #142's exchange rate predicts about 1.5 win points from 0.6 years; 2.4 came, within the se. **Gains that did not reach unification as single decisions do reach it as a policy.** A stage switch read off the position, held at every decision, is the working form of the tapered evaluation in NA1. Gap: TAPER_N also turns the COMING pass off at one fief, which was not measured (the test started at two). So either promote it for 2-4 only, or fork the one-fief case first.
 
 ## Strength is fluid: holding as a depth question (Chris, 2026-12-16; ideas to test)
 - **The model game's lesson.** The situational hold cut the reversals in Echizen s6010 (it kept all four of Iga's retakes) and still did not unify in time: holding meant waiting, the wait let every neighbour grow, and the retaliation came years later (9 fiefs three years behind, Echizen lost in 1599). A small early change moved everything after it. Strength is **relative and changes over time**, so the evaluation should read shares, not counts: the harvest share (#156), and Chris's **share of total men**. The men share is also what the AI's own attack test reads (a share of provisioned men over 47, `$952E`, men alone). #156's Brier test did not include it, which makes it a candidate axis.
