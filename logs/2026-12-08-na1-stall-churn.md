@@ -288,8 +288,17 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
 
 **What it says.** Short-horizon search works for decisions like this. But the strike decision is a small lever: a perfect choice gains under a season a site. The time is the eleven years before the first strike, the build-up from economy to army. That is the next decision to hand the search.
 
+**Step 3: the build-up and the switch (#160, continued).**
+- **The eleven years are about eight of boom and three and a half of army build.** The build is paid in Fall installments, because every harvest clamps gold to the fief's header.
+- **The economy never tops out at one fief.** The harvest is still climbing at the first strike.
+- **The switch year doesn't matter.** Forking each board two years before the current player's own switch and pinning the target, switching up to two years earlier or a year later changed nothing measurable.
+- **Pinning the target costs about 15 seasons and 9 points of win.** That held on 37 of 38 boards. Freezing the first plan cost the same.
+- **The "target drift" we had read as a plan fault is the player's opportunism**, and its biggest asset at this stage. Part of why: when AI clans trade a fief, its line usually drops, and a free player strikes what the AI just weakened. It's the chess engine's rule measured: re-plan every move, never commit.
+- **For the rules-and-search page:** the few strikes where waiting was better had one strong third clan beside the prize, not more fronts (four cases).
+- **Next:** give a search the target choice, re-searched each season.
+
 ## Commits
-#160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`); the ledger on `main` `3ed79a5`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
+#160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`), `8388eca` (`switchfork.py`); the ledger on `main` `3ed79a5`, `0d06791`, `3c489e1`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
 
 #159, pushed: `5832240` (`HOLD_PRICE`, off), `001a0f0` (its cache keys), `ec57729` (the ledger; race `traces/refill/h158b.jsonl`, scripts `race158.py`, `cmp158.py`, `kept158.py`, `spell158.py`, `wait158.py`, `surv158.py`, `det158.py`, `replay158.py`).
 
