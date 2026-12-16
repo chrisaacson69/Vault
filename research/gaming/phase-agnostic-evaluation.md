@@ -143,6 +143,18 @@ The policy layer is where the minimum lives. Each rule was tuned against the rul
   - **The army phase grows on rice alone, measured.** Chris: during the hire, gold is saved for men but rice still goes to the peasants, so the fief keeps booming a little; saved gold is not lost (it is next year's gold plus the harvest) unless it hits the cap. A rice-only boom on the same sim grows ×1.12 at h 0.4, ×1.11 at 0.5 and ×1.10 at 0.6, which is real play's curve above 0.4 (×1.14, ×1.11, ×1.10), and it still reaches the same cap (0.81). So the player's economy is two known curves, gold and rice up to the switch, then rice only, and the cost of the army phase is the gold gifts' share of the growth: about half the growth rate, with nothing lost at the cap.
 - **Use:** the formula prices any capped fief's men at any year in one line, so forks and rules can value a fief's future men without simulating them.
 
+**GATE_SCOPE flips at 5 fiefs too** (2026-12-16, #160 stagefork; 48 boards, 65 sites, 6 dice). The scoped gate only blocks an attack when a fief on that front is short of men. The base gate blocks every attack while any fief in the empire is short, which is the serial-against-parallel question for the endgame. Each band switched the rule on for one decision:
+
+| Fiefs | Sites | Seasons to h+1 kept (rule − base) | to h+2 kept | Unification, years |
+|---|---|---|---|---|
+| 2-4 | 11 | +1.4 (se 1.6) | **+4.4 (se 1.8)**, worse at 9 of 10 | **+1.9 (se 0.7)** |
+| 5-8 | 21 | **−1.5 (se 0.5)**, better at 17 of 21 | −2.3 (se 1.3) | 0.0 |
+| 9+ | 25 | **−1.5 (se 0.6)**, better at 18 of 24 | −1.4 (se 0.9) | 0.0 |
+
+- **The same switch point and direction as never-COMING.** Below 5 fiefs, play cautious and serial (no COMING prizes, the empire-wide gate). From 5, play loose and parallel (COMING prizes, the scoped gate). #158's waste price (16/8/4/3 seasons) explains why the switch falls there: a loss is dear while the empire is small.
+- **The taper won again.** Choosing per site by search equalled the band's best fixed choice (15.07 against 15.10 seasons).
+- **One decision's gain does not reach unification at 5+.** #131's always-on version unified 0.78 years sooner while losing at 2-4. This suggests the gains compound when the rule holds at every decision, and the 2-4 losses hid them. So the next test is the combined taper as a policy, not one decision: below 5 fiefs RISK's COMING pass off and the empire-wide gate on; from 5, both loosened, for the rest of the game.
+
 ## Strength is fluid: holding as a depth question (Chris, 2026-12-16; ideas to test)
 - **The model game's lesson.** The situational hold cut the reversals in Echizen s6010 (it kept all four of Iga's retakes) and still did not unify in time: holding meant waiting, the wait let every neighbour grow, and the retaliation came years later (9 fiefs three years behind, Echizen lost in 1599). A small early change moved everything after it. Strength is **relative and changes over time**, so the evaluation should read shares, not counts: the harvest share (#156), and Chris's **share of total men**. The men share is also what the AI's own attack test reads (a share of provisioned men over 47, `$952E`, men alone). #156's Brier test did not include it, which makes it a candidate axis.
 - **Economy is a means.** The end is an overwhelming force that eliminates rivals and stops them doing it to you. MIRR is the bridge that prices the economy in that end's terms.
