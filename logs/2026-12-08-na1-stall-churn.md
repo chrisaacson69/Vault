@@ -295,7 +295,9 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
 - **Pinning the target costs about 15 seasons and 9 points of win.** That held on 37 of 38 boards. Freezing the first plan cost the same.
 - **The "target drift" we had read as a plan fault is the player's opportunism**, and its biggest asset at this stage. Part of why: when AI clans trade a fief, its line usually drops, and a free player strikes what the AI just weakened. It's the chess engine's rule measured: re-plan every move, never commit.
 - **For the rules-and-search page:** the few strikes where waiting was better had one strong third clan beside the prize, not more fronts (four cases).
-- **Next:** give a search the target choice, re-searched each season.
+- **Separating the two:** pinning only the campaign's planned target costs nothing. All 15 seasons come from leaving the strike free to take whatever passes the checks first. Chasing a target that hardened out of reach is about 4 of the 15.
+- **So within what was tested, the current player's choices at one fief are near their best.** The switch year is flat, the planned target is irrelevant, and its strike-or-wait call is right nine times in ten.
+- **Next:** the mirror of step 2. Would striking earlier than the player's checks allow ever pay? If not, the eleven years are set by the economy and what the board offers.
 
 ## Commits
 #160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`), `8388eca` (`switchfork.py`); the ledger on `main` `3ed79a5`, `0d06791`, `3c489e1`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
