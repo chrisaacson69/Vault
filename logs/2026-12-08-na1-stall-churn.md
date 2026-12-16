@@ -269,7 +269,28 @@ Chris: *a failed conquest hurts much more early than it does late, so let's try 
 
 **The model game.** HP avoided Iga's four retakes and held five fiefs two years sooner, then fell behind late. Both lords died at the same age.
 
+## Then: the engine question, steps 1-2 (#160, 2026-12-16)
+Chris, after #159: *it seems we are finding real issues, but the solutions are not working.* He asked for a sandbox, the `engine` branch, to try a chess-engine approach: search with one evaluation ([The Phase-Agnostic Engine](../research/gaming/phase-agnostic-evaluation.md)). Two steps would decide whether to go that way. A second session owns the design and that page; this one wrote the code and took the measurements.
+
+**The evaluation (step 1).** On #159's games that split at one decision:
+- **Win chance is too blunt.** It read no difference, and the wins agreed. But it missed a delay of more than a season that the time measure saw.
+- **A time evaluation saw the gaps game by game but got the direction wrong.** It was fit on the other player's games, so it misread these.
+- **So an evaluation is only valid for the player who continues the game.**
+
+**Speed.** About 60% of a fresh game was our tactical deployment search. Making it faster with identical results saved about 20% in race conditions. The rest is the strategic planner and the AI.
+
+**Every one-fief strike, branched (step 2).** 41 sites on 48 fresh boards, chosen before any outcome. At each site the player struck, waited a season, or used the #159 hold; then the current player played on, over six dice streams.
+- **Striking was right at 37 of 41 sites.** Waiting a season cost 2.2 seasons on average.
+- **The four sites where waiting won were risky strikes**, where waiting avoided a retake. All 246 site battles were won.
+- **The #159 hold** found three of those four, and raised nine false alarms.
+- **A read one year later ranked the choices as the full game did at about three sites in four**, and found the rare wait-better sites.
+- **Reinforcing the prize is infeasible at one fief.** Chris added that it would have to happen in the same season, in a favorable turn order: the striker first, then the reinforcing fief, both before any enemy.
+
+**What it says.** Short-horizon search works for decisions like this. But the strike decision is a small lever: a perfect choice gains under a season a site. The time is the eleven years before the first strike, the build-up from economy to army. That is the next decision to hand the search.
+
 ## Commits
+#160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`); the ledger on `main` `3ed79a5`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
+
 #159, pushed: `5832240` (`HOLD_PRICE`, off), `001a0f0` (its cache keys), `ec57729` (the ledger; race `traces/refill/h158b.jsonl`, scripts `race158.py`, `cmp158.py`, `kept158.py`, `spell158.py`, `wait158.py`, `surv158.py`, `det158.py`, `replay158.py`).
 
 na1-decompiler `main`, pushed: `c21be9a`.
