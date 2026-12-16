@@ -93,6 +93,18 @@ The policy layer is where the minimum lives. Each rule was tuned against the rul
 
 **Where the 11 years go** (#152's wait census, 1,578 first-attack gaps, mean 49.5 seasons; read by the #159 session): 62% of the seasons the empire's whole treasury cannot pay the shortfall (the boom), 28% the shortfall needs two or more hires (the army build), about 10% ready-but-not-struck and the like. So the switch is the right target. Hiring before the first strike: 48% of the men come 3+ harvests early, and their upkeep before the strike is 30% of their hire gold again. The hire price drifts +0.35 gold a man a year under a yearly roll of 0-3.5 ($9214), about 10× the drift, which makes **cheap-year hiring** a calculable candidate: a price threshold weighing the saving against the upkeep and the lost growth until the strike. Still to add: the target's line growth over the build, and the split by the campaign's own mode.
 
+**Cheap-year hiring, derived** (2026-12-16; the price rule as the #159 session read it from the sim's port of `roll_period_market_rates` $924A; the upkeep from #152). Gold a man ≈ 1.4 + 0.7 × ⌊(year − 1560)/2⌋ + u, with u a fresh uniform roll of 0-3.5 each Spring, known before buying; the base steps +0.7 in even years. A man hired a year early pays one more Fall's upkeep, c ≈ 0.5 gold + 0.5 rice (c ≈ 1 gold with rice at par). With the gold otherwise idle (r = 0), hire a year early when **u ≤ 1.75 + Δbase − c**, which does not depend on the year:
+| hiring ahead by | condition (c = 1) | years it fires |
+|---|---|---|
+| 1 year, next year's base +0.7 (odd years) | u ≤ 1.45 | 41% |
+| 1 year, same base (even years) | u ≤ 0.75 | 22% |
+| 2 years | u ≤ 0.45 | 14% |
+| 3+ years | never | 0% |
+
+- **These are upper bounds.** Waiting keeps the option of a cheap year in between, and with gold growing at the Give's rate (about 0.2 a season in the opening, #135) buying ahead never pays. So the rule belongs to the army build, when gold is being saved anyway, not the boom.
+- **Price does not explain the 3+-harvest-early hires** (48% of the men before the first strike, #152). Those are worth only what they buy in safety, which is the defensive hires' job (about 90% upkeep), and should be priced as defence.
+- Unverified: whether the AI's recruiting also bumps the price mid-year (the formulas appendix says anyone's hire does, +0.1 a man; the sim's port bumps only ours); each of our Hire commands bumps it for the year's later hires.
+
 ## Open Questions
 - Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest share and fiefs held (#156's table read as time)?
 - Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
