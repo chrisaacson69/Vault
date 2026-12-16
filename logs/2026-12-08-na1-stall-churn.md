@@ -290,7 +290,7 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
 
 **Step 3: the build-up and the switch (#160, continued).**
 - **The eleven years are about eight of boom and three and a half of army build.** The build is paid in Fall installments, because every harvest clamps gold to the fief's header.
-- **The economy never tops out at one fief.** The harvest is still climbing at the first strike.
+- **The one-fief economy tops out about when the first strike comes.** Gross yields reach about 0.8 × header by 1572-76. (Corrected: this first read "never tops out", from a net measure against a ceiling it cannot reach.)
 - **The switch year doesn't matter.** Forking each board two years before the current player's own switch and pinning the target, switching up to two years earlier or a year later changed nothing measurable.
 - **Pinning the target costs about 15 seasons and 9 points of win.** That held on 37 of 38 boards. Freezing the first plan cost the same.
 - **The "target drift" we had read as a plan fault is the player's opportunism**, and its biggest asset at this stage. Part of why: when AI clans trade a fief, its line usually drops, and a free player strikes what the AI just weakened. It's the chess engine's rule measured: re-plan every move, never commit.
@@ -301,7 +301,11 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
   - **Past the home's safety it is ruin.** Invasions went from 3% to 79% of games, and wins from 0.61 to 0.12. The hard veto is right where ruin scores zero.
   - **Past the hold check alone it is neutral on average.** It split by the state the prize was left in after the win: strikes that left it COMING cost seven seasons, and those that left it HUNTABLE gained fourteen. That bears on Chris's rule: take a fief only if it ends SAFE or HUNTABLE (twelve sites).
 - **So the stage from one fief to two is near its best in every direction tested.** The eleven years are set by the economy and what the board offers, not by the player's choices.
-- **Next, Chris to choose:** the endgame (conversion, where nearly all late losses are the clock), or Chris's SAFE-or-HUNTABLE rule at 2-8 fiefs, where hold-only failures are common.
+- **Chris's rule, never take a prize left COMING, tested before the dice.**
+  - **It pays at 2-4 fiefs:** about five seasons and three points of win per strike declined, suggestive at ten sites.
+  - **It costs from 5 fiefs on**, where taking the risky prize gains about five seasons, and three points at 9+.
+  - **The verdict flips with the stage:** a waste is dear early and cheap late, so one criterion in seasons gives opposite answers by position. That is the tapered evaluation, measured.
+- **Next:** the endgame proper, serial against parallel conquest.
 
 ## Commits
 #160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`), `8388eca` (`switchfork.py`); the ledger on `main` `3ed79a5`, `0d06791`, `3c489e1`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
