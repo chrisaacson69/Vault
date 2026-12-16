@@ -305,7 +305,8 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
   - **It pays at 2-4 fiefs:** about five seasons and three points of win per strike declined, suggestive at ten sites.
   - **It costs from 5 fiefs on**, where taking the risky prize gains about five seasons, and three points at 9+.
   - **The verdict flips with the stage:** a waste is dear early and cheap late, so one criterion in seasons gives opposite answers by position. That is the tapered evaluation, measured.
-- **Next:** the endgame proper, serial against parallel conquest.
+- **Search against rule** (Chris: the point is per-position search, not better average rules). On the runs already made, the better choice per site, picked honestly (choose on half the dice, score on the other half), equals the stage taper exactly. A short read of fiefs held a year or two later does worse than the rule. On the home-safety sites it walks into ruin: it sees the fief gained now, not the invasion that follows, which is the horizon effect. In NA1 the value gaps between choices are small next to the dice, and the player's position-reactive rules already capture what search would.
+- **Next:** the endgame proper, serial against parallel conquest, with rules calibrated by forks. Search only where a fork shows per-site spread beyond the dice.
 
 ## Commits
 #160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`), `8388eca` (`switchfork.py`); the ledger on `main` `3ed79a5`, `0d06791`, `3c489e1`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
