@@ -297,7 +297,11 @@ Chris, after #159: *it seems we are finding real issues, but the solutions are n
 - **For the rules-and-search page:** the few strikes where waiting was better had one strong third clan beside the prize, not more fronts (four cases).
 - **Separating the two:** pinning only the campaign's planned target costs nothing. All 15 seasons come from leaving the strike free to take whatever passes the checks first. Chasing a target that hardened out of reach is about 4 of the 15.
 - **So within what was tested, the current player's choices at one fief are near their best.** The switch year is flat, the planned target is irrelevant, and its strike-or-wait call is right nine times in ten.
-- **Next:** the mirror of step 2. Would striking earlier than the player's checks allow ever pay? If not, the eleven years are set by the economy and what the board offers.
+- **Striking earlier than the player's checks allow:**
+  - **Past the home's safety it is ruin.** Invasions went from 3% to 79% of games, and wins from 0.61 to 0.12. The hard veto is right where ruin scores zero.
+  - **Past the hold check alone it is neutral on average.** It split by the state the prize was left in after the win: strikes that left it COMING cost seven seasons, and those that left it HUNTABLE gained fourteen. That bears on Chris's rule: take a fief only if it ends SAFE or HUNTABLE (twelve sites).
+- **So the stage from one fief to two is near its best in every direction tested.** The eleven years are set by the economy and what the board offers, not by the player's choices.
+- **Next, Chris to choose:** the endgame (conversion, where nearly all late losses are the clock), or Chris's SAFE-or-HUNTABLE rule at 2-8 fiefs, where hold-only failures are common.
 
 ## Commits
 #160: na1-decompiler `engine` branch `bf0732b` (the deployment speedup), `f7845e5` (`sitefork.py`), `8388eca` (`switchfork.py`); the ledger on `main` `3ed79a5`, `0d06791`, `3c489e1`. Data `traces/refill/sf160.jsonl`; scripts `eval158.py`, `sf160.py`.
