@@ -138,6 +138,7 @@ The policy layer is where the minimum lives. Each rule was tuned against the rul
   - **Our own hires** raise the rate +0.1 gold a man for the rest of the year, so several small hires cost more than one large one.
   - **Real play reaches the cap about 4 years late:** the replays' gold yield is 0.71 of header in 1572-75 and 0.80 from 1576. The 1572 cap is the ideal curve's best case.
 - **So the plateau falls gently:** gold is flat while the price climbs 0.35 a year, so men a year fall about 4% a year, faster as upkeep grows. Within it there is little to win or lose by timing, which supports the plateau reading.
+- **One growth curve for every fief, by position.** Measured as h = gold harvest ÷ header, each year's boom growth depends on h, not on which fief: ×1.46 near h 0.1, ×1.30 at 0.3, ×1.23 at 0.5, ×1.19 at 0.7, then the cap. Above h 0.2 the 17 fiefs agree within a few percent. The spread is below 0.2, where the fiefs' loyalty and wealth mix differs. Fiefs differ only in where they start (Mino, at 0.02, follows the same path two years behind). So a fief's future is h now + g(h) + the price staircase, a formula and not a per-fief table. Untested: whether a hurricane only moves a fief back down the same curve.
 - **Use:** the formula prices any capped fief's men at any year in one line, so forks and rules can value a fief's future men without simulating them.
 
 ## Strength is fluid: holding as a depth question (Chris, 2026-12-16; ideas to test)
