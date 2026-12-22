@@ -6,7 +6,7 @@ published: false
 # Protection Against the Gradient — Defying Entropy Locally
 > Chris's thesis: every equalizing force — markets, migration, competition — is a gradient that entropy eventually closes. Protection (borders, tariffs, moats, trust) is local order held against it. It always loses in the end, and holding it anyway is not irrational: it is what living things do.
 
-**Links:** [Symmetry Breaking](./symmetry-breaking.md) (the physics this applies: gradients drive flows; dissipative structures persist only while maintained), [Opposing Forces](./opposing-forces.md), [Civilizational Cycles](./civilizational-cycles/README.md), [Theory of the Firm](../../economics/theory-of-the-firm.md), [All of the Above — fiscal pressure must leak](../../../notes/fiscal-pressure-must-leak-somehow.md), [r vs g](../../economics/r-vs-g.md)
+**Links:** [Symmetry Breaking](./symmetry-breaking.md) (the physics this applies: gradients drive flows; dissipative structures persist only while maintained), [Opposing Forces](./opposing-forces.md), [Civilizational Cycles](./civilizational-cycles/README.md), [Theory of the Firm](../../economics/theory-of-the-firm.md), [All of the Above — fiscal pressure must leak](../../../notes/fiscal-pressure-must-leak-somehow.md), [r vs g](../../economics/r-vs-g.md), [Where Everything Is Going](../../where-everything-is-going.md#case-the-china-chip-ban) (the China chip ban as a test case)
 
 ---
 

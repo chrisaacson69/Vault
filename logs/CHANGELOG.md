@@ -13,7 +13,7 @@ created: 2026-07-20
 
 ## 2026-12-22
 
-**Debate + new topic.** [AI & America — Yarvin vs. Allen](../research/debates/yarvin-allen-ai-america-amfest.md) reviewed, discussed and closed (`folded-in`). It opened [Where Everything Is Going](../research/where-everything-is-going.md), Chris's forecast in draft, still `pending`: work shifts, government can't keep up and should get out of the way, and AI likely triggers the next cycle. The discussion continues there on economics and culture.
+**Debate + new topic.** [AI & America — Yarvin vs. Allen](../research/debates/yarvin-allen-ai-america-amfest.md) reviewed, discussed and closed (`folded-in`). It opened [Where Everything Is Going](../research/where-everything-is-going.md), Chris's forecast in draft, still `pending`: work shifts, government can't keep up and should get out of the way, and AI likely triggers the next cycle. The discussion continues there on economics and culture. Its first case, the China chip ban, covers the ban as [Lazy Law](../research/philosophy/morality/legal-theory/lazy-law.md) and incentive bidding as a net-negative prisoner's dilemma.
 
 ## 2026-12-16
 

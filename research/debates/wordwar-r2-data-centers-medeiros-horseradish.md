@@ -13,7 +13,7 @@ discussion: folded-in
 **Moderator:** **Dylan Ren** — co-host of the *Conspiracy Social Club* podcast; his first round in the bracket
 **Duration:** 1:11:43 · 435 views at first look (channel: 6.57K subs) · **live-streamed**; ballot open **24 hours**, not 48
 **Result: MEDEIROS 88.1% – 11.9% HORSERADISH (+76.2)** — the **largest margin of the tournament so far**, exceeding round 1's biggest (+89.1 was Tejada's, so second-largest overall; largest of round 2). Chris's unscored call was **Medeiros on polish and reach** — correct, and by 76 points
-**Vault relevance:** [Word War series hub](./word-war-debate-series.md), [The Load-Bearing Word](./the-load-bearing-word.md), [The Negative's Easy Burden](../philosophy/tangents/the-negatives-easy-burden.md)
+**Vault relevance:** [Word War series hub](./word-war-debate-series.md), [The Load-Bearing Word](./the-load-bearing-word.md), [The Negative's Easy Burden](../philosophy/tangents/the-negatives-easy-burden.md), [Where Everything Is Going](../where-everything-is-going.md#case-the-china-chip-ban) (the risk-bearing principle applied to grants and tax breaks)
 
 ---
 
