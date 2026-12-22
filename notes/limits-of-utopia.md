@@ -9,7 +9,7 @@ title: "The Limits of Utopia: A Defense of Human Nature, Markets, and Freedom"
 > Co-written with Copilot, October 2025. A critique of AI-managed societies and a defense of markets, risk, and human imperfection.
 
 **Co-Author:** Microsoft Copilot
-**Links:** [Value and Profit](../research/economics/value-and-profit.md), [Risk and Entrepreneurship](../research/economics/risk-and-entrepreneurship.md), [LLM Grounding Problem](../research/llm-grounding-problem.md), [Cyborg Model](../research/cyborg-model.md), [Words of Wisdom](./words-of-wisdom.md)
+**Links:** [Value and Profit](../research/economics/value-and-profit.md), [Risk and Entrepreneurship](../research/economics/risk-and-entrepreneurship.md), [LLM Grounding Problem](../research/llm-grounding-problem.md), [Cyborg Model](../research/cyborg-model.md), [Words of Wisdom](./words-of-wisdom.md), [Where Everything Is Going](../research/where-everything-is-going.md) (the forecast this feeds)
 
 ---
 

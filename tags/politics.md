@@ -64,3 +64,5 @@ permalink: /tags/politics/
 - [Arthur Laffer Interview — "All I Think About Is Incentives"](../research/debates/laffer-interview-incentives.md) — incentives as the whole of economics; pressed on monopoly, 2008, China and the pre-1913 tariff state
 - [Protection Against the Gradient](../research/philosophy/dynamics/protection-against-the-gradient.md) — Chris's entropy thesis: borders/tariffs/moats/trust as local order against equalizing flows; owners-vs-workers split; last-round reputation problem
 - [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md) — A YouTube channel that drops 100 people of one "type" and 100 of an opposing type on an island (or two), runs an agent-based society sim for 1,000 years, narrates one run, then…
+- [AI & America (Yarvin vs. Allen)](../research/debates/yarvin-allen-ai-america-amfest.md) — tool vs. god, ending on human displacement; right to refuse vs. work reserved by law
+- [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it

@@ -11,7 +11,7 @@ permalink: /tags/_index/
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
 - [agents](./agents.md) — 28 files
-- [ai](./ai.md) — 67 files
+- [ai](./ai.md) — 69 files
 - [assembly](./assembly.md) — 17 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
@@ -19,7 +19,7 @@ permalink: /tags/_index/
 - [c](./c.md) — 1 file
 - [career](./career.md) — 8 files
 - [chess-engine](./chess-engine.md) — 3 files
-- [civilizational-cycles](./civilizational-cycles.md) — 17 files
+- [civilizational-cycles](./civilizational-cycles.md) — 18 files
 - [claude](./claude.md) — 5 files
 - [code-golf](./code-golf.md) — 1 file
 - [cognitive-motor](./cognitive-motor.md) — 1 file
@@ -29,10 +29,10 @@ permalink: /tags/_index/
 - [constitutional-law](./constitutional-law.md) — 4 files
 - [crypto](./crypto.md) — 1 file
 - [cyborg](./cyborg.md) — 11 files
-- [debates](./debates.md) — 97 files
+- [debates](./debates.md) — 98 files
 - [decompilation](./decompilation.md) — 6 files
 - [defi](./defi.md) — 1 file
-- [economics](./economics.md) — 123 files
+- [economics](./economics.md) — 125 files
 - [education](./education.md) — 3 files
 - [entrepreneurship](./entrepreneurship.md) — 1 file
 - [epistemology](./epistemology.md) — 111 files
@@ -70,7 +70,7 @@ permalink: /tags/_index/
 - [opus-4-6](./opus-4-6.md) — 1 file
 - [peikoff](./peikoff.md) — 17 files
 - [philosophy](./philosophy.md) — 221 files
-- [politics](./politics.md) — 57 files
+- [politics](./politics.md) — 59 files
 - [praxis](./praxis.md) — 3 files
 - [profit](./profit.md) — 1 file
 - [projects](./projects.md) — 3 files

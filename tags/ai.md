@@ -74,3 +74,5 @@ permalink: /tags/ai/
 - [The AI Decomp Wave — Outside Confirmation](../research/ai-decomp-wave.md) — agent decompilation's "answer key" = the vault's correctness oracle; flashy ports/mods vs. mechanics; idea/expression legality
 - [CyborgDJ as Controller — the Interface Between Inference and the Engines](../research/cyborgdj-inference-interface.md) — dj-score as an MCP tool surface with CyborgDJ as the controller (decided 2026-10-21); inference calls tools when planning (REA-style) but configures a deterministic sweep for knob tuning (Zelda-style); the 300/450 Hz pair as the scorer's known answer
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — agents and cat–owner pairs both grow a codebook by use; strangers decode at chance; prescribe the protocol or inherit one you can't read
+- [AI & America (Yarvin vs. Allen)](../research/debates/yarvin-allen-ai-america-amfest.md) — tool vs. god, ending on human displacement; right to refuse vs. work reserved by law
+- [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it

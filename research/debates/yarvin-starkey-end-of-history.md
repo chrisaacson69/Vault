@@ -11,7 +11,7 @@ title: "The End of the End of History — Curtis Yarvin (Oakeshott Lectures, Oxf
 **Source:** [YouTube video](https://www.youtube.com/watch?v=zXYl-RLNhk0) (1:19:20, uploaded 2025-11-03, 61K views)
 **Venue:** Sheldonian Theatre, Oxford — Oakeshott Lectures 2025
 **Participants:** Curtis Yarvin (lecturer), David Starkey (respondent — historian)
-**Links:** [The Godel Governance Problem](../philosophy/dynamics/the-godel-governance-problem.md), [Civilizational Cycles](../philosophy/dynamics/civilizational-cycles/README.md), [Opposing Forces](../philosophy/dynamics/opposing-forces.md), [Press Freedom and Governance](../philosophy/dynamics/press-freedom-and-governance.md), [Registration and Scope Creep](../philosophy/morality/legal-theory/registration-and-scope-creep.md), [Technology-Governance Gap](../philosophy/dynamics/technology-governance-gap.md)
+**Links:** [The Godel Governance Problem](../philosophy/dynamics/the-godel-governance-problem.md), [Civilizational Cycles](../philosophy/dynamics/civilizational-cycles/README.md), [Opposing Forces](../philosophy/dynamics/opposing-forces.md), [Press Freedom and Governance](../philosophy/dynamics/press-freedom-and-governance.md), [Registration and Scope Creep](../philosophy/morality/legal-theory/registration-and-scope-creep.md), [Technology-Governance Gap](../philosophy/dynamics/technology-governance-gap.md), [AI & America — Yarvin vs. Allen](./yarvin-allen-ai-america-amfest.md) (Yarvin on AI, 2026)
 
 ## Context
 

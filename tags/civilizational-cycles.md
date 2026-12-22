@@ -24,3 +24,4 @@ permalink: /tags/civilizational-cycles/
 - [Plato's Ship of State — Charisma Over Competence](../research/debates/plato-ship-of-state-charisma-ratchet.md) — delegation is the ratchet; charisma-over-competence is how grading fails
 - [Failure as Mandate](../research/philosophy/dynamics/failure-as-mandate.md) — failure becomes the case for more authority when competition and customer grading are both missing
 - [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md) — A YouTube channel that drops 100 people of one "type" and 100 of an opposing type on an island (or two), runs an agent-based society sim for 1,000 years, narrates one run, then…
+- [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it
