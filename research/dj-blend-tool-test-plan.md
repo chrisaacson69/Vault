@@ -63,6 +63,13 @@ Decision to make in Phase 0: extend `env1` (torch + audio-separator + beat_this)
 `env_mir` for the neural tools. Prefer one env; the cross-repo duplication noted in the EQ page came from
 having several.
 
+**RTX 5060 Ti box (2026-10-19):** two envs, one per role. `env1` (3.14: librosa 1.0.0, pyrekordbox 0.5.0,
+pygame-ce, because `pygame` has no 3.14 wheel) and `env_demucs` as the single torch env (torch 2.11+cu128,
+demucs 4.1, `beat_this` 1.1.0), which takes the place of `env_mir`. librosa and pyrekordbox are newer than
+Phase 3's, so re-score before comparing numbers. `beat_this` smoke test on a synthetic 124 BPM kick: beats
+within 5 ms (raw tempo 125.00 is its 50 fps quantization); downbeats on a click are meaningless, and real
+tracks are the test. No Rekordbox on this box yet.
+
 ## Phases — ordered by value per effort
 
 The calibration page's rule governs the order: **the repeat-trial noise floor is run first**, because it
