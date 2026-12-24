@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-24
 
+**Ingest: LEST, 3D on a stock C64, plus a rules comparison.** [LEST](../research/gaming/lest-c64-character-mode-3d.md) types its walls as character codes, the reverse of Elite's NES trick, and was written with Claude. Read from the repo as well as the video: the commits credit both sides with ideas, and the video's "wrong sum made the picture better" story was withdrawn by the project the same day. [Its testing rules against ours](../method/lest-testing-vs-re-rules.md) is a draft with four proposed additions, none adopted.
+
 **Ingest: Zelda on a stock C64.** Both videos so far from C64 LvlUp became [one page](../research/gaming/zelda-c64-port.md): a from-scratch rebuild with no AI and no ROM dumps, six months in. Chris: the approach is fine, since the hardware differences make a direct port hard, and the ROM art could still serve as a source to translate. The page adds what the videos leave out (the clock gap; the play area fits the C64's grid) and sorts ports into three kinds: carry the code, the source or VM, or only the behavior.
 
 ## 2026-12-22

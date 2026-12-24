@@ -7,7 +7,7 @@ created: 2026-12-24
 
 **Source:** [Ep. 1, "Can I Port The Legend of Zelda to a Commodore 64?"](<../../raw/videos/2026-12-24 c64-lvlup-ep1-can-i-port-zelda-to-c64.md>) (2026-12-11, 7:21), <https://www.youtube.com/watch?v=OM0Yyd0pTfY>
 **Source:** [Ep. 2, "NES vs C64: Two 6502 8-Bit Machines"](<../../raw/videos/2026-12-24 c64-lvlup-ep2-nes-vs-c64.md>) (2026-12-19, 10:28), <https://www.youtube.com/watch?v=WQrO_fFClco>
-**Links:** [Zelda1-decompiler](../../projects/game-annotation/zelda1/README.md) · [An AI Speedruns NES Zelda](./zelda-ai-speedrun-harness.md) · [NA1 on SNES, compiled native](./na1-snes-native-port.md) · [KOEI's portable VM](./koei-snes-portable-vm.md) · [NES PPU reference](../nes/ppu-reference.md)
+**Links:** [LEST](./lest-c64-character-mode-3d.md) (the same machine, with AI) · [Zelda1-decompiler](../../projects/game-annotation/zelda1/README.md) · [An AI Speedruns NES Zelda](./zelda-ai-speedrun-harness.md) · [NA1 on SNES, compiled native](./na1-snes-native-port.md) · [KOEI's portable VM](./koei-snes-portable-vm.md) · [NES PPU reference](../nes/ppu-reference.md)
 
 *Read from the captions only; the footage was not reviewed. Status claims are the author's.*
 

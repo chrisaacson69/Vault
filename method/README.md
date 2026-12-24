@@ -26,6 +26,8 @@ permalink: /method/
 
 - **[The RE Build Tool](./re-controller.md)** — the build tool for disassembly projects: a phase manual with a gate per phase (emu-harness `PHASES.md`) plus the `status` verb over each project's own `re-roadmap.toml`, the [CyborgDJ controller](../research/cyborgdj-inference-interface.md) pattern applied to RE. Folds in the projects' lessons ([by phase](./re-controller-lessons.md)); first trial on Mappy.
 
+- **[LEST's Testing Rules vs. Our RE Rules](./lest-testing-vs-re-rules.md)** — *(draft)* a solo C64 project written with Claude reached much of our rulebook on its own; what it has that we don't state (question-to-tool table, held-out half, the eye vetoes but never approves) and four proposed additions
+
 ## Where this sits in the web
 
 This is part of the larger *"how computer science & engineering is changing under these tools"* theme — the same neighborhood as [LLM grounding](../research/llm-grounding-problem.md), [principled LLM code](../research/principled-llm-code.md), the hierarchy-vs-web question, and the project case studies. In a web vault a node's identity is its **links**, not its folder — so reach these from wherever the thread leads.

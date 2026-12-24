@@ -35,3 +35,5 @@ permalink: /tags/agents/
 - [CyborgDJ as Controller — the Interface Between Inference and the Engines](../research/cyborgdj-inference-interface.md) — dj-score as an MCP tool surface with CyborgDJ as the controller (decided 2026-10-21); inference calls tools when planning (REA-style) but configures a deterministic sweep for knob tuning (Zelda-style); the 300/450 Hz pair as the scorer's known answer
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — the swarm-language observation read as Shannon: shared state is the decoder, compression rises with shared history, encoding fits the receiver
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
+- [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude
+- [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md) — draft comparison, with four proposed additions

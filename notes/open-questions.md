@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1130 questions on 242 pages — 1042 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1135 questions on 244 pages — 1047 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -27,7 +27,7 @@ title: "Open Questions Registry"
 ## Marker drift
 > Says resolved/answered in its text but isn't struck through, so it counts as open.
 
-- `31716a` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L207 — Mappy: what does phase manipulation buy?
+- `31716a` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L208 — Mappy: what does phase manipulation buy?
 
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
@@ -55,7 +55,7 @@ title: "Open Questions Registry"
 - `3195ec` [zappatic MOO1 RE stream — Part 7a+7b notes](../research/gaming/moo1/zappatic-stream/part07.md) L161 — Ghidra relocation: *(2026-10-16)*
 - `98d497` [Data-First RE](../method/data-first-re.md) L90 — Is the MOO1 STARMAP image one relocation delta, or overlaid? *(2026-10-16)*
 - `7999cb` [Hangman: Solving Both Sides — and the One Parameter That Separates Two Methods](../research/gaming/hangman-solving-both-sides.md) L143 — The direct sequel is coming. *(2026-10-12)*
-- `ebf513` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L206 — Mappy's demo script in a real game: *(2026-10-02)* *(no link)*
+- `ebf513` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L207 — Mappy's demo script in a real game: *(2026-10-02)* *(no link)*
 - `49c978` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L58 — The edge where law weighs a motive. *(2026-09-29)*
 - `5b3cb2` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L53 — Preference vs. anti-social behavior: where is the harm boundary? *(2026-09-29)*
 - `5afa6a` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L50 — Where does pressure become dictating? *(2026-09-29)* *(no link)*
@@ -116,6 +116,10 @@ title: "Open Questions Registry"
 
 ### [Data-First RE](../method/data-first-re.md)
 - `ca748b` L91 — Which DOS debugging stack gives watchpoints + scripting without building a front-end (DOSBox-X debugger, DOSBox-Staging, Ghidra + emulator bridge)? S…
+
+### [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md)
+- `11849a` L58 — Do any of our existing DO-NOT-RETRY lines lack a measurement? An audit would show whether proposal 1 fixes a real problem.
+- `ffa9ee` L59 — Do the NA1 benches already separate tuning seeds from test seeds? Not checked for this draft.
 
 ### [The RE Build Tool](../method/re-controller.md)
 - `d70906` L622 — Does a third naming pass, after bottom-up and top-down, add value? (2026-10-28: top-down, the second pass, did. 41 renames came from the 97 riskiest…
@@ -856,15 +860,15 @@ title: "Open Questions Registry"
 - `62b602` L263 — G7: does Demucs separate this library's synth layers well enough to train on, or does other need a finer separator first? And do any of the stem-cond…
 
 ### [Arithmetic Scarcity and the 3D Problem](../research/gaming/arithmetic-scarcity-3d.md)
-- `94ec0f` L256 — The measured coprocessor gap is 9×, not 25-35×
-- `300b6f` L257 — Where exactly does Doom's perspective divide happen,
-- `00999f` L258 — The art-budget crossover for strategy 4
-- `638496` L259 — Did anyone blend 1 and 3?
-- `f4ecf0` L260 — Does Elite's log-table multiply beat Stellar 7's polar trick on cycles?
-- `651cac` L261 — What is the next phase-A workload?
-- `9212bd` L262 — Run the search backwards — what was the first multiply?
-- `2aa268` L263 — Survivorship caveat on the whole taxonomy.
-- `9f3e5b` L264 — One negative specimen, anecdotal.
+- `94ec0f` L258 — The measured coprocessor gap is 9×, not 25-35×
+- `300b6f` L259 — Where exactly does Doom's perspective divide happen,
+- `00999f` L260 — The art-budget crossover for strategy 4
+- `638496` L261 — Did anyone blend 1 and 3?
+- `f4ecf0` L262 — Does Elite's log-table multiply beat Stellar 7's polar trick on cycles?
+- `651cac` L263 — What is the next phase-A workload?
+- `9212bd` L264 — Run the search backwards — what was the first multiply?
+- `2aa268` L265 — Survivorship caveat on the whole taxonomy.
+- `9f3e5b` L266 — One negative specimen, anecdotal.
 
 ### [BattleValue — A Universal Combat Comparison Metric](../research/gaming/battle-value.md)
 - `325862` L339 — Does BV generalize to non-symmetric combat?
@@ -921,6 +925,11 @@ title: "Open Questions Registry"
 - `23cf60` L140 — Does the flatness reversal generalize?
 - `98b13b` L141 — Adversarial Wordle.
 - `6c6b71` L142 — Is "collapse the space as a weapon" already in the vault under another name?
+
+### [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md)
+- `a9b819` L63 — Would LEST's source serve as the grounded strategy-3 specimen the 3D hub lacks, ahead of walking Doom?
+- `3a9301` L64 — Did the TI-99/4A's TMS9900 have hardware multiply and divide? The hub lists none on the 8-bit CPUs; a 16-bit home machine with both would be a new ro…
+- `71b06d` L65 — Will C64 demo coders beat the renderer? Outside contributions were already merged by 2026-12-17.
 
 ### [LLM Game Benchmark — Outline](../research/gaming/llm-game-benchmark.md)
 - `91c86a` L123 — Minimum game count per model to produce a stable signature? Likely 3+ per game for verification-axis games, more for the deduction games where varian…
@@ -1138,10 +1147,10 @@ title: "Open Questions Registry"
 - `a93fd0` L85 — Yellow learnsets:
 
 ### [Gaming](../research/gaming/README.md)
-- `7da029` L156 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
-- `27fa1f` L157 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
-- `9248d2` L158 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
-- `a064de` L159 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
+- `7da029` L157 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
+- `27fa1f` L158 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
+- `9248d2` L159 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
+- `a064de` L160 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
 
 ### [Catan — Perfect Play vs Board Odds vs Forced Win](../research/gaming/sim-channels/catan.md)
 - `ae0055` L124 — Does Forced Win's +13 from "never end a turn on more than 7 cards" survive against a baseline that already manages its hand?
@@ -1183,11 +1192,11 @@ title: "Open Questions Registry"
 - `9db406` L80 — Hard mode as a constraint lens:
 
 ### [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md)
-- `31716a` L207 — Mappy: what does phase manipulation buy?
-- `46a868` L208 — Frame 57,318:
-- `b26d5b` L209 — Verify screen scrolling against the disassembly:
-- `dd5535` L210 — Specimens not yet filed:
-- `ff32ad` L211 — A bot on our decompiled source
+- `31716a` L208 — Mappy: what does phase manipulation buy?
+- `46a868` L209 — Frame 57,318:
+- `b26d5b` L210 — Verify screen scrolling against the disassembly:
+- `dd5535` L211 — Specimens not yet filed:
+- `ff32ad` L212 — A bot on our decompiled source
 
 ### [Zelda on a Stock Commodore 64: a From-Scratch Port, Watched as It Happens](../research/gaming/zelda-c64-port.md)
 - `3f3512` L63 — Where do his enemy behavior, drop rates and damage values come from, if not the ROM? Episode 3 (tools and reference material) should say.

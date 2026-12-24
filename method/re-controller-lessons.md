@@ -13,7 +13,7 @@ title: "RE Build Tool Lessons"
 > 2026-10-26 into emu-harness (`PHASES.md` §5, `workflows/`); one citing `/nobunaga` came from the skill now in
 > the na1-decompiler repo.
 
-**Links:** [The RE Build Tool](./re-controller.md)
+**Links:** [LEST's testing rules vs. ours](./lest-testing-vs-re-rules.md) (draft) · [The RE Build Tool](./re-controller.md)
 
 **Source keys.** `mem:<slug>` = a memory topic file (local, not in this repo). `<repo>:<path>` = a title
 repo by logical name (resolve through `.claude/local-paths.md`). Vault pages are linked. Kind:

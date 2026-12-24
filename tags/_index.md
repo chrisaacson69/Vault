@@ -7,12 +7,12 @@ permalink: /tags/_index/
 # Tag Index
 > Master list of all tags used across the vault.
 
-- [6502](./6502.md) — 27 files
+- [6502](./6502.md) — 28 files
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
-- [agents](./agents.md) — 28 files
+- [agents](./agents.md) — 30 files
 - [ai](./ai.md) — 69 files
-- [assembly](./assembly.md) — 18 files
+- [assembly](./assembly.md) — 19 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
 - [battletech](./battletech.md) — 1 file
@@ -43,10 +43,10 @@ permalink: /tags/_index/
 - [free-markets](./free-markets.md) — 24 files
 - [free-will](./free-will.md) — 7 files
 - [game-ai](./game-ai.md) — 36 files
-- [game-design](./game-design.md) — 11 files
+- [game-design](./game-design.md) — 12 files
 - [game-theory](./game-theory.md) — 56 files
-- [games](./games.md) — 86 files
-- [grounding](./grounding.md) — 16 files
+- [games](./games.md) — 87 files
+- [grounding](./grounding.md) — 17 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
 - [javascript](./javascript.md) — 1 file
@@ -59,7 +59,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 38 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 29 files
+- [methodology](./methodology.md) — 30 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
@@ -77,7 +77,7 @@ permalink: /tags/_index/
 - [python](./python.md) — 22 files
 - [pytorch](./pytorch.md) — 2 files
 - [religion](./religion.md) — 18 files
-- [reverse-engineering](./reverse-engineering.md) — 51 files
+- [reverse-engineering](./reverse-engineering.md) — 52 files
 - [risk](./risk.md) — 6 files
 - [scope-confusion](./scope-confusion.md) — 15 files
 - [simulation](./simulation.md) — 24 files

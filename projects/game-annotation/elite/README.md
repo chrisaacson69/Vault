@@ -8,7 +8,7 @@ created: 2026-08-05
 > title** — this one exists to answer a single architectural question: *how do you draw a wireframe
 > 3D game on a console that can only display 8×8 tiles?*
 
-**Links:** the theory → [Arithmetic Scarcity and the 3D Problem](../../../research/gaming/arithmetic-scarcity-3d.md) ·
+**Links:** the reverse trick → [LEST on the C64](../../../research/gaming/lest-c64-character-mode-3d.md) · the theory → [Arithmetic Scarcity and the 3D Problem](../../../research/gaming/arithmetic-scarcity-3d.md) ·
 the NES siblings → [game-annotation series](../README.md) ·
 platform reference → [NES Mappers](../../../research/nes/mappers-reference.md) ·
 project SDK → [projects/CLAUDE.md](../../CLAUDE.md).

@@ -9,7 +9,7 @@ permalink: /research/gaming/arithmetic-scarcity-3d/
 # Arithmetic Scarcity and the 3D Problem
 > Fast arithmetic was **priced, not assumed** — an option box on minicomputers, a separate chip on early PCs, absent entirely on 8-bit CPUs. Real-time 3D is the workload that can't route around it, so games became the forcing function. Four distinct strategies emerged, the choice between them was economic rather than technical — and the cycle never ended: EAE → 8087 → GPU → NPU is one pattern running four times.
 
-**Links:** [Battlezone (1980) — 3D Without a Multiply Instruction](./battlezone-mathbox.md) *(specimen #1, grounded)*, [Stellar 7 (1983) — The Same Game Without the Coprocessor](./stellar7-software-3d.md) *(specimen #2, grounded — the control)*, [Gaming](./README.md), [Breaking Down an SNES Cart](./snes-cartridge-teardown.md), [Computation and Information Theory](../computation-and-information.md), [The Dominance-Frontier Lens](../dominance-frontier-lens.md)
+**Links:** [LEST (2026)](./lest-c64-character-mode-3d.md) *(open-source strategy 3/4 blend, not yet walked)* · [Battlezone (1980) — 3D Without a Multiply Instruction](./battlezone-mathbox.md) *(specimen #1, grounded)*, [Stellar 7 (1983) — The Same Game Without the Coprocessor](./stellar7-software-3d.md) *(specimen #2, grounded — the control)*, [Gaming](./README.md), [Breaking Down an SNES Cart](./snes-cartridge-teardown.md), [Computation and Information Theory](../computation-and-information.md), [The Dominance-Frontier Lens](../dominance-frontier-lens.md)
 
 **Status:** hub page. Specimens #1 (Battlezone) and #2 (Stellar 7) are fully grounded in primary source, and together form a near-controlled A/B. Strategies 3 and 4 are **stubs** — the claims are sourced, but no disassembly has been walked. Marked inline so the difference stays visible.
 
@@ -175,6 +175,8 @@ The insight here isn't a faster multiply; it's **deciding what the level editor 
 **A correction worth carrying:** Doom is [commonly called a raycaster, and isn't one](https://twobithistory.org/2019/11/06/doom-bsp.html) in the Wolf3D sense. Visibility comes from a **BSP tree built offline by the node builder** — the level designer's compile step does the sorting work that a renderer would otherwise redo 35 times a second. Doom then traverses that tree front-to-back and traces per screen *column*. It's precomputation (strategy 4) applied to *visibility* rather than to pixels, wrapped around a per-column renderer.
 
 That makes Doom the most interesting entry in the taxonomy: it's the only one that spends a **fourth** resource — *build time* — and it's the one whose constraint list reads like a design document rather than an optimization.
+
+**A smaller specimen is available:** [LEST](./lest-c64-character-mode-3d.md) (2026), a C64 raycaster with open source and design notes. Grid walls, one wall height and a mirrored view keep the math reachable at 1 MHz. Read from its notes and commits, not walked.
 
 *(Grounding available: id released the Doom source in 1997. Not yet walked. The claim to verify first is the exact form of the per-column perspective divide and how much of it is table-driven.)*
 

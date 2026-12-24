@@ -92,3 +92,4 @@ permalink: /tags/games/
 - [The Margin Sets the Intelligence — Weak Positions Are Where Players Separate](../research/gaming/margin-sets-player-intelligence.md) — how much intelligence a player needs grows as its margin shrinks: from a strong start every move survives and methods tie; Saito (NA1) goes 1.7% script → 6.7% rule order → 8.3% formula-EV player. Develop smarter players on weak positions
 - [bw-combat-matrix](../projects/bw-combat-matrix/README.md) — Equal-cost counter matrix for every Brood War unit pair: exact per-hit duels scored by Lanchester's square law.
 - [Zelda on a Stock Commodore 64: a From-Scratch Port](../research/gaming/zelda-c64-port.md) — from-scratch NES Zelda port to a stock C64; the hardware gap and three ways to move a game
+- [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude

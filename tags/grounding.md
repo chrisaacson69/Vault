@@ -23,3 +23,4 @@ permalink: /tags/grounding/
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — the stranger is the session-based agent with no state: the same signal is message to the owner, noise to the outsider
 - [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md) — which part of a recording is signal flips with the label (purr = identity, meow = situation)
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
+- [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md) — draft comparison, with four proposed additions
