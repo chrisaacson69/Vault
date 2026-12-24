@@ -6,20 +6,22 @@ Mid-level handler for extracting content from video sources. Called by content-e
 
 ---
 
-## ⚠ READ FIRST — on this machine, YouTube does not go through `yt-dlp`
+## ⚠ READ FIRST — the YouTube route depends on the network
 
-`www.youtube.com` is **SNI-blocked on TLS-over-TCP**, so `yt-dlp`, `curl` and `WebFetch` all die at the
-handshake. This is settled, re-verified **2026-09-07**, and must not be re-debugged — see
-*Fallback: yt-dlp cannot connect at all* below for the full list of tested dead ends.
+**Check `.claude/local-paths.md` → "Network" for this machine's route.** It is per-machine and
+gitignored, so a fact about one network never travels to the other.
 
-**So for any YouTube transcript, the FIRST command is:**
+| Network | First command for a YouTube transcript |
+|---|---|
+| **Unfiltered** (home) | `yt-dlp`, as in the sections below |
+| **Work** (SNI-blocks `www.youtube.com`) | `py -3 tools/fetch-youtube-transcript.py "<url-or-id>" "<out-path>.txt"` |
 
-```bash
-py -3 tools/fetch-youtube-transcript.py "<url-or-id>" "<out-path>.txt"
-```
+**No entry?** Try `yt-dlp` once. If it dies at the TLS handshake, you are on the filtered network:
+switch to the tool, record the route in `local-paths.md`, and do not debug `yt-dlp` — see
+*Fallback: yt-dlp cannot connect at all* below for the tested dead ends.
 
-It works (1,552 cues, first try, 2026-09-07). Everything in the `yt-dlp` sections below applies to
-**non-YouTube sources** and to **unfiltered networks**. Do not spend a turn rediscovering this.
+*Work route verified 2026-09-07 (1,552 cues); home route verified 2026-12-21 (`yt-dlp` 2026.12.12,
+metadata and auto-captions).*
 
 ---
 
