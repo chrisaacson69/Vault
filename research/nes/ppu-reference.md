@@ -8,7 +8,7 @@ title: "PPU Reference (NES)"
 # PPU Reference (NES)
 > Load-bearing facts about the Picture Processing Unit (Ricoh 2C02) for reading NES source code. Curated from nesdev.org/wiki.
 
-**Links:** [NES Research](./README.md), [APU Reference](./apu-reference.md), [Mappers Reference](./mappers-reference.md), [TIA Reference (comparison)](../atari-2600/tia-reference.md), [Game Annotation Series](../../projects/game-annotation/README.md)
+**Links:** [Zelda on a stock C64](../gaming/zelda-c64-port.md) · [NES Research](./README.md), [APU Reference](./apu-reference.md), [Mappers Reference](./mappers-reference.md), [TIA Reference (comparison)](../atari-2600/tia-reference.md), [Game Annotation Series](../../projects/game-annotation/README.md)
 
 ## The big picture — PPU is *not* a frame buffer (but kinda)
 

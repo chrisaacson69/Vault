@@ -10,7 +10,7 @@ created: 2026-07-08
 > release is a **faithful port + facelift**, not a mechanics rewrite. Reversing the VM from *both* sides
 > of a port makes each reconstruction the other's oracle.
 
-**Links:** [How KOEI's NES AI & combat evolved](./koei-ai-combat-evolution.md) (the five-decompiler NES
+**Links:** [Zelda on a stock C64](./zelda-c64-port.md) · [How KOEI's NES AI & combat evolved](./koei-ai-combat-evolution.md) (the five-decompiler NES
 study this extends to the SNES line) · **[the exception — Nobunaga's Ambition SNES compiled to *native*, no VM](./na1-snes-native-port.md)** (the one KOEI SNES port that does *not* carry this portable VM) · [SNES cartridge teardown](./snes-cartridge-teardown.md) (the
 method entry point) · [L'Empereur — the two-tier turn](./lempereur-two-tier-turn.md) · [DREAM goto-free
 structuring](../reverse-engineering/dream-goto-free-structuring.md) (the decompiler-output experiment) ·

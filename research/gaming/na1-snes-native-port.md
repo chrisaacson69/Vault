@@ -10,7 +10,7 @@ created: 2026-07-15
 > port, **compiled directly to native 65C816**. Same game, two *compile targets* — bytecode on NES,
 > native on SNES — which is exactly what makes a clean C-to-C comparison possible.
 
-**Links:** the rule this is the exception to → [KOEI's portable VM (ROTK2 SNES)](./koei-snes-portable-vm.md) ·
+**Links:** the opposite kind of port, behavior only → [Zelda on a stock C64](./zelda-c64-port.md) · the rule this is the exception to → [KOEI's portable VM (ROTK2 SNES)](./koei-snes-portable-vm.md) ·
 the method entry → [SNES cartridge teardown](./snes-cartridge-teardown.md) · the NES original (the oracle
 for *difference*, not answers) → the `na1-decompiler` repo · the full NES↔SNES grade →
 [grading two blind reverse-engineerings](./na1-nes-snes-blind-regrade.md) · [DREAM goto-free structuring](../reverse-engineering/dream-goto-free-structuring.md)

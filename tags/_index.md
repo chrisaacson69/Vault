@@ -7,12 +7,12 @@ permalink: /tags/_index/
 # Tag Index
 > Master list of all tags used across the vault.
 
-- [6502](./6502.md) — 26 files
+- [6502](./6502.md) — 27 files
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
 - [agents](./agents.md) — 28 files
 - [ai](./ai.md) — 69 files
-- [assembly](./assembly.md) — 17 files
+- [assembly](./assembly.md) — 18 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
 - [battletech](./battletech.md) — 1 file
@@ -45,7 +45,7 @@ permalink: /tags/_index/
 - [game-ai](./game-ai.md) — 36 files
 - [game-design](./game-design.md) — 11 files
 - [game-theory](./game-theory.md) — 56 files
-- [games](./games.md) — 85 files
+- [games](./games.md) — 86 files
 - [grounding](./grounding.md) — 16 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
@@ -64,7 +64,7 @@ permalink: /tags/_index/
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
 - [natural-law](./natural-law.md) — 15 files
-- [nes](./nes.md) — 23 files
+- [nes](./nes.md) — 24 files
 - [nobunagas-ambition](./nobunagas-ambition.md) — 7 files
 - [objectivism](./objectivism.md) — 30 files
 - [opus-4-6](./opus-4-6.md) — 1 file

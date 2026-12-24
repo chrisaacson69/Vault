@@ -24,3 +24,4 @@ permalink: /tags/assembly/
 - [NA1 — Nobunaga's Ambition (NES)](../projects/game-annotation/nes/na1/README.md) — The bytecode-VM decompiler that outgrew annotation and became the series' crucible.
 - [NES / Famicom — system node](../projects/game-annotation/nes/README.md) — The 6502 + PPU substrate and every title decompiled on it.
 - [The comparison studies — paired deep-reads](../projects/game-annotation/comparisons/README.md) — The four titles the series started as, organized in **paired comparisons**.
+- [Zelda on a Stock Commodore 64: a From-Scratch Port](../research/gaming/zelda-c64-port.md) — from-scratch NES Zelda port to a stock C64; the hardware gap and three ways to move a game

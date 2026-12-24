@@ -192,6 +192,7 @@ All four robust logs replay from power-on to the goal. **The search seed's varia
 Beam helps a single phase clearly. **Planned routes lost to the beam's own choice of order**, because the cost model is wrong: one same-floor hop on the top floor (item 4 → 0) took 771 frames, so geometry (trampoline shafts, doors) dominates distance. The route idea needs a measured travel-time graph, converted from the decoded level data (ch8), not a guessed metric. All logs replay from power-on.
 
 ## Vault Connections
+- [Zelda on a Stock Commodore 64](./zelda-c64-port.md) — the same game rebuilt by observation, with no ROM and no AI: the opposite end of the grounding ranking
 - **The build:** [emu-harness](../../projects/game-annotation/emu-harness/README.md): backends (Mesen 2, BizHawk) × machines (NES); began 2026-10-01 as `mesen-harness` + `nes-harness`, merged 2026-10-02 (Decision 2)
 - [Oracles Are Objective Functions](../oracles-as-objective-functions.md) — the scoring loopholes (walked out and called the room "cleared"; never attacked) are the *wrong objective* box
 - [Slay — Evaluation](./slay-evaluation.md) — eval beats depth

@@ -11,9 +11,17 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-24
+
+**Ingest: Zelda on a stock C64.** Both videos so far from C64 LvlUp became [one page](../research/gaming/zelda-c64-port.md): a from-scratch rebuild with no AI and no ROM dumps, six months in. Chris: the approach is fine, since the hardware differences make a direct port hard, and the ROM art could still serve as a source to translate. The page adds what the videos leave out (the clock gap; the play area fits the C64's grid) and sorts ports into three kinds: carry the code, the source or VM, or only the behavior.
+
 ## 2026-12-22
 
 **Debate + new topic.** [AI & America — Yarvin vs. Allen](../research/debates/yarvin-allen-ai-america-amfest.md) reviewed, discussed and closed (`folded-in`). It opened [Where Everything Is Going](../research/where-everything-is-going.md), Chris's forecast in draft, still `pending`: work shifts, government can't keep up and should get out of the way, and AI likely triggers the next cycle. The discussion continues there on economics and culture. Its first case, the China chip ban, covers the ban as [Lazy Law](../research/philosophy/morality/legal-theory/lazy-law.md) and incentive bidding as a net-negative prisoner's dilemma.
+
+## 2026-12-21
+
+**🔧 Tooling: the YouTube block is scoped to the work network.** `.claude/shared/video-extract.md` and `/debate-review` said "on this machine", which was wrong on the home machine, where `yt-dlp` works. Both now route by network, and each machine records its own route in the gitignored `.claude/local-paths.md`.
 
 ## 2026-12-16
 

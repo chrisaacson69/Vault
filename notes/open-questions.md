@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1127 questions on 241 pages — 1039 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1130 questions on 242 pages — 1042 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -27,7 +27,7 @@ title: "Open Questions Registry"
 ## Marker drift
 > Says resolved/answered in its text but isn't struck through, so it counts as open.
 
-- `31716a` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L206 — Mappy: what does phase manipulation buy?
+- `31716a` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L207 — Mappy: what does phase manipulation buy?
 
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
@@ -55,7 +55,7 @@ title: "Open Questions Registry"
 - `3195ec` [zappatic MOO1 RE stream — Part 7a+7b notes](../research/gaming/moo1/zappatic-stream/part07.md) L161 — Ghidra relocation: *(2026-10-16)*
 - `98d497` [Data-First RE](../method/data-first-re.md) L90 — Is the MOO1 STARMAP image one relocation delta, or overlaid? *(2026-10-16)*
 - `7999cb` [Hangman: Solving Both Sides — and the One Parameter That Separates Two Methods](../research/gaming/hangman-solving-both-sides.md) L143 — The direct sequel is coming. *(2026-10-12)*
-- `ebf513` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L205 — Mappy's demo script in a real game: *(2026-10-02)* *(no link)*
+- `ebf513` [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md) L206 — Mappy's demo script in a real game: *(2026-10-02)* *(no link)*
 - `49c978` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L58 — The edge where law weighs a motive. *(2026-09-29)*
 - `5b3cb2` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L53 — Preference vs. anti-social behavior: where is the harm boundary? *(2026-09-29)*
 - `5afa6a` [No One May Dictate — Partner Choice and Outsider Review](../research/philosophy/morality/no-one-may-dictate.md) L50 — Where does pressure become dictating? *(2026-09-29)* *(no link)*
@@ -667,9 +667,9 @@ title: "Open Questions Registry"
 - `130acf` L86 — The film's "figure it out in the middle" — is that a real answer, or just a feel-good dodge?
 
 ### [DJ Blend Tool Test Plan — Retrieve, Fit, Close the Gaps](../research/dj-blend-tool-test-plan.md)
-- `650e43` L197 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
-- `7417fc` L198 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
-- `9cf424` L199 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
+- `650e43` L204 — Does the Phase 1 JND vary by pair, or is it stable across the catalog? (One pair answers nothing about this.)
+- `7417fc` L205 — Re-summation artifacts of stems remain unmeasured — Phase 2 never renders from stems, so this stays open.
+- `9cf424` L206 — Where does the derived crossover live once computed — in the spec (authored) or computed at render time from the analysis cache (a real dependency on…
 
 ### [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
 - `5c9df1` L107 — Once the renderer reads the library's comb grid, do the hand-set firstbeatsample overrides become unnecessary across the Preach set, or does the ear…
@@ -1123,13 +1123,13 @@ title: "Open Questions Registry"
 - `61c4d0` L106 — Absorption vs recovery: is there a fertility rate at which a side with no reserve matches one with a granary? Both channels show the two resilience m…
 
 ### [The Phase-Agnostic Engine — One Evaluation Across Every Time Scale](../research/gaming/phase-agnostic-evaluation.md)
-- `20b840` L128 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
-- `977156` L129 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
-- `5b232f` L130 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
-- `e3e471` L131 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
-- `467e1f` L132 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
-- `a2fd6d` L133 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
-- `eb2e62` L134 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
+- `20b840` L222 — Is time (T against D) the right currency, and should the score be P(T < D), E[T], or both? How is T estimated before it is measured, from harvest sha…
+- `977156` L223 — Does a single evaluation in this currency reproduce #158's 16 / 8 / 4 / under-a-year delays and #142's +2.54 points a year, with no phase terms?
+- `5b232f` L224 — Why does conversion take 10 years? Serial conquest (one front at a time), the hold line's men, or the send logistics? If serial, is the endgame a sch…
+- `e3e471` L225 — Is the horizon effect behind the attacks that do not stick (#158), and does a retake-window extension price them better than the measured delay?
+- `467e1f` L226 — How do quantity (many quick weak conquests) and quality (one key fief) trade in seasons, and does the answer change with skill level?
+- `a2fd6d` L227 — What is a cornered lord's faction worth as a target premium, and does the attack pricing count it today?
+- `eb2e62` L228 — At what empire size does bullying (sustained full-strength attacks) beat concentration, given the AI's recruit schedule and the chance a third party…
 
 ### [Pokémon Gen 1 — 170,000 Sampled Battles a Fixed Policy Could Solve Exactly](../research/gaming/pokemon-gen1-1v1-tournament.md)
 - `9f2692` L82 — Does Matt publish the full ranking table
@@ -1138,10 +1138,10 @@ title: "Open Questions Registry"
 - `a93fd0` L85 — Yellow learnsets:
 
 ### [Gaming](../research/gaming/README.md)
-- `7da029` L155 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
-- `27fa1f` L156 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
-- `9248d2` L157 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
-- `a064de` L158 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
+- `7da029` L156 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
+- `27fa1f` L157 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
+- `9248d2` L158 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
+- `a064de` L159 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
 
 ### [Catan — Perfect Play vs Board Odds vs Forced Win](../research/gaming/sim-channels/catan.md)
 - `ae0055` L124 — Does Forced Win's +13 from "never end a turn on more than 7 cards" survive against a baseline that already manages its hand?
@@ -1183,11 +1183,16 @@ title: "Open Questions Registry"
 - `9db406` L80 — Hard mode as a constraint lens:
 
 ### [An AI Speedruns NES Zelda — the Harness, the Journal, and What Transfers](../research/gaming/zelda-ai-speedrun-harness.md)
-- `31716a` L206 — Mappy: what does phase manipulation buy?
-- `46a868` L207 — Frame 57,318:
-- `b26d5b` L208 — Verify screen scrolling against the disassembly:
-- `dd5535` L209 — Specimens not yet filed:
-- `ff32ad` L210 — A bot on our decompiled source
+- `31716a` L207 — Mappy: what does phase manipulation buy?
+- `46a868` L208 — Frame 57,318:
+- `b26d5b` L209 — Verify screen scrolling against the disassembly:
+- `dd5535` L210 — Specimens not yet filed:
+- `ff32ad` L211 — A bot on our decompiled source
+
+### [Zelda on a Stock Commodore 64: a From-Scratch Port, Watched as It Happens](../research/gaming/zelda-c64-port.md)
+- `3f3512` L63 — Where do his enemy behavior, drop rates and damage values come from, if not the ROM? Episode 3 (tools and reference material) should say.
+- `058583` L64 — Does the port hold full speed in a crowded dungeon room on stock hardware?
+- `e0226b` L65 — How much of the ROM's tile art survives an automatic conversion to C64 multicolor?
 
 ### [H-Neurons: The Neural Basis of Hallucination](../research/h-neurons.md)
 - `93df60` L169 — Do different model families (GPT, Claude, Gemini, Llama) have meaningfully different H-neuron densities? Would this explain the personality differenc…
@@ -1617,9 +1622,9 @@ title: "Open Questions Registry"
 - `2433f8` L54 — Does REA add anything over a bare Ghidra MCP (e.g. ReVa)? The video suggests not much.
 
 ### [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md)
-- `a305c5` L46 — Can the remainder be predicted from the constraints?
-- `362692` L47 — Does distilling search back into rules converge, or does each wider rule expose a new remainder at its edge, as in the Minesweeper windows?
-- `435bed` L48 — Which moral dilemmas are "non-local": decided by consequences outside any rule's window? Is that what makes a case hard rather than merely rare?
+- `b490bf` L48 — Can the remainder be predicted from the constraints?
+- `362692` L49 — Does distilling search back into rules converge, or does each wider rule expose a new remainder at its edge, as in the Minesweeper windows?
+- `435bed` L50 — Which moral dilemmas are "non-local": decided by consequences outside any rule's window? Is that what makes a case hard rather than merely rare?
 
 ### [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md)
 - `dab86b` L52 — Does a discriminative probe on the full mix detect layer events (lead change, pad entry) that Demucs' other stem smears? It's cheap to test on the G7…

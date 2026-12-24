@@ -9,7 +9,7 @@ created: 2026-10-29
 > the first **banked** native title (MMC1), so it is the second consumer for the native drivers
 > Mappy proposed.
 
-**Links:** the theory → [Zelda AI speedrun harness](../../../research/gaming/zelda-ai-speedrun-harness.md) ·
+**Links:** a from-scratch rebuild to compare → [Zelda on a stock C64](../../../research/gaming/zelda-c64-port.md) · the theory → [Zelda AI speedrun harness](../../../research/gaming/zelda-ai-speedrun-harness.md) ·
 library → [emu-harness](../emu-harness/README.md) · the first native title → [Mappy](../comparisons/mappy/README.md) ·
 platform reference → [NES Mappers](../../../research/nes/mappers-reference.md) ·
 project SDK → [projects/CLAUDE.md](../../CLAUDE.md)
