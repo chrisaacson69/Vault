@@ -58,4 +58,4 @@ permalink: /tags/reverse-engineering/
 - [Taking emu-harness to the other three](../projects/game-annotation/comparisons/harness-expansion.md) — plan for 2600 / Intellivision / Atari 800 harness passes
 - [Mappy (Famicom) — `mappy-decompiler`](../projects/game-annotation/comparisons/mappy/README.md) — pointer to the Mappy code repo; the first title through all nine emu-harness phases
 - [The Legend of Zelda (NES) — `Zelda1-decompiler`](../projects/game-annotation/zelda1/README.md) — pointer to the Zelda 1 repo: a skeleton on the standard layout (the overworld, EXACT 128/128); the first banked native title
-- [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md) — draft comparison, with four proposed additions
+- [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules

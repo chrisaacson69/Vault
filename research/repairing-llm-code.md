@@ -108,6 +108,7 @@ And the real frontier: grounding-with-an-oracle is the *known* cure — **findin
 
 ## Open questions
 
+- Once a measure has been manufactured, how do you keep it honest? *Partial answer, 2026-12-24:* [four rules](../method/lest-testing-vs-re-rules.md) from NA1 and LEST cover luck, tuning to the test and a measure that misses the point. They don't help find the measure in the first place, which stays open for readability.
 - Does transfer-fidelity actually separate two *both-correct* renderings (structured vs faithful goto-soup of the same sub), or do LLMs see through structure once correctness is held constant? The clean next experiment: mechanically de-structure a verified-correct v2 sub (structured→goto is the safe direction) and run blind transfer on both.
 - What's the minimal canonical-rewrite catalog that maximizes transfer — and where do its rules genuinely conflict (guard-clause vs nested-if)?
 - Can the asm-differential certifier become the project's *progress metric*, replacing "% gotos removed" with "% subs whose structure matches the bytecode"? That reframes the stalled "60%" from a ceiling into a mislabeled ruler.

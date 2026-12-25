@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1135 questions on 244 pages — 1047 open, 79 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1137 questions on 244 pages — 1048 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -32,6 +32,7 @@ title: "Open Questions Registry"
 ## Resolved
 > Newest first. *(no link)* = the note doesn't say where it was answered.
 
+- `15d15e` [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) L85 — Do the NA1 benches already separate tuning seeds from test seeds? *(2026-12-24)*
 - `b44b18` [NA1 Turn Economy — Action Slots, the Economic Index and the Winning Position](../research/gaming/na1-turn-economy.md) L38 — Is ∛(town·output·wealth) the right index? It omits rice and dams, which drive the rice harvest (output × dams… *(2026-12-15)*
 - `bc2bc4` [NA1 Turn Economy — Action Slots, the Economic Index and the Winning Position](../research/gaming/na1-turn-economy.md) L37 — Does the theorem hold under the AI's actual behaviour (it attacks only its weakest neighbour; Hollow Opponent… *(2026-12-15)*
 - `76c62b` [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) L127 — The Give split as played is two gives before the same harvest (Chris, 2026-12-07). Per the appendix, both mus… *(2026-12-07)*
@@ -117,9 +118,9 @@ title: "Open Questions Registry"
 ### [Data-First RE](../method/data-first-re.md)
 - `ca748b` L91 — Which DOS debugging stack gives watchpoints + scripting without building a front-end (DOSBox-X debugger, DOSBox-Staging, Ghidra + emulator bridge)? S…
 
-### [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md)
-- `11849a` L58 — Do any of our existing DO-NOT-RETRY lines lack a measurement? An audit would show whether proposal 1 fixes a real problem.
-- `ffa9ee` L59 — Do the NA1 benches already separate tuning seeds from test seeds? Not checked for this draft.
+### [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md)
+- `11849a` L84 — Do any of our existing DO-NOT-RETRY lines lack a measurement? An audit would show whether proposal 1 fixes a real problem.
+- `6f5fb7` L86 — Does the Mappy search hold anything out? Not checked.
 
 ### [The RE Build Tool](../method/re-controller.md)
 - `d70906` L622 — Does a third naming pass, after bottom-up and top-down, add value? (2026-10-28: top-down, the second pass, did. 41 renames came from the 97 riskiest…
@@ -258,7 +259,7 @@ title: "Open Questions Registry"
 ### [The Contract Model vs. the Substrate Model](../research/contract-vs-substrate.md)
 - `b432ee` L145 — What is the vault's proof artifact for a knowledge page?
 - `8fade3` L146 — Is the artifact/reader split load-bearing enough to promote?
-- `d57e52` L147 — Where does the human-owned/agent-owned boundary actually fall here?
+- `288554` L147 — Where does the human-owned/agent-owned boundary actually fall here?
 - `ed4798` L148 — Does the contract model earn a place inside the substrate model?
 - `2c40d9` L149 — What retires a standard?
 - `344950` L150 — Can the two modes be told apart at the start, by the person in them?
@@ -1622,9 +1623,10 @@ title: "Open Questions Registry"
 - `243c6c` L106 — Substrate Q3 (does a prescribed schema drift into a private encoding under pressure?) has a cat analog: the meow started as a kitten call, a shared f…
 
 ### [Repairing LLM Code — The Two Oracles](../research/repairing-llm-code.md)
-- `29a129` L111 — Does transfer-fidelity actually separate two both-correct renderings (structured vs faithful goto-soup of the same sub), or do LLMs see through struc…
-- `5bd7c5` L112 — What's the minimal canonical-rewrite catalog that maximizes transfer — and where do its rules genuinely conflict (guard-clause vs nested-if)?
-- `d81930` L113 — Can the asm-differential certifier become the project's progress metric, replacing "% gotos removed" with "% subs whose structure matches the bytecod…
+- `b06f29` L111 — Once a measure has been manufactured, how do you keep it honest? Partial answer, 2026-12-24: four rules from NA1 and LEST cover luck, tuning to the t…
+- `29a129` L112 — Does transfer-fidelity actually separate two both-correct renderings (structured vs faithful goto-soup of the same sub), or do LLMs see through struc…
+- `5bd7c5` L113 — What's the minimal canonical-rewrite catalog that maximizes transfer — and where do its rules genuinely conflict (guard-clause vs nested-if)?
+- `d81930` L114 — Can the asm-differential certifier become the project's progress metric, replacing "% gotos removed" with "% subs whose structure matches the bytecod…
 
 ### [REA (Reverse Engineer Anything) — Candidate Tool and Harness Teardown](../research/reverse-engineering/rea-candidate-tool.md)
 - `ca7ed2` L51 — Would an FBOV overlay splitter (one raw image per overlay, loaded by Ghidra) unlock Ghidra for MOO1? Is anything in 1oom or zappatic's notes already…

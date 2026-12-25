@@ -11,7 +11,13 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-25
+
+**Capture: 600 hours of building games with AI.** A solo developer's lessons, added as [a third case](../method/lest-testing-vs-re-rules.md#a-third-case-600-hours-of-building-games) on the no-oracle page. Chris picked out three: plan up front, limit review, match the model to the task (already swarm rule 12). No rule was changed.
+
 ## 2026-12-24
+
+**Four rules adopted for work with no oracle.** The LEST comparison is now [When There Is No Oracle](../method/lest-testing-vs-re-rules.md): build a measure, then distrust it. The rules are in the [RE lessons](../method/re-controller-lessons.md#when-there-is-no-lower-oracle). Chris pointed out that NA1 already doubted welcome numbers; its ledger also had a holdout set (#133) and a case of one wearing out (#160). Linked as partial answers to open questions on [Repairing LLM Code](../research/repairing-llm-code.md) and [Contract vs. Substrate](../research/contract-vs-substrate.md).
 
 **Ingest: LEST, 3D on a stock C64, plus a rules comparison.** [LEST](../research/gaming/lest-c64-character-mode-3d.md) types its walls as character codes, the reverse of Elite's NES trick, and was written with Claude. Read from the repo as well as the video: the commits credit both sides with ideas, and the video's "wrong sum made the picture better" story was withdrawn by the project the same day. [Its testing rules against ours](../method/lest-testing-vs-re-rules.md) is a draft with four proposed additions, none adopted.
 

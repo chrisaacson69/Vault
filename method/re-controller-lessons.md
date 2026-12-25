@@ -13,7 +13,7 @@ title: "RE Build Tool Lessons"
 > 2026-10-26 into emu-harness (`PHASES.md` §5, `workflows/`); one citing `/nobunaga` came from the skill now in
 > the na1-decompiler repo.
 
-**Links:** [LEST's testing rules vs. ours](./lest-testing-vs-re-rules.md) (draft) · [The RE Build Tool](./re-controller.md)
+**Links:** [When there is no oracle: LEST's rules and ours](./lest-testing-vs-re-rules.md) · [The RE Build Tool](./re-controller.md)
 
 **Source keys.** `mem:<slug>` = a memory topic file (local, not in this repo). `<repo>:<path>` = a title
 repo by logical name (resolve through `.claude/local-paths.md`). Vault pages are linked. Kind:
@@ -135,7 +135,7 @@ repo by logical name (resolve through `.claude/local-paths.md`). Vault pages are
 - **R** Consolidating copies: the oracle is correctness against the lower artifact, not agreement. — emu-harness:MIGRATION.md
 - **R** Toolset first, revisits later, one session each: *"otherwise we will keep looping."* — mem:feedback_toolset_first_revisits_later
 - **P** Regenerate committed outputs after tool changes; never let a generator clobber curated files. — emu-harness:MIGRATION.md
-- **R** Rules carry their scar ("Bit us: …"); dead ends become DO-NOT-RETRY lines. — mem:feedback_scar_ledger_config
+- **R** Rules carry their scar ("Bit us: …"); dead ends become DO-NOT-RETRY lines, which name what was tried, the measurement, and what would reopen it. — mem:feedback_scar_ledger_config, [no-oracle rules](./lest-testing-vs-re-rules.md)
 - **R** Findings flow back to the vault; check open questions before filing anything new. — [Vault manual](../CLAUDE.md)
 
 ## Grounding and verification
@@ -151,6 +151,13 @@ repo by logical name (resolve through `.claude/local-paths.md`). Vault pages are
 - **O** Grounding rank: self-decoded ROM verified against play > community disassembly > fan RAM maps > walkthroughs. — [Zelda](../research/gaming/zelda-ai-speedrun-harness.md)
 - **R** If verifiers reject a premise you fed them, you were wrong, not them. — `/label-walk`
 - **R** Early errors compound; re-walk once the landscape is clear. Chris: *"The first decompile I ended up doing 3x."* — [Zelda](../research/gaming/zelda-ai-speedrun-harness.md)
+
+### When there is no lower oracle
+Adopted 2026-12-24. The ROM settles what the code does, not whether a strategy is good or a picture looks right. There we build a measure, then distrust it. Reasons and limits: [When There Is No Oracle](./lest-testing-vs-re-rules.md).
+- **R** Doubt a welcome number as hard as an unwelcome one: re-check a gain on a larger or different sample before crediting it. NA1: the same player won 172-192 of 240 boards on the dice alone. — na1-decompiler:docs/synthesis-frontier.md #120
+- **R** Search on one set, confirm on another, and keep a holdout that never chooses anything; once it has helped pick a rule, those cases are spent. — na1-decompiler:docs/synthesis-frontier.md #133, #160
+- **R** The human eye vetoes; it does not approve. Rendered output needs the measure and a look. — [LEST](../research/gaming/lest-c64-character-mode-3d.md)
+- **R** A rejected idea may only have been a bad attempt at it: see the DO-NOT-RETRY rule under Project process. — LEST `a790d6d`
 
 ## Order of work as practised
 - **NA1** (discovered, not planned): play and probes → realised VM → opcode table → emulator → decompiler → kernel walk → label/data/var walks → structuring. Paid for late foundation bugs, early formula "cracks", a 3x decompile and the data walk last.

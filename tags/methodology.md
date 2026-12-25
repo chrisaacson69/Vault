@@ -36,4 +36,4 @@ permalink: /tags/methodology/
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
 - [I Deleted Religion From Human History (Simulated)](../research/gaming/simulated-deleted-religion.md) — whole-Earth sim with religion removed ends ~100 yrs ahead; the critique is of the model: it deletes the cause (carrier of knowledge, framework that lets society form) and keeps every effect, and its own "they just redecorated" ending refutes the premise
 - [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) — when to derive vs. test an effect inside the noise; "no effect" vs. inside the margin of error; flat optima; gains that don't reach the outcome metric
-- [LEST's Testing Rules vs. Our RE Rules](../method/lest-testing-vs-re-rules.md) — draft comparison, with four proposed additions
+- [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
