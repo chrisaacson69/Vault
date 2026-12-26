@@ -4,7 +4,7 @@ created: 2026-12-26
 ---
 # Structure From Randomness — Rods, Discs and Converging Models
 > Toss rods at random and most land near horizontal. Toss discs the same way and most land near vertical.
-> Same randomness, opposite result, because **the shape of the thing tossed decides the outcome**.
+> Same randomness, opposite result, because **the shape of the thing tossed decides what the randomness shows**.
 > Chris's tie (2026-12-26): this is the [Battleship](./gaming/battleship-board-analysis.md) result again, and it
 > carries over to AI. Models trained on similar data converge, because the data is the shape. Expand the data
 > and you get a different perspective, so convergence is not a ceiling on intelligence.
@@ -26,6 +26,19 @@ direction preferred, the count comes out lopsided, and it flips when the shape c
 The rods are more lopsided than geometry alone predicts (about a 1% chance), which may come from his
 counting method or from how they fell. The direction, and the flip between shapes, are what geometry says.
 
+## The control: a sphere
+Chris (2026-12-26): toss spheres and they only ever show one position, in any number of dimensions. *"Maybe a
+sphere is the 'null' shape?"* It is. A sphere has no orientation, so the same tosses leave nothing to count.
+**No asymmetry, no result.**
+
+Paint one dot on it and the line from center to dot behaves exactly like a rod. So the lopsidedness was in the
+*space* all along, and the shape decides whether and how it can be seen. It takes both: in two dimensions
+even a rod comes out 50/50.
+
+The AI version is training on pure noise. If nothing goes with anything else, there is nothing to converge
+*on*. The JEPA proof below has a similar condition: its shared answer is guaranteed only when some patterns
+in the data stand out from the rest (a spectral gap).
+
 ## The same mechanism as Battleship
 | | Battleship | Rods and discs | Trained models |
 |---|---|---|---|
@@ -34,7 +47,7 @@ counting method or from how they fell. The direction, and the flip between shape
 | Why it's lopsided | 10 carrier placements cross the center, 2 a corner | a circle of ways against one | some things occur together, most don't |
 | What emerges | the heat map | mostly horizontal, or mostly vertical | a shared geometry of meanings |
 
-**Randomness doesn't supply the structure. It reveals the structure already in the shape.** "Everything is
+**Randomness doesn't supply the structure. It reveals the structure already in the shape and the space.** "Everything is
 equally likely" at the level of tosses never meant every *outcome* is equally likely. The third column is an
 analogy: training is optimization, not counting.
 

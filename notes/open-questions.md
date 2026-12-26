@@ -1642,9 +1642,9 @@ title: "Open Questions Registry"
 - `9275de` L55 — Is there a bioacoustic separator (overlapping callers) mature enough to borrow, or is hand-picking, as at CETI, still the field's standard? Check bef…
 
 ### [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md)
-- `252188` L86 — Does broader training data make models diverge, or converge faster? Chris's point and the "Against" above predict opposite results.
-- `b29795` L87 — How much is a second model's agreement worth on our tasks? The ten-judges-worth-3.5 figure is for LLM judging, not code or research review.
-- `3034fe` L88 — Is there a model pair different enough in data to count as an independent oracle?
+- `252188` L99 — Does broader training data make models diverge, or converge faster? Chris's point and the "Against" above predict opposite results.
+- `b29795` L100 — How much is a second model's agreement worth on our tasks? The ten-judges-worth-3.5 figure is for LLM judging, not code or research review.
+- `3034fe` L101 — Is there a model pair different enough in data to count as an independent oracle?
 
 ### [The Substrate Is the Governing Mechanism](../research/substrate-as-governance.md)
 - `4b44f3` L72 — Can you enumerate the channels ahead of time?
