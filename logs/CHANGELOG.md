@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-25
 
+**Ingest: Woz vs. Claude, Integer BASIC.** [New page](../research/woz-vs-claude-integer-basic.md) from the video, the project's write-up and its commit messages. Chris: Claude did well in both tests, but props to Woz for doing it with so little. The page adds what the video leaves out: the earlier version was also written with Claude, and who wins on memory depends on what is counted.
+
 **Capture: 600 hours of building games with AI.** A solo developer's lessons, added as [a third case](../method/lest-testing-vs-re-rules.md#a-third-case-600-hours-of-building-games) on the no-oracle page. Chris picked out three: plan up front, limit review, match the model to the task (already swarm rule 12). No rule was changed.
 
 ## 2026-12-24

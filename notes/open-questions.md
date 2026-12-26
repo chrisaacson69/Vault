@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1137 questions on 244 pages — 1048 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1140 questions on 245 pages — 1051 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1650,3 +1650,8 @@ title: "Open Questions Registry"
 
 ### [Well-Structured Python at Scale](../research/well-structured-python.md)
 - `e0e07c` L107 — What is the minimum constitution for a solo/LLM-assisted repo — pyproject + mypy + one import-linter layers contract? Is that enough to stop accretio…
+
+### [Woz vs. Claude: Integer BASIC, Fifty Years Apart](../research/woz-vs-claude-integer-basic.md)
+- `ef0588` L57 — How large is Claude's 6502 build without the packer? Only the 65C02 figure is published.
+- `527a99` L58 — Would a layout packer run over Woz's own ROM shrink it? That would separate the design from the search, and make the size contest like for like.
+- `205133` L59 — Would stating the 4K machine up front have produced round two's design on the first try?

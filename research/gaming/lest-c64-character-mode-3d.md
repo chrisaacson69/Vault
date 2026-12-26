@@ -7,7 +7,7 @@ created: 2026-12-24
 
 **Source:** ["This Commodore 64 Game Shouldn't Be Possible"](<../../raw/videos/2026-12-24 koda-lest-c64-game-shouldnt-be-possible.md>) (Koda, 2026-12-07, 22:52), <https://www.youtube.com/watch?v=HsqAYqMKlyw>
 **Source (primary):** [needlestack/lest-c64](https://github.com/needlestack/lest-c64), read 2026-12-24: README, `docs/RENDERING.md`, `docs/MERGING.md`, part of `docs/TESTING.md`, and a search of all 852 commit messages (`history-main` + `main`). The code was not run.
-**Links:** [LEST's testing rules vs. our RE rules](../../method/lest-testing-vs-re-rules.md) · [Arithmetic Scarcity and the 3D Problem](./arithmetic-scarcity-3d.md) · [Elite (NES)](../../projects/game-annotation/elite/README.md) · [The Cyborg Model](../cyborg-model.md) · [Zelda on a stock C64](./zelda-c64-port.md) · [Oracles Are Objective Functions](../oracles-as-objective-functions.md)
+**Links:** [Woz vs. Claude](../woz-vs-claude-integer-basic.md) · [LEST's testing rules vs. our RE rules](../../method/lest-testing-vs-re-rules.md) · [Arithmetic Scarcity and the 3D Problem](./arithmetic-scarcity-3d.md) · [Elite (NES)](../../projects/game-annotation/elite/README.md) · [The Cyborg Model](../cyborg-model.md) · [Zelda on a stock C64](./zelda-c64-port.md) · [Oracles Are Objective Functions](../oracles-as-objective-functions.md)
 
 ## How it works
 - **The budget:** about 1.02 million cycles a second at 15 frames a second is about 68,000 cycles a frame, or two per pixel. Filling a bitmap is ruled out.

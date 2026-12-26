@@ -22,6 +22,7 @@ permalink: /research/
 ## AI & Computation
 
 - [The Cyborg Model](./cyborg-model.md) — human/AI collaboration via comparative advantage
+  - [Woz vs. Claude: Integer BASIC, Fifty Years Apart](./woz-vs-claude-integer-basic.md) — a homebrew-6502 owner has Claude rewrite Integer BASIC: 5.5x faster on the same chip, size a tie that took a machine search over code layouts; round one won by breaking an unstated memory limit; the commits show the "existing version" was also Claude's
   - [CyborgDJ as Controller — the Interface Between Inference and the Engines](./cyborgdj-inference-interface.md) — CyborgDJ as controller over dj-score tools; where inference sits in each loop
   - [Two Libraries Out of a Grown Tool](./dj-library-extraction.md) — how camelot and CyborgDJ became dj-score + dj-render + one music library, and what it taught
 - [AI as a Cognitive Tool](./ai-as-cognitive-tool.md) — **outsource computation, never verification** — but the rule is a **frontier, not a floor**: verification gets tooled and atrophies too, leaving *run the tool, replace the part*. What survives is the obligation to notice and **retool**. Plus the car reductio (atrophy is a *trade*, not a verdict), wheelchair-and-car (assistive vs. amplifying), productivity-not-intelligence, and fix-the-instrument bounded by installed-base resistance

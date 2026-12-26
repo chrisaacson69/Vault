@@ -8,7 +8,8 @@ created: 2026-07-21
 > *The Second Book of Machine Language* (COMPUTE! Publications, 1984) — rebuilt from the book's printed
 > source listings and **verified byte-for-byte against the book's own published object code**.
 
-**Links:** project SDK → [projects/CLAUDE.md](../CLAUDE.md) ·
+**Links:** [Woz vs. Claude: Integer BASIC](../../research/woz-vs-claude-integer-basic.md) ·
+project SDK → [projects/CLAUDE.md](../CLAUDE.md) ·
 [Game Annotation](../game-annotation/README.md) *(sibling method, deliberately separate — see below)* ·
 [Transpilation as a Grounding Strategy](../../research/transpilation-as-grounding.md) ·
 [Repairing LLM Code — The Two Oracles](../../research/repairing-llm-code.md)

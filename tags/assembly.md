@@ -26,3 +26,4 @@ permalink: /tags/assembly/
 - [The comparison studies — paired deep-reads](../projects/game-annotation/comparisons/README.md) — The four titles the series started as, organized in **paired comparisons**.
 - [Zelda on a Stock Commodore 64: a From-Scratch Port](../research/gaming/zelda-c64-port.md) — from-scratch NES Zelda port to a stock C64; the hardware gap and three ways to move a game
 - [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude
+- [Woz vs. Claude: Integer BASIC, Fifty Years Apart](../research/woz-vs-claude-integer-basic.md) — A homebrew-6502 builder asked Claude to beat Steve Wozniak's hand-assembled Integer BASIC.

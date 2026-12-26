@@ -7,12 +7,12 @@ permalink: /tags/_index/
 # Tag Index
 > Master list of all tags used across the vault.
 
-- [6502](./6502.md) — 28 files
+- [6502](./6502.md) — 29 files
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
 - [agents](./agents.md) — 30 files
 - [ai](./ai.md) — 69 files
-- [assembly](./assembly.md) — 19 files
+- [assembly](./assembly.md) — 20 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
 - [battletech](./battletech.md) — 1 file
@@ -20,8 +20,8 @@ permalink: /tags/_index/
 - [career](./career.md) — 8 files
 - [chess-engine](./chess-engine.md) — 3 files
 - [civilizational-cycles](./civilizational-cycles.md) — 18 files
-- [claude](./claude.md) — 5 files
-- [code-golf](./code-golf.md) — 1 file
+- [claude](./claude.md) — 6 files
+- [code-golf](./code-golf.md) — 2 files
 - [cognitive-motor](./cognitive-motor.md) — 1 file
 - [collectivism](./collectivism.md) — 2 files
 - [compilers](./compilers.md) — 2 files
