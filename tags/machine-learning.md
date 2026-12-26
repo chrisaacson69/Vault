@@ -17,3 +17,4 @@ permalink: /tags/machine-learning/
 - [Cats — Faces for Each Other, a Voice Built for Us](../research/animal-communication-cats.md) — grimace-scale model 95.5% on >3,000 photos; CatFACS faces predict friend vs fight ~2/3 from automatic points
 - [Pluto on the Brood War Ladder — APM Beats Strategy, and Why the Gradient Went There](../research/gaming/pluto-broodwar-apm-over-strategy.md) — An RL-trained Brood War bot (**Pluto**), hacked onto the official Remastered ladder by a third party, reached effective #1 and beat a top-7 Protoss with a build every human heur…
 - [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md) — the label is the relevance: models see the differences their labels name; Demucs never had a pad-vs-lead label
+- [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.

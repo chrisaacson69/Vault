@@ -45,3 +45,4 @@ permalink: /tags/mathematics/
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — information-theory reading of private codes: codebook, compression, receiver-fitted encoding, capacity spent on sender vs situation
 - [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) — when to derive vs. test an effect inside the noise; "no effect" vs. inside the margin of error; flat optima; gains that don't reach the outcome metric
 - [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md) — rules as cached search over bounded windows; the remainder needs search (Minesweeper, Sudoku, NA1, morality, P vs NP)
+- [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.

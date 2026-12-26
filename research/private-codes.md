@@ -15,7 +15,7 @@ title: "Private Codes — Channels and Encoding Between Agents, and Between Cats
 > a stranger hears that a cat *wants* something but not *what*, and why prescribing the protocol is the
 > only cheap moment to keep a code readable.
 
-**Links:** [The Substrate Is the Governing Mechanism](./substrate-as-governance.md) (agents evolve a protocol you can't read) · [Cats](./animal-communication-cats.md) (the private meow dialect) · [Animal Communication AI](./animal-communication-ai.md) · [Computation and Information Theory](./computation-and-information.md) (Shannon) · [Building Swarms](../method/swarm-construction-rules.md), [LLM Agent Societies](./llm-agent-societies.md) (Emergence World Study 2 measured the agent side at population scale: opacity rose in every world as invented terms spread)
+**Links:** [Structure From Randomness](./structure-from-randomness.md) (models' shared internal geometry) · [The Substrate Is the Governing Mechanism](./substrate-as-governance.md) (agents evolve a protocol you can't read) · [Cats](./animal-communication-cats.md) (the private meow dialect) · [Animal Communication AI](./animal-communication-ai.md) · [Computation and Information Theory](./computation-and-information.md) (Shannon) · [Building Swarms](../method/swarm-construction-rules.md), [LLM Agent Societies](./llm-agent-societies.md) (Emergence World Study 2 measured the agent side at population scale: opacity rose in every world as invented terms spread)
 
 ## The two specimens
 | | AI agents ([substrate](./substrate-as-governance.md)) | Cat and owner ([cats](./animal-communication-cats.md)) |

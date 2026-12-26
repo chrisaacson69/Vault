@@ -76,3 +76,4 @@ permalink: /tags/ai/
 - [Private Codes — Channels and Encoding Between Agents, and Between Cats and Owners](../research/private-codes.md) — agents and cat–owner pairs both grow a codebook by use; strangers decode at chance; prescribe the protocol or inherit one you can't read
 - [AI & America (Yarvin vs. Allen)](../research/debates/yarvin-allen-ai-america-amfest.md) — tool vs. god, ending on human displacement; right to refuse vs. work reserved by law
 - [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it
+- [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.

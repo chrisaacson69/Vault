@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1140 questions on 245 pages — 1051 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1143 questions on 246 pages — 1054 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1640,6 +1640,11 @@ title: "Open Questions Registry"
 ### [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md)
 - `dab86b` L52 — Does a discriminative probe on the full mix detect layer events (lead change, pad entry) that Demucs' other stem smears? It's cheap to test on the G7…
 - `9275de` L55 — Is there a bioacoustic separator (overlapping callers) mature enough to borrow, or is hand-picking, as at CETI, still the field's standard? Check bef…
+
+### [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md)
+- `252188` L86 — Does broader training data make models diverge, or converge faster? Chris's point and the "Against" above predict opposite results.
+- `b29795` L87 — How much is a second model's agreement worth on our tasks? The ten-judges-worth-3.5 figure is for LLM judging, not code or research review.
+- `3034fe` L88 — Is there a model pair different enough in data to count as an independent oracle?
 
 ### [The Substrate Is the Governing Mechanism](../research/substrate-as-governance.md)
 - `4b44f3` L72 — Can you enumerate the channels ahead of time?

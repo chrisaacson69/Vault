@@ -28,6 +28,7 @@ permalink: /research/
 - [AI as a Cognitive Tool](./ai-as-cognitive-tool.md) — **outsource computation, never verification** — but the rule is a **frontier, not a floor**: verification gets tooled and atrophies too, leaving *run the tool, replace the part*. What survives is the obligation to notice and **retool**. Plus the car reductio (atrophy is a *trade*, not a verdict), wheelchair-and-car (assistive vs. amplifying), productivity-not-intelligence, and fix-the-instrument bounded by installed-base resistance
 - [The LLM Grounding Problem](./llm-grounding-problem.md) — why LLMs can be talked out of physical reality
 - [Planner-LM Composites](./planner-lm-composites.md) — the LM as language-center, not executive
+- [Structure From Randomness](./structure-from-randomness.md) — the shape decides what randomness produces, from tossed rods to converging AI models
 - [Energy-Based Models](./energy-based-models.md) — the middle layer of the composite stack
 - [Transpilation as Grounding](./transpilation-as-grounding.md) — fix a weak language with a deterministic transpiler
 - [Level 6 — Direct Execution](./level-6-direct-execution.md)

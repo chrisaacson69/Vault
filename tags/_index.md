@@ -11,7 +11,7 @@ permalink: /tags/_index/
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
 - [agents](./agents.md) — 30 files
-- [ai](./ai.md) — 69 files
+- [ai](./ai.md) — 70 files
 - [assembly](./assembly.md) — 20 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
@@ -35,7 +35,7 @@ permalink: /tags/_index/
 - [economics](./economics.md) — 125 files
 - [education](./education.md) — 3 files
 - [entrepreneurship](./entrepreneurship.md) — 1 file
-- [epistemology](./epistemology.md) — 111 files
+- [epistemology](./epistemology.md) — 112 files
 - [ethics](./ethics.md) — 12 files
 - [externalities](./externalities.md) — 3 files
 - [fiction](./fiction.md) — 1 file
@@ -46,7 +46,7 @@ permalink: /tags/_index/
 - [game-design](./game-design.md) — 12 files
 - [game-theory](./game-theory.md) — 56 files
 - [games](./games.md) — 87 files
-- [grounding](./grounding.md) — 17 files
+- [grounding](./grounding.md) — 18 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
 - [javascript](./javascript.md) — 1 file
@@ -55,8 +55,8 @@ permalink: /tags/_index/
 - [libertarian-law](./libertarian-law.md) — 45 files
 - [llm-limitations](./llm-limitations.md) — 18 files
 - [logic](./logic.md) — 31 files
-- [machine-learning](./machine-learning.md) — 10 files
-- [mathematics](./mathematics.md) — 38 files
+- [machine-learning](./machine-learning.md) — 11 files
+- [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
 - [methodology](./methodology.md) — 30 files
@@ -69,7 +69,7 @@ permalink: /tags/_index/
 - [objectivism](./objectivism.md) — 30 files
 - [opus-4-6](./opus-4-6.md) — 1 file
 - [peikoff](./peikoff.md) — 17 files
-- [philosophy](./philosophy.md) — 221 files
+- [philosophy](./philosophy.md) — 222 files
 - [politics](./politics.md) — 59 files
 - [praxis](./praxis.md) — 3 files
 - [profit](./profit.md) — 1 file

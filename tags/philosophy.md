@@ -228,3 +228,4 @@ permalink: /tags/philosophy/
 - [Chris vs. a Deontologist — "One Should Not Torture Unicorns"](../research/debates/deontologist-unicorn-torture.md) — categorical rule, probabilistic application; subdivision ends at properties (rule form / instantiation / application)
 - [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md) — act / commit / price / constrain: each planning scope's job; MIRR as the bridge; NA1 evidence
 - [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md) — rules as cached search over bounded windows; the remainder needs search (Minesweeper, Sudoku, NA1, morality, P vs NP)
+- [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.

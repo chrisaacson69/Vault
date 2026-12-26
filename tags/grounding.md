@@ -24,3 +24,4 @@ permalink: /tags/grounding/
 - [Signal vs Noise, and Signal vs Signal — Why Vocalizations Decode and Stems Don't](../research/signal-vs-noise-separation.md) — which part of a recording is signal flips with the label (purr = identity, meow = situation)
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
+- [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.

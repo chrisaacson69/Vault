@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-26
+
+**Ingest: rods, discs and converging AI.** [Structure From Randomness](../research/structure-from-randomness.md), from an Action Lab video and the papers behind it. Chris's tie is to [Battleship](../research/gaming/battleship-board-analysis.md): the shape decides what randomness produces. He also doubts the video's AI plateau, since expanding the data changes the shape. The page adds measured evidence that LLMs share errors, which bears on the second-model critic; that page's advice was not changed. Chris: a standing caveat isn't practical, so it went into the [Anchor Method](../method/anchor-method.md)'s spinning section instead, for use only when looping.
+
 ## 2026-12-25
 
 **Ingest: Woz vs. Claude, Integer BASIC.** [New page](../research/woz-vs-claude-integer-basic.md) from the video, the project's write-up and its commit messages. Chris: Claude did well in both tests, but props to Woz for doing it with so little. The page adds what the video leaves out: the earlier version was also written with Claude, and who wins on memory depends on what is counted.
