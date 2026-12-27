@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-26
 
+**New page: a violent Risk table.** [Risk — A Violent Table](../research/gaming/risk-ai-violent-table.md), one six-AI game read battle by battle. Chris: conserving only works if aggression is punished, let someone else break the continent, and hold cards when strong to look weaker. Includes a test plan for the open purpose-scoring engine question. The captions were not captured to `raw/`.
+
 **Ingest: rods, discs and converging AI.** [Structure From Randomness](../research/structure-from-randomness.md), from an Action Lab video and the papers behind it. Chris's tie is to [Battleship](../research/gaming/battleship-board-analysis.md): the shape decides what randomness produces. He also doubts the video's AI plateau, since expanding the data changes the shape. The page adds measured evidence that LLMs share errors, which bears on the second-model critic; that page's advice was not changed. Chris: a standing caveat isn't practical, so it went into the [Anchor Method](../method/anchor-method.md)'s spinning section instead, for use only when looping. He also supplied the control case: a sphere is the null shape, with no orientation for the randomness to show.
 
 ## 2026-12-25

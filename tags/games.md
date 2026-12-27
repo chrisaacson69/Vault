@@ -93,3 +93,4 @@ permalink: /tags/games/
 - [bw-combat-matrix](../projects/bw-combat-matrix/README.md) — Equal-cost counter matrix for every Brood War unit pair: exact per-hit duels scored by Lanchester's square law.
 - [Zelda on a Stock Commodore 64: a From-Scratch Port](../research/gaming/zelda-c64-port.md) — from-scratch NES Zelda port to a stock C64; the hardware gap and three ways to move a game
 - [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude
+- [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played one full game of Risk on video: 56 turns, 209 battles, fixed card sets.
