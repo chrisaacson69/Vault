@@ -32,6 +32,7 @@ DeepSeek attacked as often as Grok. Grok's captures lasted.
 - **Let someone else do the deed.** A continent only has to be broken before its owner's next turn. Of 23 breaks, 13 came with another player still to move first, and in 7 of those that player already bordered the continent. The counter-risk: here nobody could count on the next player to do it.
 - **Conserving only works if aggression is punished.** Claude attacked once a turn and led on turn 20. Grok broke its 10-army stack on turn 21 for 8 armies. The only reply was one army lost on turn 24. The attrition page's brake (a winner is weakened, a bystander cashes in) never engaged.
 - **Hold cards when strong, to look weaker.** If you lead and can't turn more armies into something, an unplayed set is strength that doesn't show on the map. Fixed sets don't grow, so concealment is the reason, not a better payout. Do it when weak and you are likely to be killed for the cards. Limits: a hand of five forces a trade, and card counts are public.
+- **Schrödinger's armies.** Armies in cards can land anywhere, but armies on the board can do real things. A good player counts cards in hand, so holding them adds risk and uncertainty that can throw off the balance, which a fixed-set game with conservative players often needs. [The odds](#what-a-card-counter-can-know) are below.
 - **Finish the kill.** On turn 49 DeepSeek had three single-army GPT territories left, 5 cards at stake and about 73% (true dice) to finish. It attacked elsewhere. GPT cashed the cards, and four turns later its attack left DeepSeek open to Grok.
 - **After a big gain, consolidate.** Muse led after two eliminations (30 armies, turn 28), had Asia in reach on turns 28 and 32, finished neither time, and was down to 12 by turn 33.
 
@@ -58,9 +59,21 @@ Same app and card rules, but a castle map with 14 small regions, and each model 
 - **A failed kill arms the next player.** On turn 25 GPT spent its cards to finish Gemini and lost the last fight, 2 against 1. Kimi took the kill, cashed the cards and eliminated GPT in the same turn.
 - **Was the attempt sound?** Chris: you can do it all right and the dice betray you. The odds mostly agree: 36% on true dice from the start, better under blitz. The last useful exit was before the 12-against-8 fight. After it, Kimi would finish Gemini about 92% of the time anyway. Attacking first with 3 idle armies next to that stack would have lifted 44% to 53%.
 
+## What a card counter can know
+
+Hand sizes are public, contents are not. Fixed sets, the three types equally likely, +2 territory bonuses left out:
+
+| Cards held | Chance of a set | Average worth |
+|---|---|---|
+| 3 | 33% | 2.9 |
+| 4 | 78% | 6.4 |
+| 5 | 100% (forced trade) | 8.5 |
+
+At three cards the hand is usually worth nothing, but about 8.7 when a set is there. At five, only the size and the landing spot are still unknown. The price: armies in cards guard nothing while they wait, and a killer can capture them.
+
 ## Against the coalition thesis
 
-The [coalition page](./multiplayer-coalition-problem.md) says fixed-set Risk should deadlock, because players gang up on the leader. Game 1 ended in 14 rounds, game 2 in 11. The gang-up did cut down Muse and DeepSeek. It failed on Grok, the last leader: GPT was allied with Grok from turn 33 and spent turn 53 on DeepSeek while trailing Grok 58 to 19 (armies + next income + card value). That fits the page's own account of how such games end: by persuasion or error, not by ideal play.
+The [coalition page](./multiplayer-coalition-problem.md) says fixed-set Risk should deadlock, because players gang up on the leader. Game 1 ended in 14 rounds, game 2 in 11. The gang-up did cut down Muse and DeepSeek. It failed on Grok, the last leader: GPT was allied with Grok from turn 33 and spent turn 53 on DeepSeek while trailing Grok 58 to 19 (armies + next income + card value). That fits the page's own account of how such games end: by persuasion or error, not by ideal play. Hidden cards suggest another way out of the deadlock: nobody can do the exact math, so someone has to act on a guess. Neither game tests this, since both tables were aggressive.
 
 ## Testing it in play
 
@@ -69,7 +82,7 @@ Each game is one JSON file (kept locally, not in this repo): board, cards, order
 1. **Engine check:** replay the recorded turns of both games and require the same board after each.
 2. **Conserver vs violent table:** at what share of aggressive players does conserving stop paying?
 3. **Wait to break:** break a continent now, or only when no later player can.
-4. **Hidden strength:** hold sets while leading, against opponents who judge threat by armies alone, then by armies plus cards.
+4. **Hidden strength:** hold sets while leading, against opponents who judge threat by armies alone, then by armies plus average card value. Run it at a conservative table and a violent one. Prediction: holding pays best where nobody hunts for cards. Also check whether holding breaks a conservative deadlock.
 5. **Same positions, other choices:** play on from game 1 turns 21, 45 and 49, and game 2 turn 25, with the alternative move.
 6. **Persona alone:** same map, seats and models, with only the role changed.
 
