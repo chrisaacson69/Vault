@@ -11,7 +11,7 @@ discussion: folded-in
 
 **Source:** [Tabletop Tested — "10 vs 10 in Risk: Who Wins? I Rolled 259 Million Battles"](../../../raw/videos/2026-11-25%20tabletop-tested-risk-10v10-259m-battles.md) — <https://www.youtube.com/watch?v=UJNmtsNqHwI> (8:14, 2026-11-25; auto-captions). Battle-level only, no strategy bots; see [its section](#tabletop-tested--three-dice-habits-and-where-they-stop).
 
-**Links:** [Simulation channels hub](./README.md), [Risk — The Attrition Constant](../risk-attrition-odds.md), [The Multiplayer Coalition Problem](../multiplayer-coalition-problem.md), [Risk — A Violent Table](../risk-ai-violent-table.md) (one real AI game, and the test plan for the purpose-scoring engine), [`tools/risk-battle-odds.py`](../../../tools/risk-battle-odds.py)
+**Links:** [Simulation channels hub](./README.md), [Risk — The Attrition Constant](../risk-attrition-odds.md), [The Multiplayer Coalition Problem](../multiplayer-coalition-problem.md), [Risk — A Violent Table](../risk-ai-violent-table.md) (two real AI games, and the test plan for the purpose-scoring engine), [`tools/risk-battle-odds.py`](../../../tools/risk-battle-odds.py)
 
 ---
 

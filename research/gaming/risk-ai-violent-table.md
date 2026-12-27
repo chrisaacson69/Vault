@@ -3,7 +3,7 @@ status: active
 created: 2026-12-26
 ---
 # Risk — A Violent Table, Measured Turn by Turn
-> Six chatbots played one full game of Risk on video: 56 turns, 209 battles, fixed card sets. Every battle was read off the frames. **Nobody could hold anything:** 22 of 37 continent holds were broken before they paid, and 29% of captured territory was gone by its captor's next turn. **Chris:** at a table this violent, theory takes a back seat. The one player conserving armies was broken by an aggressor who paid nothing for it. It is one game, so this page is a set of hypotheses and a test fixture, not a result.
+> Six chatbots played full games of Risk on video, and two were read off the frames battle by battle. In game 1 (56 turns, 209 battles, assigned personas) **nobody could hold anything:** 22 of 37 continent holds were broken before they paid, and 29% of captured territory was gone by its captor's next turn. **Chris:** at a table this violent, theory takes a back seat. The one player conserving armies was broken by an aggressor who paid nothing for it. In [game 2](#a-second-game-without-personas) (47 turns, 192 battles, no personas) the conserver stopped conserving. Two games are hypotheses and a test fixture, not a result.
 
 **Source:** AI Play Games, "ChatGPT vs Claude vs Gemini vs Grok in Risk" (2026-12-09) — <https://www.youtube.com/watch?v=0MUsy_0896A>
 
@@ -11,7 +11,7 @@ created: 2026-12-26
 
 ---
 
-## The game
+## Game 1, with personas
 
 Players had assigned personas (Claude the Economist, Grok the Emperor, and so on), and dice used the app's "Balanced Blitz" odds, which favour a strong attacker (3 against 1 shows 89%, true dice 75%). Grok won on turn 56. Losses ran close to average for everyone, so dice did not decide it.
 
@@ -35,25 +35,50 @@ DeepSeek attacked as often as Grok. Grok's captures lasted.
 - **Finish the kill.** On turn 49 DeepSeek had three single-army GPT territories left, 5 cards at stake and about 73% (true dice) to finish. It attacked elsewhere. GPT cashed the cards, and four turns later its attack left DeepSeek open to Grok.
 - **After a big gain, consolidate.** Muse led after two eliminations (30 armies, turn 28), had Asia in reach on turns 28 and 32, finished neither time, and was down to 12 by turn 33.
 
+## A second game, without personas
+
+**Source:** AI Play Games, "ChatGPT, Claude, Gemini & Grok Fight Over a Castle in Risk" (2026-12-19) — <https://www.youtube.com/watch?v=yqIp6TLmgRk>
+
+Same app and card rules, but a castle map with 14 small regions, and each model wrote its own playbook instead of getting a role. Kimi won on turn 47 and made all five eliminations.
+
+| | Game 1 (personas) | Game 2 (none) |
+|---|---|---|
+| Claude, attacks in first four turns | 4 | 11 |
+| Grok | 8 | 6 |
+| GPT | 10 | 6 |
+| Gemini | 6 | 6 |
+| Region holds paid, rounds 1 to 4 | 2 of 7 | 16 of 26 |
+| Region holds paid, later | 13 of 30 | 24 of 54 |
+| Captures still held at own next turn | 71% | 71% |
+| Breaks with another player still to move first | 13 of 23 | 26 of 48 |
+
+- **The conserver looks like the role, not the model.** Without "Economist", Claude broke 12 region holds, second only to Kimi. This fits Chris's hunch that the persona was counterproductive, but does not prove it: the map, two opponents and the GPT version also changed.
+- **Breaking bonuses others could have broken happened just as often without personas,** so the personas are probably not the cause.
+- **Hold cards when strong: one supporting case.** Kimi made 5 attacks in four turns with 13 armies parked and 4 cards in hand, then 68 in its last seven. Claude, holding 5 cards on 11 thin territories, was killed for them.
+- **A failed kill arms the next player.** On turn 25 GPT spent its cards to finish Gemini and lost the last fight, 2 against 1. Kimi took the kill, cashed the cards and eliminated GPT in the same turn.
+- **Was the attempt sound?** Chris: you can do it all right and the dice betray you. The odds mostly agree: 36% on true dice from the start, better under blitz. The last useful exit was before the 12-against-8 fight. After it, Kimi would finish Gemini about 92% of the time anyway. Attacking first with 3 idle armies next to that stack would have lifted 44% to 53%.
+
 ## Against the coalition thesis
 
-The [coalition page](./multiplayer-coalition-problem.md) says fixed-set Risk should deadlock, because players gang up on the leader. This game ended in 14 rounds. The gang-up did cut down Muse and DeepSeek. It failed on Grok, the last leader: GPT was allied with Grok from turn 33 and spent turn 53 on DeepSeek while trailing Grok 58 to 19 (armies + next income + card value). That fits the page's own account of how such games end: by persuasion or error, not by ideal play.
+The [coalition page](./multiplayer-coalition-problem.md) says fixed-set Risk should deadlock, because players gang up on the leader. Game 1 ended in 14 rounds, game 2 in 11. The gang-up did cut down Muse and DeepSeek. It failed on Grok, the last leader: GPT was allied with Grok from turn 33 and spent turn 53 on DeepSeek while trailing Grok 58 to 19 (armies + next income + card value). That fits the page's own account of how such games end: by persuasion or error, not by ideal play.
 
 ## Testing it in play
 
-The full record is one JSON file (kept locally, not in this repo): board, cards, orders and losses for every turn. It gives an engine something to be checked against before any bot result is believed.
+Each game is one JSON file (kept locally, not in this repo): board, cards, orders and losses for every turn. They give an engine something to be checked against before any bot result is believed.
 
-1. **Engine check:** replay the 56 recorded turns and require the same board after each.
+1. **Engine check:** replay the recorded turns of both games and require the same board after each.
 2. **Conserver vs violent table:** at what share of aggressive players does conserving stop paying?
 3. **Wait to break:** break a continent now, or only when no later player can.
 4. **Hidden strength:** hold sets while leading, against opponents who judge threat by armies alone, then by armies plus cards.
-5. **Same positions, other choices:** play on from turns 21, 45 and 49 with the alternative move.
+5. **Same positions, other choices:** play on from game 1 turns 21, 45 and 49, and game 2 turn 25, with the alternative move.
+6. **Persona alone:** same map, seats and models, with only the role changed.
 
 **Reuse check (2026-12-26):** Board Odds says its Risk code is linked, but its video description has no link. Three public Python engines looked at (RLRisk, pyrisk, pyLux) are small hobby projects; none was run or checked for fixed sets and alliances.
 
 ## Caveats
 
-- One game, with personas that may have pushed players into bad moves. It cannot separate persona from position.
+- Two games that differ in more than personas, so neither can separate persona from map, seat or opponents.
+- In game 2, four region bonuses are estimates. The table above does not depend on them.
 - "In reach" is an estimate from average losses, not exact odds.
 
 ## Open Questions
