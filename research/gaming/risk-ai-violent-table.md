@@ -3,7 +3,7 @@ status: active
 created: 2026-12-26
 ---
 # Risk — A Violent Table, Measured Turn by Turn
-> Six chatbots played full games of Risk on video, and two were read off the frames battle by battle. In game 1 (56 turns, 209 battles, assigned personas) **nobody could hold anything:** 22 of 37 continent holds were broken before they paid, and 29% of captured territory was gone by its captor's next turn. **Chris:** at a table this violent, theory takes a back seat. The one player conserving armies was broken by an aggressor who paid nothing for it. In [game 2](#a-second-game-without-personas) (47 turns, 192 battles, no personas) the conserver stopped conserving. Two games are hypotheses and a test fixture, not a result.
+> Six chatbots played full games of Risk on video, and two were read off the frames battle by battle. In game 1 (56 turns, 209 battles, assigned personas) **nobody could hold anything:** 22 of 37 continent holds were broken before they paid, and 29% of captured territory was gone by its captor's next turn. **Chris:** at a table this violent, theory takes a back seat. The one player conserving armies was broken by an aggressor who paid nothing for it. In [game 2](#a-second-game-without-personas) (47 turns, 192 battles, no personas) the conserver stopped conserving. [Replaying game 1](#game-1-replayed-with-a-pricing-player) with a player that prices its moves gained about 4 win-chance points a turn, most of all on two missed kills. Two games are hypotheses and a test fixture, not a result.
 
 **Source:** AI Play Games, "ChatGPT vs Claude vs Gemini vs Grok in Risk" (2026-12-09) — <https://www.youtube.com/watch?v=0MUsy_0896A>
 
@@ -35,6 +35,33 @@ DeepSeek attacked as often as Grok. Grok's captures lasted.
 - **Schrödinger's armies.** Armies in cards can land anywhere, but armies on the board can do real things. A good player counts cards in hand, so holding them adds risk and uncertainty that can throw off the balance, which a fixed-set game with conservative players often needs. [The odds](#what-a-card-counter-can-know) are below.
 - **Finish the kill.** On turn 49 DeepSeek had three single-army GPT territories left, 5 cards at stake and about 73% (true dice) to finish. It attacked elsewhere. GPT cashed the cards, and four turns later its attack left DeepSeek open to Grok.
 - **After a big gain, consolidate.** Muse led after two eliminations (30 armies, turn 28), had Asia in reach on turns 28 and 32, finished neither time, and was down to 12 by turn 33.
+
+## Game 1 replayed with a pricing player
+
+**Method (2026-12-28).** The lab's player was put in the model's seat on all 56 recorded turns. It prices each possible move by its own estimated chance of winning, counting what the attack hands to the players who stay out of it. Each move, the model's and ours, was re-rolled 400 times with app-like dice, and bots then played the game to the end. The score is how often that seat won, so neither lucky rolls nor our own price does the judging.
+
+| Win-chance points gained per turn over the model's move | Violent bots | Independent bots |
+|---|---|---|
+| All 56 turns (models average about 28%) | 4.0 ± 3.0 | 4.1 ± 2.2 |
+| Without the two biggest turns | 2.7 ± 2.5 | 3.2 ± 1.9 |
+| Never attacking instead | −3.0 ± 3.9 | −4.6 ± 2.3 |
+
+An earlier run of 200 replays on other dice gave 2.6 ± 3.0 and 3.5 ± 2.6. Our move was better by 3 points or more at both tables on 15 turns, and worse at both on 3.
+
+**The missed kills.** The two biggest gains were both chances to eliminate DeepSeek:
+
+| Turn | DeepSeek had | The model did | Win chance, model's move | Win chance, going for the kill |
+|---|---|---|---|---|
+| 21, Grok | 4 armies | hit Claude's 10-army stack | 13% / 15% | 42% / 36% |
+| 25, GPT | 7 armies | took South America | 24% / 21% | 70% / 55% |
+
+(Violent / independent bots.) Our player aimed at 12 eliminations across the 56 turns, the models at 5.
+
+- **A kill can also be a trap.** On turns 39 (DeepSeek) and 45 (Grok) the model's move was better. Our player chased an elimination across the whole map. Grok's real turn 45 scored 81% / 75%, against 68% / 56% for ours.
+- **No gang-up on the leader.** 48% of our battles hit the strongest rival, against 49% of the models'.
+- **Chris:** probably good enough in practice, since the game has enough variance that perfect play may not be needed. On a full map an eviction rarely comes at once: a position is picked away over several turns. That fits both missed kills, but was not tested.
+
+**Limits:** one game, finished by bots rather than chatbots, with no alliances. Neither side re-plans after bad dice, and the model's move is the battles it really fought, so its real rolls partly shaped it. Gains start from the real board each turn and do not add up to a game result. Game 2 was not run. The code is in `risk-table-lab` (local, no remote).
 
 ## A second game, without personas
 
@@ -79,11 +106,11 @@ The [coalition page](./multiplayer-coalition-problem.md) says fixed-set Risk sho
 
 Each game is one JSON file (kept locally, not in this repo): board, cards, orders and losses for every turn. They give an engine something to be checked against before any bot result is believed.
 
-1. **Engine check:** replay the recorded turns of both games and require the same board after each.
+1. **Engine check (done):** replay the recorded turns of both games and require the same board after each. Both pass.
 2. **Conserver vs violent table:** at what share of aggressive players does conserving stop paying?
 3. **Wait to break:** break a continent now, or only when no later player can.
 4. **Hidden strength:** hold sets while leading, against opponents who judge threat by armies alone, then by armies plus average card value. Run it at a conservative table and a violent one. Prediction: holding pays best where nobody hunts for cards. Also check whether holding breaks a conservative deadlock.
-5. **Same positions, other choices:** play on from game 1 turns 21, 45 and 49, and game 2 turn 25, with the alternative move.
+5. **Same positions, other choices** ([game 1 done](#game-1-replayed-with-a-pricing-player), all turns): play on from game 1 turns 21, 45 and 49, and game 2 turn 25, with the alternative move.
 6. **Persona alone:** same map, seats and models, with only the role changed.
 
 **Reuse check (2026-12-26):** Board Odds says its Risk code is linked, but its video description has no link. Three public Python engines looked at (RLRisk, pyrisk, pyLux) are small hobby projects; none was run or checked for fixed sets and alliances.

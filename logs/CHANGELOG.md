@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-28
+
+**Game 1 of the violent Risk table replayed with our own player.** [The review](../research/gaming/risk-ai-violent-table.md#game-1-replayed-with-a-pricing-player) puts a move-pricing player in the model's seat on all 56 turns. It gained about 4 win-chance points a turn, most of all where Grok (turn 21) and GPT (turn 25) passed up eliminating DeepSeek. It overreached on two late turns. Chris: probably good enough in practice, given the variance.
+
 ## 2026-12-26
 
 **New page: a violent Risk table.** [Risk — A Violent Table](../research/gaming/risk-ai-violent-table.md), one six-AI game read battle by battle. Chris: conserving only works if aggression is punished, let someone else break the continent, and hold cards when strong to look weaker. Includes a test plan for the open purpose-scoring engine question. The captions were not captured to `raw/`.
