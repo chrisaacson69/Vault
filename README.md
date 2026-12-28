@@ -14,7 +14,6 @@ The [INDEX](./INDEX.md) is the master map — start there.
 |--------|---------|
 | `projects/` | Code projects — active, completed, and archived (code lives in separate repos; pages link to them) |
 | `research/` | Topics being explored: philosophy, economics, AI/computation, gaming & game theory |
-| `career/` | AI/career lessons learned — roles, strategy, what works and what doesn't |
 | `method/` | Playbooks for running hard, agent-driven projects without drifting |
 | `notes/` | Standalone ideas, observations, sketches, and personal writing |
 | `tasks/` | Goals and to-do tracking |

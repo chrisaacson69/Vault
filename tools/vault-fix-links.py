@@ -26,7 +26,7 @@ from urllib.parse import unquote
 
 VAULT = Path(__file__).resolve().parent.parent
 # Never scanned and never rewritten. raw/ is immutable (enforced by .claude/hooks/protect-raw.js).
-EXCLUDE = {".git", "node_modules", ".obsidian", ".claude", "raw"}
+EXCLUDE = {"career", ".git", "node_modules", ".obsidian", ".claude", "raw"}
 # Excluded from scanning, but still valid link TARGETS worth indexing by basename.
 INDEX_ONLY = {"raw"}
 LINK = re.compile(r"\]\(([^)]+)\)")

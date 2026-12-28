@@ -17,7 +17,6 @@ permalink: /tags/_index/
 - [audio-processing](./audio-processing.md) — 15 files
 - [battletech](./battletech.md) — 1 file
 - [c](./c.md) — 1 file
-- [career](./career.md) — 8 files
 - [chess-engine](./chess-engine.md) — 3 files
 - [civilizational-cycles](./civilizational-cycles.md) — 18 files
 - [claude](./claude.md) — 6 files

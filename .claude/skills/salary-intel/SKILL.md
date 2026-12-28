@@ -53,7 +53,7 @@ Include these sections:
 - **Source reliability notes** — which sources agreed/diverged, known biases
 - **Negotiation context** — market conditions, demand signals
 
-Tag with `[career](../tags/career.md)`.
+`career/` is gitignored: do not add tags, INDEX entries or links from tracked pages.
 
 ### 5. Caveats
 

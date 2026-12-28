@@ -59,7 +59,7 @@ Include:
 - **Red flags / concerns** — layoffs, bad reviews, pivot risk
 - **Sources** — list of URLs
 
-Tag with `[career](../tags/career.md)`.
+`career/` is gitignored: do not add tags, INDEX entries or links from tracked pages.
 
 ### 5. Report
 

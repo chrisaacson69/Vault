@@ -68,10 +68,7 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.ignores.add("node_modules/**");
   eleventyConfig.ignores.add(".claude/**");
   eleventyConfig.ignores.add(".git/**");
-  eleventyConfig.ignores.add("career/slides/**");
-  eleventyConfig.ignores.add("career/demo-video.mp4");
-  eleventyConfig.ignores.add("career/demo-slides.html");
-  eleventyConfig.ignores.add("career/demo-slides.md");
+  eleventyConfig.ignores.add("career/**");
   eleventyConfig.ignores.add("README.md");
   eleventyConfig.ignores.add("CLAUDE.md");
   eleventyConfig.ignores.add("2026-04-07.md");

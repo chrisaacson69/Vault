@@ -27,7 +27,7 @@ import re, os, sys, urllib.parse
 
 VAULT = os.environ.get('VAULT_DIR', r"C:\Users\Chris.Isaacson\Vault")
 os.chdir(VAULT)
-EXCL = {'node_modules', '.git', '.obsidian', '_site'}
+EXCL = {'career', 'node_modules', '.git', '.obsidian', '_site'}
 SEP = os.sep
 DERIV = re.compile(r'(\.en-orig|\.en|-orig|_clean|-clean|_raw|-raw|\.info|\.live_chat)+$', re.I)
 # Templates whose `## Tags` section holds placeholders rather than real tags.

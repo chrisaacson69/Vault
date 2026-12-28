@@ -38,7 +38,7 @@ from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
 OUT = VAULT / "notes" / "open-questions.md"
-EXCLUDE = {"raw", "logs", ".claude", ".git", ".obsidian", "node_modules", "_site"}
+EXCLUDE = {"career", "raw", "logs", ".claude", ".git", ".obsidian", "node_modules", "_site"}
 
 HEAD = re.compile(r"^(#+)\s*Open Questions\b", re.I)
 ITEM = re.compile(r"^(?:[-*]|\d+\.)\s+(.*)$")

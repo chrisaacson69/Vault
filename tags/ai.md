@@ -39,11 +39,7 @@ permalink: /tags/ai/
 - [OOP Neurons](../projects/oop-neurons/README.md)
 - [Claude Code on a Persistent Cloud VM](../research/claude-code-cloud-vm.md)
 - [iPad + Claude Setup](../notes/ipad-claude-setup.md)
-- [Career](../career/README.md)
-- [The Role Landscape](../career/role-landscape.md)
-- [Career Strategy — The Performative Loop](../career/strategy.md)
-- [Tools Roadmap](../career/tools-roadmap.md)
-- [Presentation Generator Spec](../career/presentation-generator-spec.md)
+- [Presentation Generator Spec](../projects/media-pipeline/presentation-generator-spec.md)
 - [Practicality vs. Precision — Principled LLM Code](../research/principled-llm-code.md) — legacy slop, worse-is-better as economics, the refactor-cost inversion, persistence as the fix
 - [The Context Cache Hierarchy](../notes/context-cache-hierarchy.md) — memory layers = CPU cache; drift = promotion with no eviction; the placement rule + a hygiene check
 - [Transpilation as a Grounding Strategy](../research/transpilation-as-grounding.md) — formal-language grounding gradient; deterministic transpile to a grounded language; 6502→C, COBOL payoff

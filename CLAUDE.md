@@ -65,7 +65,7 @@ This vault uses a folder structure with **cross-linking** to function as a knowl
 | `research/` | **idea partition** — `/home` | Topics explored: spawn a hypothesis, later crystallize it. *This is the "knowledge base" — one partition, not the whole vault.* | conventions below |
 | `projects/` | **process table** | Pointers to the running apps (external repos), modeled as a **package library with dependencies**. | **`projects/CLAUDE.md` — the project SDK** (how to do a project) |
 | `raw/`      | **I/O subsystem** | Unprocessed source material (Web Clipper drops, PDFs, transcripts) consumed by ingestion. *Immutable — enforced by a `PreToolUse` hook.* | "Raw Ingestion Workflow" below |
-| `career/`   | partition | Career development, what works/doesn't with AI at the *career* level (≠ the project-execution SDK, which lives in `projects/`). | conventions below |
+| `career/`   | partition, **private repo** | Its own private repo (`chrisaacson69/career`), cloned here. **Gitignored in the vault: never commit it here or link to it from a tracked page.** | — |
 | `notes/`    | partition | Quick captures, standalone thoughts | conventions below |
 | `tasks/`    | partition | Goals, to-do tracking, milestones | conventions below |
 | `logs/`     | partition | Session logs, journals, progress entries | conventions below |

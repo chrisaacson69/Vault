@@ -6,9 +6,9 @@ layout: layouts/page.njk
 title: "Live Presentation Generator — Technical Spec"
 ---
 # Live Presentation Generator — Technical Spec
-> Type a prompt during a live interview, watch the slideshow appear. The generation IS the presentation.
+> Type a prompt in front of an audience, watch the slideshow appear. The generation IS the presentation.
 
-**Links:** [Tools Roadmap](./tools-roadmap.md), [Career Strategy](./strategy.md), [Level 6 — Direct Execution](../research/level-6-direct-execution.md)
+**Links:** [Media Pipeline](./README.md), [Level 6 — Direct Execution](../../research/level-6-direct-execution.md)
 
 ## Important: CLI/Browser Only
 
@@ -16,13 +16,13 @@ Marp slides must be presented via the CLI preview window (`marp -p`) or HTML exp
 
 ## The Live Demo Use Case
 
-During an interview, you have a Marp preview window open (watch mode). You type a prompt into Claude Code. Claude reads vault pages, writes the markdown, and slides materialize in real-time in the preview window. The interviewer watches it happen. Then you present the slides it just made. The process proves the thesis before a word is spoken.
+During a live demo, you have a Marp preview window open (watch mode). You type a prompt into Claude Code. Claude reads vault pages, writes the markdown, and slides materialize in real-time in the preview window. The audience watches it happen. Then you present the slides it just made. The process proves the thesis before a word is spoken.
 
 ## Technical Approach — Dual Output
 
 ### Live Demo (Marp Watch Mode)
 
-- Pre-start: `marp -w -p ./interview-slides.md` — opens preview window, watches for changes
+- Pre-start: `marp -w -p ./slides.md` — opens preview window, watches for changes
 - Claude Code skill writes Marp markdown → preview auto-refreshes in ~1.2 seconds
 - Custom CSS theme for professional appearance (dark background, branded fonts/colors)
 - Supports code blocks (syntax highlighted via Prism/Shiki), tables, math (KaTeX), split layouts
@@ -31,7 +31,7 @@ During an interview, you have a Marp preview window open (watch mode). You type 
 
 - python-pptx generates a native .pptx in ~59ms from a pre-designed template
 - Professional PowerPoint template with proper layouts, fonts, branding
-- Hand to the interviewer as a polished PPTX they can open natively
+- Hand out as a polished PPTX they can open natively
 - Same content source, different output format
 
 ## Benchmark Data (Windows 11)
@@ -49,7 +49,7 @@ During an interview, you have a Marp preview window open (watch mode). You type 
 
 **The Marp concern:** previous experience showed Marp slides weren't as clean as expected in export. The issue was likely the default theme, not the tool. A custom CSS theme with professional fonts, dark background, and branded colors transforms the output. The watch mode — slides appearing as Claude writes — is a feature no other tool offers.
 
-**The python-pptx complement:** for the PPTX copy the interviewer takes home, python-pptx with a pre-designed PowerPoint template produces native quality. No Marp rendering artifacts, no font substitution issues. Same content, professional delivery format.
+**The python-pptx complement:** for the PPTX copy the audience takes home, python-pptx with a pre-designed PowerPoint template produces native quality. No Marp rendering artifacts, no font substitution issues. Same content, professional delivery format.
 
 **Rejected alternatives:**
 - **RevealJS** — 68-file output directory, requires server for best experience. Higher visual ceiling but too much friction for live generation
@@ -93,7 +93,7 @@ Marp markdown → PNG export (--images png --image-scale 2) → ffmpeg composite
 | 2. Slides + character | Tier 1 + character overlay in corner doing lip-sync | + Rhubarb, Fish Speech, composite_lipsync.py | RunPod, minutes |
 | 3. Full generative | AI-generated visuals, animated transitions, dynamic scenes | + ComfyUI, AnimateDiff | RunPod GPU, minutes per clip |
 
-Tier 2 is the sweet spot for career demos — uses the existing [animation-studio](https://github.com/chrisaacson69/animation-studio) pipeline and produces a format familiar from YouTube explainer channels.
+Tier 2 is the sweet spot for demos — uses the existing [animation-studio](https://github.com/chrisaacson69/animation-studio) pipeline and produces a format familiar from YouTube explainer channels.
 
 **Tier 1 ffmpeg command (tested):**
 ```bash
@@ -121,4 +121,4 @@ Per-slide timing is controlled by the `-t` parameter on each input. The skill sh
 
 ## Tags
 
-[ai](../tags/ai.md), [career](../tags/career.md)
+[ai](../../tags/ai.md)

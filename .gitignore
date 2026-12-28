@@ -41,3 +41,6 @@ __pycache__/
 ~$*.xlsx
 ~$*.docx
 ~$*.pptx
+
+# Its own private repo, cloned at this path (split out 2026-12-28; the vault repo is public)
+career/

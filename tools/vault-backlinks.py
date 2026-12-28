@@ -21,7 +21,7 @@ import sys
 from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
-EXCLUDE = {".git", "node_modules", ".obsidian", ".claude", "raw"}
+EXCLUDE = {"career", ".git", "node_modules", ".obsidian", ".claude", "raw"}
 SCOPE = ("research", "notes", "method")
 LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 BEGIN = "<!-- vault-backlinks:begin -->"

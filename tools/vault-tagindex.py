@@ -20,7 +20,7 @@ from pathlib import Path
 
 VAULT = Path(__file__).resolve().parent.parent
 TAGS = (VAULT / "tags").resolve()
-EXCLUDE = {".git", "node_modules", ".obsidian", ".claude", "raw"}
+EXCLUDE = {"career", ".git", "node_modules", ".obsidian", ".claude", "raw"}
 LINK = re.compile(r"\[[^\]]*\]\(([^)]+)\)")
 
 
