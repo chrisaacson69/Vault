@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-29
+
+**Ingest: Soheib Kiani on building agents.** [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md), from three videos captured to `raw/videos/`. Chris: it confirms a lot of what we have learned and adds structure to make it work together. New to the vault are a table of allowed moves, a numeric "stuck" rule, crash recovery, and *tell, show, check, block*. It also records that the `raw/` hook doesn't cover shell commands; no hook was changed. The [three-layer page](../research/karpathy-three-layer-method.md) got a dated note that the hook it asks for exists.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

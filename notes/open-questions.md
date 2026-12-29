@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1146 questions on 247 pages — 1057 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1149 questions on 248 pages — 1060 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -114,6 +114,11 @@ title: "Open Questions Registry"
 - `c24384` [AI as a Cognitive Tool — Outsource Computation, Never Verification](../research/ai-as-cognitive-tool.md) L127 — Does verification capacity itself atrophy?
 
 ## Open, by page
+
+### [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md)
+- `4fcf13` L83 — Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?
+- `29ef43` L84 — Which vault projects have an honest falling number, and would it have flagged a past stall sooner than Chris did?
+- `42036a` L85 — Which CLAUDE.md rules would change nothing if removed? Answering that needs the set of repeatable tasks first.
 
 ### [Data-First RE](../method/data-first-re.md)
 - `ca748b` L91 — Which DOS debugging stack gives watchpoints + scripting without building a front-end (DOSBox-X debugger, DOSBox-Staging, Ghidra + emulator bridge)? S…
@@ -261,7 +266,7 @@ title: "Open Questions Registry"
 - `8fade3` L146 — Is the artifact/reader split load-bearing enough to promote?
 - `288554` L147 — Where does the human-owned/agent-owned boundary actually fall here?
 - `ed4798` L148 — Does the contract model earn a place inside the substrate model?
-- `2c40d9` L149 — What retires a standard?
+- `ef7567` L149 — What retires a standard?
 - `344950` L150 — Can the two modes be told apart at the start, by the person in them?
 - `ac29c5` L151 — Do agent-authored tests fail this way at a measurable rate?
 

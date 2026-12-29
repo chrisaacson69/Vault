@@ -9,8 +9,8 @@ permalink: /tags/_index/
 
 - [6502](./6502.md) — 29 files
 - [65816](./65816.md) — 9 files
-- [agent-teams](./agent-teams.md) — 7 files
-- [agents](./agents.md) — 30 files
+- [agent-teams](./agent-teams.md) — 8 files
+- [agents](./agents.md) — 31 files
 - [ai](./ai.md) — 68 files
 - [assembly](./assembly.md) — 20 files
 - [atari-2600](./atari-2600.md) — 2 files
@@ -58,7 +58,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 34 files
+- [methodology](./methodology.md) — 35 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
@@ -86,5 +86,5 @@ permalink: /tags/_index/
 - [tools](./tools.md) — 6 files
 - [transcription](./transcription.md) — 1 file
 - [utility](./utility.md) — 2 files
-- [workflow](./workflow.md) — 5 files
+- [workflow](./workflow.md) — 6 files
 - [youtube](./youtube.md) — 19 files

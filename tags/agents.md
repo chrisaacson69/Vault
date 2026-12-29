@@ -37,3 +37,4 @@ permalink: /tags/agents/
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
 - [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
+- [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md) — Soheib Kiani's three videos on building agents agree with most of the vault's method and add the part it lacks: ordinary code that controls the run.
