@@ -17,7 +17,7 @@ Determine what was added or changed:
 
 ### 2. Update INDEX.md
 
-- Add or update the entry in `Vault/INDEX.md` under the correct section (Projects, Research, Notes).
+- Add or update the entry in `Vault/INDEX.md` under the correct section (Projects, Research, Notes). At most 300 characters of visible text; the commit check rejects longer. Say what the page is, and leave its findings in the page.
 - Maintain alphabetical/logical ordering within sections.
 - Format: `- [Title](./relative/path.md) — one-line description`
 - Update the `**Last updated:**` date to today.

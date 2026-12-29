@@ -119,6 +119,7 @@ The vault contains all the project pointers and this runbook itself.
 mkdir $HOME\Vault -Force
 cd $HOME
 gh repo clone chrisaacson69/Vault Vault
+git -C Vault config core.hooksPath .githooks   # turn on the commit check
 ```
 
 ### 4. Restore `~/.claude/`

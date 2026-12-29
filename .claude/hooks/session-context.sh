@@ -23,6 +23,11 @@ if [ ! -f "$VAULT/INDEX.md" ]; then
   exit 0
 fi
 
+# Turn on the vault's commit check in this clone (git never does that by itself).
+if [ -d "$VAULT/.githooks" ] && [ -z "$(git -C "$VAULT" config core.hooksPath)" ]; then
+  git -C "$VAULT" config core.hooksPath .githooks
+fi
+
 # Check for demo mode
 if [ -f "$VAULT/.claude/demo-mode" ]; then
   echo "## DEMO MODE ACTIVE"

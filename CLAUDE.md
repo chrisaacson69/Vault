@@ -105,7 +105,7 @@ Reproducibility is preserved the right way: the anonymized protocol plus the sou
 1. **Always check INDEX.md first** when looking for existing content — it's the master map.
 2. **Cross-link aggressively** — when creating or updating a file, link it to related files and update their link sections too.
 3. **Maintain tag indexes** — when tagging a file, ensure the corresponding tag file in `/tags/` has a back-link.
-4. **Keep INDEX.md current** — add new files to the index when they're created.
+4. **Keep INDEX.md current** — add new files to the index when they're created, one line each: **300 characters of visible text at most**. Detail goes in the page. The commit check enforces both.
 5. **Prefer updating over duplicating** — search for existing notes, *and existing tools/skills/artifacts*, before creating new ones. This is the vault-page-and-tooling instance of the Grounding Discipline above (reuse/convert beats rebuild). An addition that doesn't update the index (rule 4) is net-negative: it adds search cost without adding *findable* capability.
 6. **Use consistent formatting** — follow the front matter and conventions above.
 7. **Log sessions when significant** — if a conversation covers substantial ground, offer to create a log entry.
@@ -114,7 +114,8 @@ Reproducibility is preserved the right way: the anonymized protocol plus the sou
 ### Git — commit straight to `master`, and push before you stop
 
 Single author, no PR flow, linear history: **branches buy nothing here, so commit directly to
-`master`.** Review's safeguards live elsewhere (the `raw/` hook, the INDEX drift gate,
+`master`.** Review's safeguards live elsewhere (the `raw/` hook, the INDEX drift gate, the
+[commit check](./tools/README.md), which rejects only problems the commit itself adds: fix those, don't skip it,
 `/vault-heartbeat`, and the derive-tools that can rebuild any generated file from the pages).
 
 The cost is that **the vault runs on more than one machine and both commit to the same branch**, so

@@ -1,0 +1,13 @@
+#!/bin/sh
+# Stops a commit that adds a dead link, an unindexed page, or an over-long INDEX.md entry.
+# Judges only what the commit makes worse; see tools/README.md. Skip once: git commit --no-verify
+# Enabled per clone by: git config core.hooksPath .githooks (the session-start hook does it).
+
+# Finishing a merge: both sides were already checked where they were written.
+[ -f "$(git rev-parse --git-dir)/MERGE_HEAD" ] && exit 0
+
+if command -v py >/dev/null 2>&1; then exec py -3 tools/commit-check.py
+elif command -v python3 >/dev/null 2>&1; then exec python3 tools/commit-check.py
+fi
+echo "pre-commit: no Python found, so the vault commit check did NOT run." >&2
+exit 0
