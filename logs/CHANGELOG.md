@@ -23,7 +23,7 @@ created: 2026-07-20
 
 **[Process Map](../method/process-map.md).** 44 working rules by job and by what enforces them: 32 are only told or shown, and nothing checks the control rules automatically. The vault's hooks turned out not to work in sessions started from the home folder; the commit check does. A fresh reader raised twelve points before publication, all corrected. No rule was changed.
 
-**Vault hooks and rule loading fixed at user level, on this machine.** The `raw/` guard now works in sessions started from any folder, confirmed by a live refusal. A kernel pointer tells a session to read the vault and project rules itself. [Setup for other machines](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29).
+**Vault hooks and rule loading fixed at user level, on this machine.** The `raw/` guard now works in sessions started from any folder, confirmed by a live refusal. A kernel pointer tells a session to read the vault and project rules itself; a new session did, unprompted. The reminder about unindexed pages works too. [Setup for other machines](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29).
 
 ## 2026-12-28
 
