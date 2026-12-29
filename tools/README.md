@@ -44,7 +44,8 @@ this as a *blocking* gate.
 ## commit-check.py — the commit check (keep new debt out)
 
 Compares the vault before and after a commit and rejects only what the commit makes **worse**: a new dead
-link (including links other pages lose when a page is moved or deleted), a page with no INDEX.md entry, or an
+link (including links other pages lose when a page is moved or deleted), a link to a `#section` its page
+doesn't have (including links lost when a heading is renamed), a page with no INDEX.md entry, or an
 INDEX.md entry over 300 visible characters that is new or got longer. Existing debt is never reported,
 so it can block without a cleanup first. `vault-graph.py` stays the full audit.
 
@@ -56,6 +57,10 @@ git config core.hooksPath .githooks            # enable in a clone (session-cont
 
 **Replayed on the 120 commits to 2026-12-28:** 24 would have been stopped, all for over-long index
 entries; none for links or missing entries. INDEX.md bloat was the live leak.
+
+**Section links, replayed on all 1,006 non-merge commits:** 17 added links to missing sections, and those
+links stayed broken until 2026-12-28. Section names follow GitHub's rule in two places that must agree:
+`slug` here (from markdown) and in `_includes/site-links.js` (from HTML). They matched on all 6,731 site headings.
 
 ## vault-fix-links.py — repair broken links by unique-basename match
 

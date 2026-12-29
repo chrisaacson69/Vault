@@ -7,6 +7,8 @@ Anything already wrong stays wrong quietly: old pages are never this commit's pr
 
   links    a relative link that has no target in the repo (also: deleting or moving a page
            that others link to). Files kept offline by .gitignore are fine, except career/.
+  section  a link to a `#section` its page doesn't have (also: renaming or removing a heading
+           that others link to). Names follow GitHub's rule, as the site's do (site-links.js).
   index    a new page with no entry in INDEX.md (or an entry removed while the page stays).
   length   an INDEX.md entry over LIMIT characters of visible text that is new or got longer.
 
@@ -14,12 +16,16 @@ Run:  py -3 tools/commit-check.py                 staged changes (what the pre-c
       py -3 tools/commit-check.py <before> <after>  any two commits
 Exit: 0 = nothing worse; 1 = problems, listed with the fix.
 """
+import difflib
+import html
 import importlib.util
 import posixpath
 import re
 import subprocess
 import sys
+import unicodedata
 from pathlib import Path
+from urllib.parse import unquote
 
 VAULT = Path(__file__).resolve().parent.parent
 LIMIT = 300
@@ -35,6 +41,53 @@ LINK = re.compile(r"\]\(((?:[^()\n]|\([^()\n]*\))+)\)")
 CODE = re.compile(r"^(```|~~~).*?^\1|`[^`\n]+`", re.MULTILINE | re.DOTALL)
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:|^[/<]", re.IGNORECASE)
 ENTRY = re.compile(r"^\s*[-*] .*?\[[^\]]*\]\(([^)]+)\)")
+
+FRONT_MATTER = re.compile(r"\A\ufeff?---\n.*?\n---\n", re.DOTALL)
+FENCE = re.compile(r"^[ >]*(```+|~~~+)")
+HEADING = re.compile(r"^(?:[ ]*(?:>[ ]?|[-*+][ ]+|\d+[.)][ ]+))*[ ]*#{1,6}[ \t]+(.*?)(?:[ \t]+#+)?[ \t]*$")
+UNDERLINE = re.compile(r"^ {0,3}(=+|-+)\s*$")
+NOT_PARAGRAPH = re.compile(r"^\s*(?:$|[#>|<]|[-*+] |\d+[.)] )")
+HTML_ID = re.compile(r"<[a-zA-Z][^>]*?\s(?:id|name)=[\"']([^\"']+)[\"']")
+
+
+def slug(heading):
+    """GitHub's name for a heading, from its markdown source."""
+    code = []
+    s = re.sub(r"(`+)(.+?)\1", lambda m: code.append(m[2].strip()) or f"\0{len(code) - 1}\0", heading)
+    s = re.sub(r"!\[[^\]]*\]\((?:[^()]|\([^()]*\))*\)", "", s)
+    s = re.sub(r"\[([^\]]*)\]\((?:[^()]|\([^()]*\))*\)", r"\1", s)
+    s = html.unescape(re.sub(r"</?[a-zA-Z][^>]*>", "", s))
+    s = re.sub(r"(?<!\w)(_+)(?=\S)(.+?)(?<=\S)\1(?!\w)", r"\2", s)  # _emphasis_, but not snake_case
+    s = re.sub("\0(\\d+)\0", lambda m: code[int(m[1])], s)
+    s = s.strip().lower()
+    keep = lambda c: c in "- " or unicodedata.category(c)[0] in "LMN" or unicodedata.category(c) == "Pc"
+    return "".join(c for c in s if keep(c)).replace(" ", "-")
+
+
+def sections(text):
+    """Every #section a page can be linked at: its headings, plus explicit HTML ids."""
+    text = FRONT_MATTER.sub("", text.replace("\r\n", "\n"))
+    names, fence, above = set(HTML_ID.findall(CODE.sub("", text))), None, ""
+    for line in text.split("\n"):
+        if m := FENCE.match(line):
+            if fence is None:
+                fence = m[1]
+            elif m[1].startswith(fence):
+                fence = None
+            above = ""
+            continue
+        if fence:
+            continue
+        title = m[1] if (m := HEADING.match(line)) else (
+            above if UNDERLINE.match(line) and not NOT_PARAGRAPH.match(above) else None)
+        above = "" if title is not None else line
+        if title is not None and (base := slug(title)):
+            name, n = base, 0
+            while name in names:
+                n += 1
+                name = f"{base}-{n}"
+            names.add(name)
+    return names
 
 
 def git(*args, data=None):
@@ -54,7 +107,7 @@ class Snapshot:
     """The vault as of one git tree: which files exist, and the text of the pages we judge."""
 
     def __init__(self, rev):
-        self.files, blobs = set(), {}
+        self.files, self._sections, blobs = set(), {}, {}
         for row in git("ls-tree", "-r", "-z", rev).decode("utf-8").split("\0"):
             if row:
                 meta, path = row.split("\t", 1)
@@ -87,6 +140,23 @@ class Snapshot:
                 t = self.target(src, link)
                 if t and t not in self.files and t not in self.dirs:
                     yield src, link, t
+
+    def sections(self, page):
+        if page not in self._sections:
+            self._sections[page] = sections(self.text[page])
+        return self._sections[page]
+
+    def lost_sections(self):
+        for src, text in self.text.items():
+            for link in LINK.findall(CODE.sub("", text)):
+                address, hash_, name = re.sub(r"\s+[\"'].*$", "", link.strip()).partition("#")
+                if not name or SCHEME.match(address):
+                    continue
+                page = self.target(src, address) if address else src
+                if page in self.dirs:
+                    page = posixpath.normpath(f"{page}/README.md")
+                if page in self.text and unquote(name) not in self.sections(page):
+                    yield src, link, page, unquote(name)
 
     def index_links(self):
         found = {self.target("INDEX.md", x) for x in LINK.findall(self.text.get("INDEX.md", ""))}
@@ -133,6 +203,12 @@ def check(before, after):
             why = "exists here but isn't in git" if (VAULT / t).exists() else "no such file"
             problems.append(f"link    {src} -> {link}  ({why})")
 
+    known = {(src, link) for src, link, _, _ in old.lost_sections()}
+    for src, link, page, name in sorted({x for x in new.lost_sections() if (was(x[0]), x[1]) not in known}):
+        near = difflib.get_close_matches(name, new.sections(page), 1, 0.6)
+        hint = f"did you mean #{near[0]}?" if near else f"no such section in {page}"
+        problems.append(f"section {src} -> {link}  ({hint})")
+
     already = old.unindexed()
     for p in sorted(new.unindexed()):
         if was(p) not in already:
@@ -158,7 +234,8 @@ def main():
         return 0
     print(f"commit-check: this commit adds {len(problems)} problem(s). Older ones are not listed.\n")
     print("\n".join(f"  {p}" for p in problems))
-    print("\nFix: correct the link or `git add` its target; add a one-line INDEX.md entry;"
+    print("\nFix: correct the link or `git add` its target (if you renamed a heading, update the links to it);"
+          "\nadd a one-line INDEX.md entry;"
           "\nmove an entry's detail into the page it points to. Then stage the fix and commit again.")
     return 1
 
