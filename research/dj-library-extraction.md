@@ -28,13 +28,13 @@ hold code only. Retired tools sit in local, gitignored `archive/` folders, and g
 
 ## What we learned
 
-**1. Convert, don't rewrite, and prove it against the original running.** Every module moved with an oracle test
+<a id="lesson-1"></a>**1. Convert, don't rewrite, and prove it against the original running.** Every module moved with an oracle test
 that runs camelot's own code (imported from its git history at a pinned revision, so archiving can't break it) on
 the same input and requires identical output: JSON, cache files, chart pixels, a replayed UI session (43
 observations), a printed report. For the renderer the oracle is byte-identical WAVs from four transitions, re-run
 after every structural step. "Same output" is cheap to check and settles arguments that review cannot.
 
-**2. An oracle must be shown able to fail.** Green suites lied in five different ways, each found only by
+<a id="lesson-2"></a>**2. An oracle must be shown able to fail.** Green suites lied in five different ways, each found only by
 looking:
 - inputs that never reached the branch (collision with zero gaps);
 - a mutation masked by stale `.pyc` (same size, same second);
@@ -60,7 +60,7 @@ compared byte for byte before removal, untracked ones moved. Some "stale copies"
 CyborgDJ's `key_analysis.json` files were the only key analysis for four tracks, and a different tool's output
 than the same-named file in the library.
 
-**6. Accumulated state is contaminated, so check it against a lower artifact.**
+<a id="lesson-6"></a>**6. Accumulated state is contaminated, so check it against a lower artifact.**
 - The specs' tempos were camelot's tempogram bin centres, up to 0.86% off, about two beats of drift every two
   minutes. Hand-set downbeats had been compensating, and were re-tuned across versions; the Foss anchor sat 189 ms
   off the nearest real beat.
@@ -74,16 +74,16 @@ reproduced the September bench to 1e-9 s on all 14 tracks.
 Against that baseline, camelot's micro "fill detector" was a phrase-position prior, and the `full_drop` event to
 harvest existed only in a docstring. Nothing was left to extract.
 
-**8. On dense tracks a locked grid beats a detector, and the ear is the final judge.** The measured-tempo Foss
+<a id="lesson-8"></a>**8. On dense tracks a locked grid beats a detector, and the ear is the final judge.** The measured-tempo Foss
 render was *"so close that it is very hard to tell, but B does sound a little cleaner"*: faded kicks turn mistiming
 into a warble, not double beats. A fixed tempo assumes the beat through the gaps where detectors lose it. Switching
 the renderer's grid therefore waits on listening, and on an objective verify step.
 
-**9. Verify claims about the environment too.** "ffmpeg is blocked" was carried for two days; it was only
+<a id="lesson-9"></a>**9. Verify claims about the environment too.** "ffmpeg is blocked" was carried for two days; it was only
 `ffprobe`. Application Control allows specific builds: PyMuPDF loads when pinned to the allowed binary. Merging
 two GPU envs was accepted only after their Demucs stems matched to 63–77 dB below each stem.
 
-**10. The corrections were part of the method.** Several confident statements were wrong and were retracted with
+<a id="lesson-10"></a>**10. The corrections were part of the method.** Several confident statements were wrong and were retracted with
 evidence: the label grid being "exactly right"; ffmpeg; `align_to_master.py` as a live second consumer; the
 audit's plan to move loader I/O into dj-score, which contradicted its own dependency finding. Each surfaced
 because the next step re-checked the last one.
