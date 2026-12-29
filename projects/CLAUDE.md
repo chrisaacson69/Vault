@@ -43,8 +43,17 @@ projects/ → game-annotation → nes → koei → <game>      (taxonomy of apps
   (eviction + registration are the twin janitors). Transpile weak formal languages to a grounded one to verify.
 - **Single writer + verifier; coordinator holds context** and injects a curated working-set to subagents.
   Mechanical work → a deterministic generator; genuinely-unknown reads → fan out agents (throttle in waves).
+- **Isolate on these triggers.** A clean context gives independence and keeps the main one uncramped. One helper
+  at a time; these are not a reason to fan out.
+  - **Before a finding is published** (a number, a cause or a verdict that later work will rely on): one fresh agent
+    gets the claim and the raw evidence, not our conversation or reasoning, and tries to break it. Skip it when a
+    deterministic check already covers the claim. Note the result beside the finding.
+  - **When a question means reading more than about five files:** a helper reads them and returns the answer with
+    file and line references. The coordinator opens the references that matter before relying on them.
+  - **When the job changes, or the session starts repeating itself:** write a "next session" entry (goal, state, what
+    was ruled out, first step) and start fresh. One task per session; registries make breaking cheap.
 - **Label as you go is a GOAL, not cleanup** — name every address/table/var back into the registry before
-  session end. Scope sessions to ONE task; registries make breaking cheap.
+  session end.
 - **Zero yield is a wrong-path signal, not a call for more effort.** A search, walk or probe that keeps returning
   zero successes is evidence the *space* is wrong (a missing tool, a false assumption, a ghost), not that it needs more
   tries. Stop and re-question the premise before widening the search. [[feedback_zero_yield_wrong_path]]
