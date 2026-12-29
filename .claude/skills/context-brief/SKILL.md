@@ -13,10 +13,12 @@ This skill makes Claude's cross-session intelligence visible. Instead of quietly
 
 ### 1. Identity & User Context
 
-Read all memory files from the memory directory:
+Read all memory files from the vault's memory directory:
 ```
-C:\Users\Chris.Isaacson\.claude\projects\C--Users-Chris-Isaacson-Vault\memory\
+~/.claude/projects/<vault-slug>/memory/
 ```
+`<vault-slug>` is the vault's path with `: \ / .` each replaced by `-`. A session started in another folder has its own
+`memory/` under that folder's slug; read that too, and say which one each fact came from.
 
 For each memory file found:
 - State its type (user, feedback, project, reference)

@@ -7,7 +7,7 @@ allowed-tools: Read, Edit, Glob, Grep, Bash
 
 ## Vault Heartbeat Procedure
 
-The vault lives at `C:\Users\Chris.Isaacson\Vault`. GitHub repos live under `C:\Users\Chris.Isaacson\source\repos\`.
+Run commands from the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder. Project repos are found through `.claude/local-paths.md`.
 
 Run both checks below and produce a single concise report.
 
@@ -95,7 +95,10 @@ Two known false positives — exclude both or they re-report forever:
 - The rate is the health metric here, not any single entry.
 
 #### 1g. Config-Load Canary Integrity (detects the silent-load failure)
-The kernel `~/.claude/CLAUDE.md` defines four canary tokens, one per config layer. This check does **not**
+**First check that the kernel `~/.claude/CLAUDE.md` has a canary table.** `~/.claude` doesn't sync, so a machine may not
+have one. If it doesn't, report "canary: not set up on this machine" and skip this check; that is neither PASS nor FAIL.
+
+Where it exists, the table defines four canary tokens, one per config layer. This check does **not**
 test whether they loaded this session (that's the in-session check, done from the kernel) — it asserts the
 **placement invariant** that makes the in-session check trustworthy.
 
@@ -127,7 +130,7 @@ it was written: it caught five files per token in its own first implementation.)
 ### 1.5 Semantic / Grounding Audit (credit-heavy — the self-improving layer)
 
 This is the analytical pass that keeps the feedback loop compounding **signal, not error** — without it, a slightly-wrong page gets cited by the next page and the mistake propagates (drift). It reads page *bodies*, not just structure, so it's expensive. **Scope it incrementally:**
-- Audit every page added/modified since the last heartbeat — derive the set from `git -C C:/Users/Chris.Isaacson/Vault log --since="<last run date>" --name-only --pretty=format: -- '*.md'` (last-run date = the date of the most recent heartbeat report in `logs/`; if none, audit a sample).
+- Audit every page added/modified since the last heartbeat — derive the set from `git log --since="<last run date>" --name-only --pretty=format: -- '*.md'` (last-run date = the date of the most recent heartbeat report in `logs/`; if none, audit a sample).
 - Plus a **rotating sample of ~10 older pages** so the whole vault gets covered over time.
 - **State what was and wasn't scoped** in the report — no silent truncation.
 

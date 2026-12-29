@@ -7,7 +7,7 @@ allowed-tools: Read, Edit, Write, Glob, Grep, Bash, Agent, WebFetch
 
 ## Vault Ingest — Top-Level Dispatcher
 
-Base directory: `C:\Users\Chris.Isaacson\Vault`
+Base directory: the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder.
 
 **Shared procedures:**
 - [content-extract.md](../../shared/content-extract.md) — source type detection, YouTube/article extraction, SRT cleaning, raw file frontmatter

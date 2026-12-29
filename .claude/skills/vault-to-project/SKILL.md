@@ -7,7 +7,7 @@ allowed-tools: Read, Edit, Write, Glob, Grep, Agent
 
 ## Vault-to-Project Transfer Procedure
 
-The vault lives at `C:\Users\Chris.Isaacson\Vault`. Projects live under `C:\Users\Chris.Isaacson\source\repos\`.
+Vault paths are relative to the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder. Find a project's folder on this machine by its name in `.claude/local-paths.md`; if it isn't listed, ask.
 
 The rule: **cross-link, don't duplicate.** The vault is the source of truth. Projects get summaries + pointers, not full copies.
 
@@ -43,7 +43,7 @@ Follow the established convention:
 ```markdown
 # Project Name
 
-**Vault:** `C:\Users\Chris.Isaacson\Vault\projects\<project-slug>\README.md`
+**Vault:** `../Vault/projects/<project-slug>/README.md` ([on GitHub](https://github.com/chrisaacson69/Vault/blob/master/projects/<project-slug>/README.md))
 
 ## Overview
 One-line description.

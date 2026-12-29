@@ -25,7 +25,9 @@ tools/vault-tagindex.py --write and tools/tag-counts.py --write.
 """
 import re, os, sys, urllib.parse
 
-VAULT = os.environ.get('VAULT_DIR', r"C:\Users\Chris.Isaacson\Vault")
+# Derived from this file's place in the vault (<vault>/.claude/skills/vault-heartbeat/scripts/), never hardcoded.
+VAULT = os.environ.get('VAULT_DIR') or os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', '..', '..'))
 os.chdir(VAULT)
 EXCL = {'career', 'node_modules', '.git', '.obsidian', '_site'}
 SEP = os.sep

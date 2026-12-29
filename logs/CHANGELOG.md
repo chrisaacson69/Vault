@@ -25,6 +25,8 @@ created: 2026-07-20
 
 **Vault hooks and rule loading fixed at user level, on this machine.** The `raw/` guard now works in sessions started from any folder, confirmed by a live refusal. A kernel pointer tells a session to read the vault and project rules itself; a new session did, unprompted. The reminder about unindexed pages works too. [Setup for other machines](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29).
 
+**Skills no longer claim more than the code does.** Paths to another machine are gone from the skills, the heartbeat script finds the vault by itself, `new-project` no longer promises a prompt that may not exist, and `vault-sync` derives tag back-links with the tool. [What is still open](../method/process-map.md#where-a-page-claims-more-than-the-code-does).
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

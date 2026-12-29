@@ -7,7 +7,7 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash, Agent
 
 ## Career Slides Generator
 
-Base directory: `C:\Users\Chris.Isaacson\Vault`
+Base directory: the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder.
 
 **Shared procedures:** Follow [vault-page.md](../../shared/vault-page.md) for reading vault content and understanding page structure.
 
@@ -96,7 +96,7 @@ npx @marp-team/marp-cli --no-stdin career/slides-output.md -o career/slides-outp
 
 Then open in browser:
 ```bash
-start "" "C:/Users/Chris.Isaacson/Vault/career/slides-output.html"
+start "" "career/slides-output.html"   # from the vault root
 ```
 
 **IMPORTANT:** Always present via browser HTML or `marp -p` preview window. Never present inside Obsidian — the Obsidian Marp plugin renders inline in a note pane and looks unprofessional.
@@ -129,7 +129,7 @@ npx @marp-team/marp-cli --no-stdin --images png --image-scale 2 career/slides-ou
 
 4. Open the result:
 ```bash
-start "" "C:/Users/Chris.Isaacson/Vault/career/slides-video.mp4"
+start "" "career/slides-video.mp4"   # from the vault root
 ```
 
 ### 6. Report

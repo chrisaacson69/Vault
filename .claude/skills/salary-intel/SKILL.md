@@ -7,7 +7,7 @@ allowed-tools: Read, Write, Edit, Grep, Glob, Bash, Agent, WebFetch, WebSearch
 
 ## Salary Intelligence Agent
 
-Base directory: `C:\Users\Chris.Isaacson\Vault`
+Base directory: the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder.
 
 **Shared procedures:** Follow [web-research.md](../../shared/web-research.md) for all search and synthesis operations. Follow [vault-page.md](../../shared/vault-page.md) for page creation conventions.
 

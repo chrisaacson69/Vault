@@ -7,7 +7,7 @@ allowed-tools: Read, Edit, Write, Glob, Grep
 
 ## Vault Sync Procedure
 
-The vault lives at `C:\Users\Chris.Isaacson\Vault`. After any page is created or modified, run the following steps to keep infrastructure consistent.
+Paths are relative to the vault root, which is the folder that holds `INDEX.md` and this `.claude/` folder. After any page is created or modified, run the following steps to keep infrastructure consistent.
 
 ### 1. Identify Changes
 
@@ -28,10 +28,9 @@ Determine what was added or changed:
 
 ### 4. Update Tag Files
 
-For each tag on the page:
-- Add a back-link entry to `Vault/tags/<tag-name>.md`.
-- Format: `- [Page Title](../relative/path/to/page.md)`
-- If the tag file doesn't exist, create it with a one-line description and the back-link.
+Don't add back-links by hand; a tool derives them from each page's `## Tags` section.
+- If a tag is new, first create `tags/<tag-name>.md` with a heading and a one-line description, like the other tag files. The tool skips tags that have no file.
+- Make sure the page's `## Tags` section is right, then run `py -3 tools/vault-tagindex.py` to preview and add `--write` to apply.
 
 ### 5. Update Tag Index Counts (CALCULATE, don't maintain)
 

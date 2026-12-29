@@ -53,11 +53,10 @@ case- and punctuation-insensitively (`batch-resize` finds `batch_resize`), but n
    outward-facing and hard to undo, so *confirm with Chris before running it*:
    `gh repo create <name> --public --source=. --remote=origin --push`
 
-   > **This step is gated by the harness, not by prose.** `~/.claude/settings.json` carries an `ask`
-   > rule on `gh repo create` / `delete` / `edit` (both shells), and `ask` overrides `allow`, so the
-   > command prompts however it is reached. That is why this skill is model-invocable again: the gate
-   > moved from *who may start the skill* to *what the dangerous step may do*, which also covers
-   > running `gh` directly — the path the old `disable-model-invocation` flag never protected.
+   > **Don't assume the harness will stop you here.** An `ask` rule on `gh repo create` / `delete` / `edit`
+   > in `~/.claude/settings.json` would make the command prompt however it is reached, but that file is
+   > per-machine and the rule may be missing. Unless you have seen it there, asking Chris in chat and
+   > waiting for a yes is the only gate.
    > Before publishing, check the repo's `.gitignore` **and its history** (`git log --all --name-only`):
    > an ignore rule protects the working tree, not what was already committed.
    If the work is sourced from an employer or private codebase, use `--private` — and see the vault
