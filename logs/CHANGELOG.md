@@ -29,6 +29,8 @@ created: 2026-07-20
 
 **The commit check now asks for a fresh-reader note.** A new page in `method/` or `research/` must say when a fresh agent tried to break it, or why that was not needed. [How it works and its limits](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out).
 
+**Lessons saved from two old session-note files.** [CyborgDJ](../projects/cyborgdj/README.md#lessons-from-dj-set-1b-february-2026) has the DJ Set 1b transition lessons and the learning bank idea; [Monopoly](../projects/monopoly/README.md#lessons-from-the-monopyly-port-february-2026) has the Monopyly tournament lessons and the main test results.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

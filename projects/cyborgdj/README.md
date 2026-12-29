@@ -66,5 +66,23 @@ Part of the full cyborg DJ workflow:
 3. **CyborgDJ** executes the mix from JSON spec
 4. **Set Mastering** applies light mastering polish
 
+## Lessons from DJ Set 1b (February 2026)
+
+From one set of 11 tracks, judged by Chris's ear; moved here from session notes on 2026-12-29.
+
+- **Distract while you blend.** A fill, vocal hit or percussion drop takes the listener's attention, so a key change or
+  rough blend can happen under it. A fill at bar 32 covered a 1A→9A change.
+- **Smooth isn't the goal.** A deliberate energy hole and then a decisive arrival often beats an even energy curve.
+- **Blendable doesn't mean it needs blending.** A short crossfade with good timing often beats a 28-bar EQ blend, and
+  tracks with different tonal characters want a clean swap even when the crossover point is clear.
+- **"Just beats" can still clash.** Two basslines over aligned kicks make ghost beats. If they truly clash, take a 2-bar cut.
+- **Long overlaps need quiet zones.** Over 80 bars or more, mute the incoming track during the outgoing one's quiet
+  parts; even 5% bleed is audible there.
+- **Spectral tools are maps, not autopilots.** They show holes, crossovers and collisions. The DJ decides which are intended.
+
+**The learning bank (product idea, not built).** A memory that starts empty and is shaped by one artist's choices. It
+records the reasoning ("clean swap, the tones didn't match"), not just the settings. Artists could trade banks, and a
+large one could train a model of that artist's decisions.
+
 ## Tags
 [music](../../tags/music.md), [audio-processing](../../tags/audio-processing.md), [python](../../tags/python.md), [cyborg](../../tags/cyborg.md)

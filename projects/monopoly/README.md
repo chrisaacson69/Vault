@@ -45,5 +45,30 @@ Full Monopoly implementation in JavaScript with a deep AI stack. The engine mode
 - Trade quality filtering based on empirical monopoly win-rate data
 - Genetic algorithm optimization explored for parameter tuning
 
+## Lessons from the Monopyly port (February 2026)
+
+The AI was ported to [Monopyly](https://github.com/chrisaacson69/monopyly), a Python tournament with sealed-bid deals.
+It won about 28% there (18th of 42); the top simple AIs won about 44%. Moved here from session notes on 2026-12-29.
+
+- **The right ranking beat precise pricing.** The best simple AI hardcoded which color groups are worth having, and its
+  order matched ours once we computed return on full cost: Orange, Red, Dark Blue, Yellow, Green, Purple, Light Blue,
+  Brown. Our earlier hand-tuned order had Green above Orange.
+- **Sealed bids erase a pricing edge.** Both sides set limits blind and meet in the middle.
+- **Refusing beats settling.** The top AIs would rather not trade than accept a below-median monopoly.
+- **A growth model values lone properties at zero.** Ours gave them away until they got a mortgage and blocking value.
+- **Trade toward a set, not only to complete one.** Such 1-for-1 swaps raised focused-test wins from 27% to 32%.
+
+**Test results from the main engine** (one new AI against three old, so 25% is even):
+
+| Change | Wins | Z |
+|---|---|---|
+| Simulate both players growing at once, with rent between them | 33.1% | 10.25 |
+| Mortgage single properties to fund houses | 31.1% | 7.76 |
+| Bid from the growth model, auction-only games | 42.3% | 17.87 |
+| Same bidding, normal games | 26.6% | 1.65 (marginal) |
+| Leave jail only while property is unowned | 25.9% | 1.14 (no clear effect) |
+
+**Not tried:** counter-offers, and waiting to trade until every property is sold, as the best simple AI does.
+
 ## Tags
 [gaming](../../tags/games.md), [projects](../../tags/projects.md), [economics](../../tags/economics.md), [game-ai](../../tags/game-ai.md), [javascript](../../tags/javascript.md)
