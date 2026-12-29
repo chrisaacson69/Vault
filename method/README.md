@@ -7,7 +7,7 @@ title: "Method — a library of good procedure"
 permalink: /method/
 ---
 # Method — a library of good procedure
-> How to run hard, agent-driven projects without drifting. Process is craft, not science — these pages are **living playbooks of warning signs and moves**, accreting one hard-won lesson at a time. Distinct from `career/` (job-search is one downstream consumer of this, not the parent) and `research/` (topic exploration, not how-we-work).
+> How to run hard, agent-driven projects without drifting. Process is craft, not science — these pages are **living playbooks of warning signs and moves**, accreting one hard-won lesson at a time.
 
 **Links:** [Praxis: Agent Teams](../research/economics/praxis-agent-teams.md) (the economic theory of why agent teams work), [Transpilation as a Grounding Strategy](../research/transpilation-as-grounding.md), [The LLM Grounding Problem](../research/llm-grounding-problem.md)
 
