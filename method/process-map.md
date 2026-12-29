@@ -15,10 +15,10 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 - **Loads** says when a session sees the rule: *always* (kernel), *vault*, *projects* (that folder's `CLAUDE.md`), *skill* (while it runs), or *opened* (only if someone opens the page).
 
 ## What it shows
-- **44 rules: 18 tell, 14 show, 9 check, 3 block.** Of the 9 checks, 3 run by themselves, and all three blocks cover only part of their rule.
+- **44 rules: 17 tell, 14 show, 10 check, 3 block.** Of the 10 checks, 4 run by themselves, and all three blocks cover only part of their rule.
 - **9 load in every session.** 15 are seen only if someone opens the page.
 - **Control is the weakest job.** Nothing checks any of its rules automatically. The one check, on phase order, exists only for the RE projects and has to be run.
-- **The commit check does all the automatic checking seen working here**, and it only looks at links, the index and captures. It skips merges, and passes with a warning if Python is missing.
+- **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
 - **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
   - *Not run at all.* On 2026-12-29, two edits to a throwaway file under `raw/` both went through. The likely cause is that such a session doesn't use the vault's settings.
   - *Run, but not found.* On 2026-10-20, one session did call two of them, and all 22 calls failed because their path resolved to the home folder. Those errors don't stop an edit.
@@ -57,7 +57,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | An empty or failed result is not evidence | Tell | kernel | always |
 | Check against a different, lower source, not a second opinion | Block, in part (a naming walk won't start without a lower layer; one mode skips the separate checker) | kernel; [lesson 2](./lessons-across-projects.md#2-check-against-something-with-a-different-origin) | always |
 | Trust no check until a planted fault makes it fail | Show | [lesson 1](./lessons-across-projects.md#1-a-passing-check-means-little-until-you-have-seen-it-fail) | opened |
-| Before publishing a finding, have a fresh agent try to break it | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
+| Before publishing a finding, have a fresh agent try to break it | Check, auto (only that a new `method/` or `research/` page has a note, not that the check was done well) | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Search as hard for the case against as for the case for | Tell | kernel | always |
 | Doubt a welcome number; confirm it on cases not used for tuning | Tell | [the four rules](./lest-testing-vs-re-rules.md#the-four-rules) | opened |
 | A reference grades finished work and never feeds it | Tell | [RE Build Tool](./re-controller.md#decisions-chris-2026-10-26) | opened |

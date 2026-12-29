@@ -14,6 +14,9 @@ Anything already wrong stays wrong quietly: old pages are never this commit's pr
   raw      an existing capture under raw/ that was changed or deleted, by whatever tool. New captures,
            moves that keep the content, and captures taken out of git but kept here are fine. Not
            judged: raw/output/ (we generate it) and dotfiles. Gitignored transcripts are invisible here.
+  reader   a new page in method/ or research/ (READMEs aside) that doesn't say whether a fresh reader tried
+           to break it: a "Fresh-reader check" note with a date, or "not needed" and a reason (or the note
+           removed later). It shows that the question was answered, not that the check was done well.
 
 Run:  py -3 tools/commit-check.py                 staged changes (what the pre-commit hook does)
       py -3 tools/commit-check.py <before> <after>  any two commits
@@ -33,6 +36,7 @@ from urllib.parse import unquote
 VAULT = Path(__file__).resolve().parent.parent
 LIMIT = 300
 PAGE_DIRS = ("research", "projects", "notes", "method")
+READER_DIRS = ("research", "method")  # where findings are published
 RAW_OPEN = "raw/output/"  # our own generated output, not a source
 
 # Same idea of "which files count" as the full audit, so the two can't disagree.
@@ -45,6 +49,11 @@ LINK = re.compile(r"\]\(((?:[^()\n]|\([^()\n]*\))+)\)")
 CODE = re.compile(r"^(```|~~~).*?^\1|`[^`\n]+`", re.MULTILINE | re.DOTALL)
 SCHEME = re.compile(r"^[a-z][a-z0-9+.-]*:|^[/<]", re.IGNORECASE)
 ENTRY = re.compile(r"^\s*[-*] .*?\[[^\]]*\]\(([^)]+)\)")
+
+# "**Fresh-reader check, 2026-12-29:** ...", "**Fresh-reader check:** not needed, <reason>", or a section of
+# that name whose first paragraph says the same.
+READER = re.compile(r"^(?:#{2,6}[ \t]+|.*?\*\*)Fresh-reader check\b(.*(?:\n+(?!#).+)?)", re.IGNORECASE | re.MULTILINE)
+READER_SAYS = re.compile(r"\b20\d\d-\d\d-\d\d\b|\bnot needed\b\W+\w+\W+\w+", re.IGNORECASE)
 
 FRONT_MATTER = re.compile(r"\A\ufeff?---\n.*?\n---\n", re.DOTALL)
 FENCE = re.compile(r"^[ >]*(```+|~~~+)")
@@ -178,6 +187,12 @@ class Snapshot:
         listed = self.index_links()
         return {p for p in self.text if p.split("/")[0] in PAGE_DIRS and p not in listed}
 
+    def unread(self):
+        """Pages that could hold a finding and don't say whether a fresh reader checked them."""
+        return {p for p, text in self.text.items()
+                if p.split("/")[0] in READER_DIRS and posixpath.basename(p) != "README.md"
+                and not any(READER_SAYS.search(m) for m in READER.findall(CODE.sub("", text.replace("\r\n", "\n"))))}
+
     def entries(self):
         """INDEX.md entries: target -> length of the text a reader sees (URLs don't count)."""
         out = {}
@@ -226,6 +241,11 @@ def check(before, after):
         if was(p) not in already:
             problems.append(f"index   {p} has no entry in INDEX.md")
 
+    already = old.unread()
+    for p in sorted(new.unread()):
+        if was(p) not in already:
+            problems.append(f"reader  {p} doesn't say whether a fresh reader checked it")
+
     lengths = old.entries()
     for t, n in sorted(new.entries().items()):
         if n > LIMIT and n > lengths.get(was(t), 0):
@@ -259,6 +279,8 @@ def main():
     print("\nFix: correct the link or `git add` its target (if you renamed a heading, update the links to it);"
           "\nadd a one-line INDEX.md entry;"
           "\nmove an entry's detail into the page it points to;"
+          "\nif the page states a finding, have one fresh agent try to break it, then add"
+          "\n`**Fresh-reader check, <date>:** <result>`; if not, `**Fresh-reader check:** not needed, <reason>`;"
           "\nrestore a capture with `git restore --staged --worktree --source=HEAD -- <path>` and put the edit in the"
           "\npage made from it (only Chris decides to remove a capture: `git commit --no-verify`). Then stage the fix and commit again.")
     return 1

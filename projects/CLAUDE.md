@@ -49,6 +49,7 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
   - **Before a finding is published** (a number, a cause or a verdict that later work will rely on): one fresh agent
     gets the claim and the raw evidence, not our conversation or reasoning, and tries to break it. Skip it when a
     deterministic check already covers the claim. Note the result beside the finding.
+    For a new page in `method/` or `research/`, the commit check asks for that note, or for "not needed" and the reason.
   - **When a question means reading more than about five files:** a helper reads them and returns the answer with
     file and line references. The coordinator opens the references that matter before relying on them.
   - **When the job changes, or the session starts repeating itself:** write a "next session" entry (goal, state, what

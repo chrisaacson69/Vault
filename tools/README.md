@@ -45,9 +45,9 @@ this as a *blocking* gate.
 
 Compares the vault before and after a commit and rejects only what the commit makes **worse**: a new dead
 link (including links other pages lose when a page is moved or deleted), a link to a `#section` its page
-doesn't have (including links lost when a heading is renamed), a page with no INDEX.md entry, or an
-INDEX.md entry over 300 visible characters that is new or got longer, or an existing capture under `raw/`
-that was changed or deleted. Existing debt is never reported,
+doesn't have (including links lost when a heading is renamed), a page with no INDEX.md entry, an
+INDEX.md entry over 300 visible characters that is new or got longer, an existing capture under `raw/`
+that was changed or deleted, or a new `method/` or `research/` page with no fresh-reader note. Existing debt is never reported,
 so it can block without a cleanup first. `vault-graph.py` stays the full audit.
 
 ```
@@ -69,6 +69,13 @@ but kept on disk. `raw/output/` and dotfiles are not judged. **It can't see giti
 faults in a clone: 5 of 5 rejected, 4 of 4 legitimate changes passed. Replayed on the 59 non-merge commits touching
 `raw/`: none edited a capture in place; 4 are flagged for removing or moving files, all deliberate. Removing one
 is Chris's call, with `git commit --no-verify`.
+
+**Fresh-reader note (added 2026-12-29).** A new page in `method/` or `research/` (READMEs aside) must say whether a
+fresh agent tried to break it, as the [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) asks before a finding is published:
+`**Fresh-reader check, <date>:** <result>`, or `**Fresh-reader check:** not needed, <reason>`. **It shows the question
+was answered, not that the check was done well,** and it doesn't notice new findings on an old page. Planted cases in a
+clone: 18 of 18 right. Replayed on 350 commits since 2026-10-01, it would have asked about 62 pages, about five a week.
+If "not needed" turns up on pages that do state findings, the check has become a formality.
 
 ## vault-fix-links.py — repair broken links by unique-basename match
 
