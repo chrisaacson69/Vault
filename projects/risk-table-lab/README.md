@@ -19,7 +19,7 @@ Chris went through a six-chatbot Risk game battle by battle. The one player savi
 - **Three equal players stall.** On a tiny map solved exactly, nobody attacks until someone leads by about half. Then the others mostly hit the leader, with no alliance rule in the code.
 - **That has not carried over to the full board.** Pricing what bystanders gain, then looking up to four rounds ahead, produced no clear ganging up there.
 - **A network taught itself two-player Risk.** Where the exact answer is known, its win chances are off by about 1 point. On the full map it is level with the hand-built pricing or slightly better: 50 to 55% on ordinary deals, 47 to 60% on close late boards. It does not solve Risk.
-- **In the recorded game,** the pricing player's moves were worth about 4 win-chance points a turn more than the chatbots', mostly from two missed kills.
+- **In the recorded game,** the pricing player's moves were worth about 4 win-chance points a turn more than the chatbots' (about 3 without the two biggest gains, both missed kills).
 
 Open: why the player still misses some strong plays, three-player networks, and cards in the solved maps.
 
