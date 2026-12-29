@@ -450,7 +450,7 @@ permalink: /INDEX/
   - *(spin-off)* [Force Doctrine — The Theory](./research/philosophy/morality/force-doctrine.md) — the *argument* the two Wilson clips became evidence for; thesis: Wilson is a constitutive realist who made two mislocations (immaterial→unreal, structure→divine-will); the true core (force-as-action makes reality; rights=compelled layer / duties=voluntary force-immune layer; rights-hypertrophy as terminal decay) survives, the four bad inferences + divine-fiat duty-grounding don't; Euthyphro correction; "his praxis is sounder than his theory"
 
 ## Method
-- [Method — a library of good procedure](./method/README.md) — how to run hard, agent-driven projects without drifting; living playbooks of warning signs and moves (career is one downstream consumer of this, not the parent)
+- [Method — a library of good procedure](./method/README.md) — how to run hard, agent-driven projects without drifting; living playbooks of warning signs and moves
   - [How the Vault Works](./method/how-the-vault-works.md) — the overview for a first-time reader: how something learned becomes a rule and a check, one rule start to finish, why the philosophy is here, and what isn't enforced yet.
   - [Process Map](./method/process-map.md) — every rule for how an AI works here, by job and by what enforces it (tell, show, check, block), with a pointer to each home and the places where a page claims more than the code does
   - [What Keeps Coming Up](./method/lessons-across-projects.md) — eight lessons on working with AI that recurred across projects (NA1, Risk, Democracy 3, HeroClix, DJ tools, MOO1, Mappy), each linked to its cases
