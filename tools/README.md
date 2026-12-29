@@ -58,7 +58,7 @@ git config core.hooksPath .githooks            # enable in a clone (session-cont
 **Replayed on the 120 commits to 2026-12-28:** 24 would have been stopped, all for over-long index
 entries; none for links or missing entries. INDEX.md bloat was the live leak.
 
-**Section links, replayed on all 1,006 non-merge commits:** 17 added links to missing sections, and those
+**Section links, replayed on all 1,006 non-merge commits:** 17 added links to missing sections; most of those
 links stayed broken until 2026-12-28. Section names follow GitHub's rule in two places that must agree:
 `slug` here (from markdown) and in `_includes/site-links.js` (from HTML). They matched on all 6,731 site headings.
 
