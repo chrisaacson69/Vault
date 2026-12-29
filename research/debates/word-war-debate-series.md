@@ -1227,7 +1227,7 @@ Chris framed the two semifinals as a test of the *room*, not the contenders:
 
 Filed yesterday, before the topic existed: *"**If the resolution lands on liberty-versus-state ground, the call is wrong on its own logic and should be treated as already refuted.**"*
 
-> **It landed on liberty-versus-state ground.** *"X should be legal,"* Thunder affirmative — the **identical construction** to *"All drugs should be legal."* **So the filed call of *Jones, narrow* is refuted by its own stated condition, and it stays on the ledger as refuted.** No reinterpretation of *"axis-favourable"* after seeing the topic; that is the exact move [SF1](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it) was kept clean by refusing.
+> **It landed on liberty-versus-state ground.** *"X should be legal,"* Thunder affirmative — the **identical construction** to *"All drugs should be legal."* **So the filed call of *Jones, narrow* is refuted by its own stated condition, and it stays on the ledger as refuted.** No reinterpretation of *"axis-favourable"* after seeing the topic; that is the exact move [SF1](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it-2026-09-10) was kept clean by refusing.
 
 #### ⭐⭐⭐ Thunder's *fourth* consecutive bodily-autonomy affirmative
 
@@ -1261,7 +1261,7 @@ Every prior round had the pool's signature pointing one way. **This one splits i
 | **Rex Jones, narrow (≤ 25)** | ⚠ **Same winner as the refuted call, reached by a different route — and that must be stated rather than hidden.** The original was *execution-and-reach*. This one is **axis-conflict plus framing burden**: the disgust default sits with Jones, Thunder must convert the topic before he can argue it, and converting-and-holding is his documented weakness |
 | **Margin: narrow, and possibly a new bracket minimum** | the most internally conflicted axis in fourteen rounds |
 
-**Content calls, filed before the tape** (the [species Chris scored 3-of-3 on SF1](#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it)):
+**Content calls, filed before the tape** (the [species Chris scored 3-of-3 on SF1](#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it-2026-09-09)):
 
 - **Thunder runs pure bodily autonomy for the fourth consecutive round**, and ⭐ **again supplies no limiting principle when pressed** — the [cheeseburger](./wordwar-sf1-drug-legalization-thunder-medeiros.md) / abortion pattern, now three-for-three.
 - **Jones runs *consent* and/or *irreversibility*.** Both are available and both are strong.
@@ -1428,7 +1428,7 @@ Chris went and looked Thunder up rather than trusting the view counts:
 
 - ❌ **Channel subscriber counts on YouTube are worthless here.** Any call that leaned on "low reach" for Thunder was leaning on a number that measured his least-used platform.
 - ✅ **A round's own view count still measures *something* real** — Thunder's [abortion round](./wordwar-r2-abortion-vic-thunder.md) drew **3,495**, four times the bracket norm, so he demonstrably *can* mobilise. **He simply does it from somewhere this page cannot see.**
-- ⚠ **Which retroactively weakens [Chris's two-stage test leg 2](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it) further, in his favour.** It was scored a miss on the grounds that *"Medeiros had the lowest reach on the board."* **That was measured on YouTube. It may not be true.**
+- ⚠ **Which retroactively weakens [Chris's two-stage test leg 2](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it-2026-09-10) further, in his favour.** It was scored a miss on the grounds that *"Medeiros had the lowest reach on the board."* **That was measured on YouTube. It may not be true.**
 
 #### ⚠⚠ And it puts a confound under finding 11's rescue
 
@@ -1465,7 +1465,7 @@ Chris went and looked Thunder up rather than trusting the view counts:
 | **axis-favourable to Thunder** (liberty/anti-state) | ⏳ **tells us nothing** — both instruments predicted it | axis model damaged |
 | ⭐ **axis-neutral, or axis-favourable to Jones** | ✅ **likeability confirmed as a distinct force** | ✅ **axis model clean, likeability unnecessary** |
 
-📌 **Registered consequence:** the [filed call](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it) of **Jones, narrow** should be read as *conditional on the topic being axis-neutral*. **If the resolution lands on liberty-versus-state ground, the call is wrong on its own logic and should be treated as already refuted** — the axis model just beat the execution instrument once, and it would point at Thunder again.
+📌 **Registered consequence:** the [filed call](#-the-semifinals-resolve--and-the-axis-model-beats-the-call-i-filed-against-it-2026-09-10) of **Jones, narrow** should be read as *conditional on the topic being axis-neutral*. **If the resolution lands on liberty-versus-state ground, the call is wrong on its own logic and should be treated as already refuted** — the axis model just beat the execution instrument once, and it would point at Thunder again.
 
 #### The live-event variables Chris flags, and one he did not
 
@@ -1493,7 +1493,7 @@ Checked at Chris's request. **The ballot is closed and the numbers are not poste
 **Two consequences for this hub:**
 
 1. **The [moderator-intro route](#-the-moderator-intro-is-now-the-only-surviving-route-to-a-margin) is not merely the last surviving route — it is now the only route that can ever exist for SF1, SF2 and the final.** It stops being a recovery technique for lost data and becomes the *primary* collection method, prospectively. ⚠ **And the final is a live theatre show**, so whether any number is ever spoken aloud depends on whether a moderator on a Nashville stage happens to read one out.
-2. **The registered calls stay open.** [SF2 → Rex Jones, narrow](#-registered--both-filed-before-either-tape-is-opened) and [SF1 → Medeiros, wide](#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it) remain unresolved, and the SF1 call is the one carrying the [execution-vs-axis discriminator](./wordwar-sf1-drug-legalization-thunder-medeiros.md). **The winner alone resolves the direction; the margin half of *"wide"* may be unscoreable.** ⭐ *Note what that costs:* the ledger has been calibrated on margins, and finding 11's pool-size correlation needs numbers, not names.
+2. **The registered calls stay open.** [SF2 → Rex Jones, narrow](#-registered--both-filed-before-either-tape-is-opened) and [SF1 → Medeiros, wide](#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it-2026-09-09) remain unresolved, and the SF1 call is the one carrying the [execution-vs-axis discriminator](./wordwar-sf1-drug-legalization-thunder-medeiros.md). **The winner alone resolves the direction; the margin half of *"wide"* may be unscoreable.** ⭐ *Note what that costs:* the ledger has been calibrated on margins, and finding 11's pool-size correlation needs numbers, not names.
 
 📌 **Filed as defect 17.** The reveal is 12 September; the finalists' identity will be public then whether or not any number is.
 

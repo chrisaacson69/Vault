@@ -1,15 +1,15 @@
 const fs = require("fs");
-const { makeResolver, isPage, cleanPath, defaultUrl, SKIP_DIRS } = require("./_includes/site-links.js");
+const { makeResolver, addHeadingIds, isPage, cleanPath, defaultUrl, SKIP_DIRS } = require("./_includes/site-links.js");
 
 module.exports = function(eleventyConfig) {
 
-  // Links in rendered markdown: site page if there is one, else GitHub, else plain text.
+  // Headings get ids so section links land. Links in rendered markdown: site page if there is one, else GitHub, else plain text.
   const prefix = (process.env.PATH_PREFIX || "/").replace(/\/+$/, ""); // "" or "/Vault"
   const rewriteLinks = makeResolver(__dirname, prefix);
   eleventyConfig.addTransform("resolveMdLinks", function(content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
     if (!/\.md$/i.test(this.page.inputPath || "")) return content;
-    return rewriteLinks(content, this.page.inputPath, this.page.url);
+    return rewriteLinks(addHeadingIds(content), this.page.inputPath, this.page.url);
   });
 
   // Defaults, so a page needs no site-specific front matter. index.html opts out of the layout.

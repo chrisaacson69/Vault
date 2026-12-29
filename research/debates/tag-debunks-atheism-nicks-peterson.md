@@ -62,7 +62,7 @@ Peterson didn't have an answer. He tried "they're structured" and "they behave i
 
 Peterson's best structural hit. He asked: before God created the universe, could God say 2+2=5? Eli's response was revealing — he said math is "conditional on the created order." Peterson caught it immediately: "then it's not grounded in God, it comes from creation."
 
-Eli scrambled to a "category error" defense (you can't apply created-order concepts to the uncreated God) and eventually to "I don't have exhaustive knowledge of how God's mind works." This is exactly the category error trap from the [Nicks vs Allen analysis](./god-precondition-knowledge-nicks-allen.md#key-argument-2-the-category-error-trap) — God's "knowledge" is categorically different from ours, so the "grounding" relationship between them is undefined.
+Eli scrambled to a "category error" defense (you can't apply created-order concepts to the uncreated God) and eventually to "I don't have exhaustive knowledge of how God's mind works." This is exactly the category error trap from the [Nicks vs Allen analysis](./god-precondition-knowledge-nicks-allen.md#kurts-category-error-trap-cleanest-kill) — God's "knowledge" is categorically different from ours, so the "grounding" relationship between them is undefined.
 
 Peterson found this move independently but didn't press it to its conclusion. The strong version: "If God's ability to ground logical claims requires creation, then creation does the grounding work, not God. You've accidentally grounded logic in the physical world — which is my position."
 

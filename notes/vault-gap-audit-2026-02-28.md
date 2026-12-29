@@ -48,7 +48,7 @@ These are threads opened in existing files that were left hanging. They weaken t
 - **Problem:** Cross-cultural convergence is used as evidence for moral objectivity, but civilizations also converged on slavery, patriarchy, and out-group violence. Error-correction over centuries is proposed as the filter, but the timescale problem ("what does a person living inside an uncorrected error do?") is unresolved.
 
 ### ~~2.4 The coercion boundary~~ — RESOLVED
-- **Resolution:** The [action/inaction asymmetry](../research/philosophy/morality/README.md#the-actioninaction-asymmetry) resolves this: action is singular (one thing you're doing); inaction is the infinite complement (everything you're not doing). Acting to constrain someone = aggression, evaluable. Not providing something = default state, not the same class. This grounds the negative/positive rights distinction structurally.
+- **Resolution:** The [action/inaction asymmetry](../research/philosophy/morality/action-inaction-asymmetry.md) resolves this: action is singular (one thing you're doing); inaction is the infinite complement (everything you're not doing). Acting to constrain someone = aggression, evaluable. Not providing something = default state, not the same class. This grounds the negative/positive rights distinction structurally.
 
 ### 2.5 "Best system so far" — the strongest pragmatic defense, underdeveloped
 - **File:** [research/debates/moral-foundations-wilson-whatever.md](../research/debates/moral-foundations-wilson-whatever.md)

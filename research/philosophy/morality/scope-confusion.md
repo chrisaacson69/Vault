@@ -129,7 +129,7 @@ This is the impatience-driven ratchet: a working lower-enforcement mechanism get
 
 ### Kohlberg and the Maturity Interpretation
 
-The civilizational decay ratchet has a developmental interpretation through [Kohlberg's stages](#kohlberg----stages-of-moral-development). If moral maturity means needing *less* external enforcement (post-conventional: act on self-determined principles), then the ratchet — pushing norms up into law — is a civilizational regression on Kohlberg's scale.
+The civilizational decay ratchet has a developmental interpretation through [Kohlberg's stages](#kohlberg--stages-of-moral-development). If moral maturity means needing *less* external enforcement (post-conventional: act on self-determined principles), then the ratchet — pushing norms up into law — is a civilizational regression on Kohlberg's scale.
 
 A mature society says: "Yes, monopolies are bad. The market will correct it. We'll endure the discomfort." An immature society says: "Fix it now. I don't care how." The clamor for government intervention is the pre-conventional response (demand external authority) when the post-conventional response would be to let social and market mechanisms work.
 

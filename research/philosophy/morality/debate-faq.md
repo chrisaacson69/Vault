@@ -8,7 +8,7 @@ title: "Morality — Debate FAQ"
 # Morality — Debate FAQ
 > Common objections to the vault's moral framework, with responses. A living document — grows as new arguments are encountered.
 
-**Links:** [Morality Framework](./README.md), [Performative Grounding](./performative-grounding-lineage.md), [Scope Confusion](./scope-confusion.md), [Deontology vs. Consequentialism](./deontology-consequentialism.md), [Action/Inaction Asymmetry](./README.md#the-actioninaction-asymmetry), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Stance-Independence Retreat](../epistemology/stance-independence-retreat.md), [The Parity Move](../epistemology/the-parity-move.md), [The Regress Problem](../epistemology/the-regress-problem.md)
+**Links:** [Morality Framework](./README.md), [Performative Grounding](./performative-grounding-lineage.md), [Scope Confusion](./scope-confusion.md), [Deontology vs. Consequentialism](./deontology-consequentialism.md), [Action/Inaction Asymmetry](./action-inaction-asymmetry.md), [The Sheriff Problem](../../debates/utilitarianism-sheriff-counterexample.md), [Stance-Independence Retreat](../epistemology/stance-independence-retreat.md), [The Parity Move](../epistemology/the-parity-move.md), [The Regress Problem](../epistemology/the-regress-problem.md)
 
 ---
 
@@ -117,7 +117,7 @@ But in every case, people evaluate outcomes constantly. The soldier who refuses 
 
 ### "If you see a drowning child and do nothing, aren't you immoral?"
 
-**The structural answer:** [Action/inaction asymmetry](./README.md#the-actioninaction-asymmetry). At any moment you perform one action; the things you're not doing are infinite. You can't be equally accountable for the infinite complement. Not rescuing one drowning child is morally identical in *structure* (though not in emotional weight) to not rescuing every other person in danger on the planet at that moment — all of which you're also not doing.
+**The structural answer:** [Action/inaction asymmetry](./action-inaction-asymmetry.md). At any moment you perform one action; the things you're not doing are infinite. You can't be equally accountable for the infinite complement. Not rescuing one drowning child is morally identical in *structure* (though not in emotional weight) to not rescuing every other person in danger on the planet at that moment — all of which you're also not doing.
 
 **The nuance:** Deliberate inaction in the face of a specific, identifiable obligation you agreed to IS evaluable — a lifeguard who watches someone drown has a contracted duty. But the obligation comes from the prior *action* of accepting the role, not from a general duty to act that applies to everyone near water.
 

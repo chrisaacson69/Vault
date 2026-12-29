@@ -138,7 +138,7 @@ But remember the [BattleValue caveats](../battle-value.md#extensions-and-complic
 
 ### Concentration of Force
 
-From Lanchester's Square Law (derived in the [BattleValue](../battle-value.md#lanchasters-square-law) analysis): splitting your fleet halves the count but *quarters* the combat power. Never fight two battles when you can fight one. This applies to both offense and defense:
+From Lanchester's Square Law (derived in the [BattleValue](../battle-value.md#lanchesters-square-law--the-formal-ancestor) analysis): splitting your fleet halves the count but *quarters* the combat power. Never fight two battles when you can fight one. This applies to both offense and defense:
 
 - **Offense:** Mass your entire fleet at one target. Destroy it. Move to the next. Serial conquest beats parallel invasion.
 - **Defense:** Don't spread missile bases evenly. Concentrate them on the 2–3 border worlds that face actual threats.

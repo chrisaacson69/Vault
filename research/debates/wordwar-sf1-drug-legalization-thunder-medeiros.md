@@ -15,7 +15,7 @@ discussion: pending
 **Result:** ✅ **Thunder 52.7 – 47.3 Medeiros (+5.4)** — **the narrowest margin in the tournament.** The registered call (*Medeiros, wide*) misses on both axes; the [axis model](./word-war-debate-series.md#cross-round-findings), which pointed at Thunder once the topic was published and was deliberately not substituted in, is right. **The better debater lost, and this page said he was better.**
 **Vault relevance:** [Word War series hub](./word-war-debate-series.md), [Formal Debate Concepts](./formal-debate-concepts.md), [The Slack in the Law](../philosophy/morality/legal-theory/slack-in-the-law.md), [SF2 — flock cameras](./wordwar-sf2-flock-cameras-summerhays-jones.md), [Thunder's abortion round](./wordwar-r2-abortion-vic-thunder.md), [Medeiros' QF A](./wordwar-r3-dsa-medeiros-bourdeau.md)
 
-**⚠ Registered call, and the model disagrees with it:** [**Medeiros, wide**](./word-war-debate-series.md#-registered--both-filed-before-either-tape-is-opened) — filed **without a topic**, on execution and reach only. When the resolution was published the [axis model pointed at Thunder](./word-war-debate-series.md#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it), and the call was deliberately not revised. **A Medeiros win says execution beats the axis on a topic the axis owns; a Thunder win confirms the axis correction twice.**
+**⚠ Registered call, and the model disagrees with it:** [**Medeiros, wide**](./word-war-debate-series.md#-registered--both-filed-before-either-tape-is-opened) — filed **without a topic**, on execution and reach only. When the resolution was published the [axis model pointed at Thunder](./word-war-debate-series.md#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it-2026-09-09), and the call was deliberately not revised. **A Medeiros win says execution beats the axis on a topic the axis owns; a Thunder win confirms the axis correction twice.**
 
 ---
 
@@ -224,7 +224,7 @@ Chris: *"I think the **prohibition amendments** were this experiment, and I thin
 
 Applying [finding 19](./word-war-debate-series.md#cross-round-findings): the strongest version of Thunder's case is real and mostly unmade. *The act/influence distinction is correct and does most of the work; socialised medical cost is an argument about who pays, not about legality; the psychedelic evidence base is genuine and was raised too late to matter; and Medeiros' own off-switch argument concedes that the harm is caused by **commercial supply**, which licenses a licensing regime rather than prohibition.* **Thunder had a route and spent the round on the principle instead.**
 
-⚠ **What the round cannot settle:** it is the [registered discriminator](./word-war-debate-series.md#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it) between the execution call and the axis model, and **execution and axis point at different men.** The ballot is the whole test.
+⚠ **What the round cannot settle:** it is the [registered discriminator](./word-war-debate-series.md#-post-topic-observation-on-sf1--the-call-stands-and-the-model-now-disagrees-with-it-2026-09-09) between the execution call and the axis model, and **execution and axis point at different men.** The ballot is the whole test.
 
 ## Open Questions
 

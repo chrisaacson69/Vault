@@ -41,6 +41,26 @@ function sitePages(root) {
   return pages;
 }
 
+// Gives each heading the id GitHub would, so one `page.md#section` link works in both places.
+const ENTITIES = { amp: "&", lt: "<", gt: ">", quot: '"', "#39": "'" };
+const slug = (html) => html.replace(/<[^>]*>/g, "").replace(/&(amp|lt|gt|quot|#39);/g, (m, e) => ENTITIES[e])
+  .trim().toLowerCase().replace(/[^\p{L}\p{M}\p{N}\p{Pc}\- ]/gu, "").replace(/ /g, "-");
+
+function addHeadingIds(html) {
+  const used = new Map([...html.matchAll(/<[a-z][^>]*?\sid="([^"]+)"/gi)].map((m) => [m[1], 0]));
+  return html.replace(/<(h[1-6])>([\s\S]*?)<\/\1>/g, (m, tag, inner) => {
+    const base = slug(inner);
+    let id = base;
+    while (used.has(id)) {
+      used.set(base, used.get(base) + 1);
+      id = `${base}-${used.get(base)}`;
+    }
+    if (!id) return m;
+    used.set(id, 0);
+    return `<${tag} id="${id}">${inner}</${tag}>`;
+  });
+}
+
 function makeResolver(root, prefix) {
   const pages = sitePages(root);
   const urls = new Set([...pages.values(), "/"]);
@@ -88,4 +108,4 @@ function makeResolver(root, prefix) {
   };
 }
 
-module.exports = { makeResolver, isPage, cleanPath, defaultUrl, SKIP_DIRS };
+module.exports = { makeResolver, addHeadingIds, isPage, cleanPath, defaultUrl, SKIP_DIRS };

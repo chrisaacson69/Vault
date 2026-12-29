@@ -14,7 +14,7 @@ title: "Performative Grounding — Philosophical Lineage"
 
 ## Overview
 
-Chris's "performative grounding" argument (formulated 2026-02-28 in the [morality framework](./README.md#the-resolution-performative-grounding-2026-02-28)) claims:
+Chris's "performative grounding" argument (formulated 2026-02-28 in the [morality framework](./is-ought-and-performative-grounding.md#the-resolution-performative-grounding)) claims:
 
 1. The actor who asks "why should I value X?" is *already acting*, which presupposes valuation.
 2. This is a **performative contradiction** — the act of questioning refutes the content of the question.
@@ -165,7 +165,7 @@ The sharper point the debate exposes: **prescribing a norm is itself a performat
 
 ### The Randized Variant (LiquidZulu)
 
-A third live specimen, 2026-09-21: [LiquidZulu's *Responding to the Critics*](../liquidzulu/responding-to-the-critics.md#3-hoppe-rebuilt-on-rand-not-kant) (source: [raw capture](../../../raw/videos/2026-09-21%20liquidzulu-ancap-responding-to-critics.md), 88:41–95:44) keeps Hoppe's argument-from-argument but **strips the Kantian/Apelian vocabulary** — the a priori is "mysticism"; the distinction is *conceptual vs perceptual*, not *a priori vs a posteriori* — and re-grounds the retortion in Rand's *primacy of existence*: a whim-ethic rests on a whim-epistemology, which rests on the claim that consciousness has primacy over existence. Two things worth keeping. (a) The **objections above land unchanged** — "seeking consent while arguing" still yields a liberty right, not a claim right, and the scope limitation is exactly what bites at the edges of a life (the not-yet-acting, the just-dead). (b) His *preceding* move is the better one: **both disputants presuppose the ownership/possession distinction**, so a "mere possessor" ethic is unassertable. That grounds the *concept of a rights-claim* rather than a specific rights-content — the modest, vault-shaped payload — and it over-derives only at the next step ("and first use is that fact"). Candidate for its own entry rather than a Hoppe footnote.
+A third live specimen, 2026-09-21: [LiquidZulu's *Responding to the Critics*](../liquidzulu/responding-to-the-critics.md#3-hoppe-rebuilt-on-rand-not-kant-19353205-93459544) (source: [raw capture](../../../raw/videos/2026-09-21%20liquidzulu-ancap-responding-to-critics.md), 88:41–95:44) keeps Hoppe's argument-from-argument but **strips the Kantian/Apelian vocabulary** — the a priori is "mysticism"; the distinction is *conceptual vs perceptual*, not *a priori vs a posteriori* — and re-grounds the retortion in Rand's *primacy of existence*: a whim-ethic rests on a whim-epistemology, which rests on the claim that consciousness has primacy over existence. Two things worth keeping. (a) The **objections above land unchanged** — "seeking consent while arguing" still yields a liberty right, not a claim right, and the scope limitation is exactly what bites at the edges of a life (the not-yet-acting, the just-dead). (b) His *preceding* move is the better one: **both disputants presuppose the ownership/possession distinction**, so a "mere possessor" ethic is unassertable. That grounds the *concept of a rights-claim* rather than a specific rights-content — the modest, vault-shaped payload — and it over-derives only at the next step ("and first use is that fact"). Candidate for its own entry rather than a Hoppe footnote.
 
 ---
 

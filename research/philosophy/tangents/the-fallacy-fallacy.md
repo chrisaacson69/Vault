@@ -62,7 +62,7 @@ Fallacy-labeling can recurse:
 2. "Calling that a fallacy is the fallacy fallacy."
 3. "Calling *that* the fallacy fallacy is..."
 
-This is a [strange loop](../../debates/god-precondition-knowledge-nicks-allen.md#strange-loops-and-the-gödel-governance-problem) — the system of fallacy identification consumes itself. The exit is to stop playing the labeling game and return to **structural analysis**: what does the argument actually claim, what evidence supports it, and where specifically does the chain of reasoning break?
+This is a [strange loop](../../debates/god-precondition-knowledge-nicks-allen.md#the-strange-loop-hofstadter) — the system of fallacy identification consumes itself. The exit is to stop playing the labeling game and return to **structural analysis**: what does the argument actually claim, what evidence supports it, and where specifically does the chain of reasoning break?
 
 ## The Principle
 

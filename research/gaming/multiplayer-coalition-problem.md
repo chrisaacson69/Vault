@@ -44,7 +44,7 @@ The combat math is solved. Given N attackers and M defenders, the probability di
 
 The multiplayer dynamics are not solved. Who to attack, when to attack, when to hold, when to break an alliance — this is the coalition problem in its purest form.
 
-**The three-player stable state.** In a three-player Risk game (or when a larger game reduces to three players), a natural self-balancing dynamic emerges: the two weaker players gang up on the leader. When the leader is sufficiently weakened and one of the former underdogs takes the lead, alliances swap. This cycle repeats, creating a stable oscillation around rough equilibrium.
+<a id="the-three-player-stable-state"></a>**The three-player stable state.** In a three-player Risk game (or when a larger game reduces to three players), a natural self-balancing dynamic emerges: the two weaker players gang up on the leader. When the leader is sufficiently weakened and one of the former underdogs takes the lead, alliances swap. This cycle repeats, creating a stable oscillation around rough equilibrium.
 
 This is an emergent phenomenon — nobody designs it, it arises from rational self-interest. Each weaker player independently arrives at the same conclusion: the leader is the biggest threat to my survival, so I should pressure the leader. No coordination required.
 
@@ -236,7 +236,7 @@ The observation that multiplayer games naturally reduce through phases suggests 
 
 The hard problem in Phase 2 is not *who* is leading but *what to do about it* — the coalition response. When and how to pressure the leader, whether to ally with another underdog or go it alone, and how to avoid becoming the kingmaker.
 
-**Phase 3: Three-player balance (3→2).** The self-balancing dynamic kicks in. The two weaker players pressure the leader. Alliances swap as leadership changes. This phase might be approximately solvable if the balancing dynamic can be formalized — perhaps as a repeated game where the equilibrium strategy is "always oppose the leader."
+<a id="phase-3-three-player-balance-32"></a>**Phase 3: Three-player balance (3→2).** The self-balancing dynamic kicks in. The two weaker players pressure the leader. Alliances swap as leadership changes. This phase might be approximately solvable if the balancing dynamic can be formalized — perhaps as a repeated game where the equilibrium strategy is "always oppose the leader."
 
 **Phase 4: Endgame (2→1).** Two-player game. Minimax applies. Solved or approximately solved depending on the game.
 

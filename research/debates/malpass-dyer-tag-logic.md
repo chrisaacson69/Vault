@@ -131,7 +131,7 @@ So: *"the incompleteness is trivial"* is answered by **Goodstein and Paris–Har
 
 > **Chris:** *"maybe we need to look at the later videos to see how he tries to keep it all together despite what he has conceeded."*
 
-Under way — see [How He Reconciles It](#how-he-reconciles-it-the-later-corpus) below.
+Under way — see [How He Reconciles It](#how-he-reconciles-it--the-later-corpus) below.
 
 ## Discussion Seeds
 
