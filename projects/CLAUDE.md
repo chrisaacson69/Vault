@@ -43,7 +43,10 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
 - **Reuse/convert > rebuild; one source of truth.** Drift = re-derivation; the cure is point-to-artifact
   (eviction + registration are the twin janitors). Transpile weak formal languages to a grounded one to verify.
 - **Single writer + verifier; coordinator holds context** and injects a curated working-set to subagents.
-  Mechanical work → a deterministic generator; genuinely-unknown reads → fan out agents (throttle in waves).
+  Mechanical work → a script, no agents. Genuinely unknown reads → agents, each with a focused task. If the pieces are
+  independent, run them in parallel, throttled in waves. **When the hourly usage limit is the bottleneck, run them one
+  after another instead:** parallel agents hit the limit quickly, so they save little time. That is the case on
+  Chris's current subscription.
 - **Isolate on these triggers.** A clean context gives independence and keeps the main one uncramped. One helper
   at a time; these are not a reason to fan out.
   - **Before a finding is published** (a number, a cause or a verdict that later work will rely on): one fresh agent
@@ -54,6 +57,14 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
     file and line references. The coordinator opens the references that matter before relying on them.
   - **When the job changes, or the session starts repeating itself:** write a "next session" entry (goal, state, what
     was ruled out, first step) and start fresh. One task per session; registries make breaking cheap.
+- **Name the blocker before building an expensive tool.** Say in one sentence what is stopping progress. If the tool
+  wouldn't remove exactly that, don't build it yet. [[feedback_binding_constraint_depth]]
+- **Derive a file's location; never hardcode it.** Scripts, hooks and skills work out where they are from their own path
+  or a variable the tool provides, then check that the folder is the right one and say so if it isn't. A hardcoded path
+  fails silently on the next machine. [[feedback_derive_location_never_declare]]
+- **Trust what a tool does, not what its documentation says.** Before relying on its output, test it against a lower
+  layer or cases with known answers. A wrong translator makes wrong results look solid.
+  [[feedback_documented_vs_actual_behavior]]
 - **Label as you go is a GOAL, not cleanup** — name every address/table/var back into the registry before
   session end.
 - **Zero yield is a wrong-path signal, not a call for more effort.** A search, walk or probe that keeps returning

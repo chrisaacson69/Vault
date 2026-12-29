@@ -35,6 +35,8 @@ created: 2026-07-20
 
 **Site page headers tidied.** Each page showed its title twice and its date as a raw timestamp. The shared template now uses the page's own `# ` heading as the title and prints a plain date. The front matter `title:` still names the browser tab.
 
+**Two rule gaps closed in the [project SDK](../projects/CLAUDE.md).** Independent reads still run in parallel, but one after another when the hourly usage limit is the bottleneck; Chris supplied the reason. Three rules that existed only in memory notes are now there too: name the blocker, derive locations, trust what a tool does. [What was settled](../method/process-map.md#rules-that-pull-against-each-other).
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

@@ -55,10 +55,8 @@ Most of the projects are games, because a game often has a right answer to check
 From the [process map](./process-map.md), as of 2026-12-29:
 
 - **Most rules rely on the AI following them.** Of 44, 17 are only written down and 14 are shown by example. Ten are checked, but six of those only when someone starts the check. Three are blocked, each only in part.
-- **Some rules may never be seen.** 15 of the 44 are read only if someone opens their page.
+- **Some rules may never be seen.** 11 of the 44 are read only if someone opens their page.
 - **Nothing automatic checks when an AI should stop, retry or ask.** This is the weakest area.
-- **Two project rules pull against each other:** one says to use one helper AI at a time, the other to send out several for unfamiliar reading.
-- **Three rules sit only in the AI's private memory,** not in a rules file.
 - **Setup doesn't travel.** Each computer needs the hooks installed by hand, and only one has been done.
 - **Some protection is partial.** Edits to transcripts kept out of git leave no trace at a commit. The check for an independent review confirms only that a note exists, not that the review was any good.
 - **The index is too long.** It should be a quick map, but more than 200 of its roughly 480 entries exceed the 300-character limit. The limit applies to new and lengthened entries, so the old ones remain.

@@ -16,7 +16,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 
 ## What it shows
 - **44 rules: 17 tell, 14 show, 10 check, 3 block.** Of the 10 checks, 4 run by themselves, and all three blocks cover only part of their rule.
-- **9 load in every session.** 15 are seen only if someone opens the page.
+- **9 load in every session.** 11 are seen only if someone opens the page.
 - **Control is the weakest job.** Nothing checks any of its rules automatically. The one check, on phase order, exists only for the RE projects and has to be run.
 - **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
 - **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
@@ -31,7 +31,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Reuse or convert what exists before building new | Show | kernel; [vault manual](../CLAUDE.md#grounding-discipline--read-first-non-negotiable) | always |
 | Classify the problem before choosing the method | Show (RE only) | kernel; [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | always |
 | Fix the foundation; don't special-case a demo | Tell | kernel | always |
-| Name the real blocker before building an expensive tool | Tell | memory only | opened |
+| Name the blocker before building an expensive tool | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Start a project with a goal, the strongest check available and a tool registry | Show | [Anchor Method](./anchor-method.md#the-kickoff-checklist-what-a-new-project-installs-on-day-one) | opened |
 | Use a helper when a question needs more than about five files | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 
@@ -43,9 +43,9 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | One writer; the coordinator holds context and checks last | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Scripts do mechanical work; agents do only the unknown part | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Give helpers small tasks; pass results, not transcripts | Tell | [Building Swarms](./swarm-construction-rules.md#the-rules-translated) | opened |
-| Prefer sequential, high-quality agents to a wide fan-out | Tell | [RE Build Tool](./re-controller.md#decisions-chris-2026-10-26) | opened |
+| Run independent reads in parallel, or one after another when the usage limit is the bottleneck | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Use logical repo names, never absolute paths | Check, by hand (project pages only) | kernel; [vault manual](../CLAUDE.md#grounding-discipline--read-first-non-negotiable) | always |
-| Derive a file's location; don't hardcode it | Tell | memory only | opened |
+| Derive a file's location; don't hardcode it | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Commit to master, and push before stopping | Tell | [vault manual](../CLAUDE.md#git--commit-straight-to-master-and-push-before-you-stop) | vault |
 | Resolve merge conflicts by class; regenerate derived files | Show | [Multi-Machine Sync](../notes/vault-multi-machine-sync.md#conflict-taxonomy--resolve-by-class-not-file-by-file) | vault |
 | Register each project fully, with a remote from the start | Check, by hand | `new-project` skill | skill |
@@ -62,7 +62,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Doubt a welcome number; confirm it on cases not used for tuning | Tell | [the four rules](./lest-testing-vs-re-rules.md#the-four-rules) | opened |
 | A reference grades finished work and never feeds it | Tell | [RE Build Tool](./re-controller.md#decisions-chris-2026-10-26) | opened |
 | Apply new names only if regeneration shows pure renames | Check, by hand | emu-harness `PHASES.md` | opened |
-| Test what a tool does, not what its documentation says | Tell | memory only | opened |
+| Trust what a tool does, not what its documentation says | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 
 ## Remember: what do we keep, and can we find it?
 | Rule | Strength | Home | Loads |
@@ -103,8 +103,9 @@ Found by the inventory and confirmed in the files. All were corrected on 2026-12
 Four of the original six depend on the user-level Claude folder or a path, neither of which syncs between machines, and their text was written after this machine's kernel was rebuilt in July. So the likely cause is two live machines with different setups, not leftovers from the move. That is an inference.
 
 ## Rules that pull against each other
-- **Fan-out:** the SDK's isolation triggers say one helper at a time, while its writer rule says to fan out agents in waves for unknown reads.
-- **Memory-only rules:** the vault manual says rules belong in a `CLAUDE.md`, but the three marked *memory only* never got there.
+None known. Two were settled on 2026-12-29:
+- **Fan-out:** the SDK said to send out agents in waves, while practice since [October](./re-controller.md#decisions-chris-2026-10-26) was one after another. Both hold. Chris: parallel made sense because the ROM work was highly parallel, but it hit the subscription's hourly token limit quickly, so "the general rule is fine, but other limitations changed the circumstances." The SDK now gives the rule and that reason. Its "one helper at a time" is only about isolating work.
+- **Memory-only rules:** three rules existed only in memory notes on one machine. They are now in the SDK.
 
 ## Limits
 One agent made the inventory, and the hooks, settings, walk code and claims above were checked by hand. **Fresh-reader check, 2026-12-29:** a second agent tried to break the page before it was published and raised twelve points, all accepted and corrected, two of them judgment calls. Labels on the *opened* rows are the least checked. A borderline case went to the weaker label. Career material was not read.
