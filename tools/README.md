@@ -46,7 +46,8 @@ this as a *blocking* gate.
 Compares the vault before and after a commit and rejects only what the commit makes **worse**: a new dead
 link (including links other pages lose when a page is moved or deleted), a link to a `#section` its page
 doesn't have (including links lost when a heading is renamed), a page with no INDEX.md entry, or an
-INDEX.md entry over 300 visible characters that is new or got longer. Existing debt is never reported,
+INDEX.md entry over 300 visible characters that is new or got longer, or an existing capture under `raw/`
+that was changed or deleted. Existing debt is never reported,
 so it can block without a cleanup first. `vault-graph.py` stays the full audit.
 
 ```
@@ -61,6 +62,13 @@ entries; none for links or missing entries. INDEX.md bloat was the live leak.
 **Section links, replayed on all 1,006 non-merge commits:** 17 added links to missing sections; most of those
 links stayed broken until 2026-12-28. Section names follow GitHub's rule in two places that must agree:
 `slug` here (from markdown) and in `_includes/site-links.js` (from HTML). They matched on all 6,731 site headings.
+
+**Captures (added 2026-12-29).** The `raw/` hook sees only the edit and write tools; this looks at the result, so
+a shell command is caught too. New captures pass, as do moves that keep the content and captures taken out of git
+but kept on disk. `raw/output/` and dotfiles are not judged. **It can't see gitignored transcripts.** Planted
+faults in a clone: 5 of 5 rejected, 4 of 4 legitimate changes passed. Replayed on the 59 non-merge commits touching
+`raw/`: none edited a capture in place; 4 are flagged for removing or moving files, all deliberate. Removing one
+is Chris's call, with `git commit --no-verify`.
 
 ## vault-fix-links.py — repair broken links by unique-basename match
 

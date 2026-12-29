@@ -13,7 +13,9 @@ created: 2026-07-20
 
 ## 2026-12-29
 
-**Ingest: Soheib Kiani on building agents.** [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md), from three videos captured to `raw/videos/`. Chris: it confirms a lot of what we have learned and adds structure to make it work together. New to the vault are a table of allowed moves, a numeric "stuck" rule, crash recovery, and *tell, show, check, block*. It also records that the `raw/` hook doesn't cover shell commands; no hook was changed. The [three-layer page](../research/karpathy-three-layer-method.md) got a dated note that the hook it asks for exists.
+**Ingest: Soheib Kiani on building agents.** [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md), from three videos captured to `raw/videos/`. Chris: it confirms a lot of what we have learned and adds structure to make it work together. New to the vault are a table of allowed moves, a numeric "stuck" rule, crash recovery, and *tell, show, check, block*. It also records that the `raw/` hook doesn't cover shell commands; the commit check now covers that (next entry). The [three-layer page](../research/karpathy-three-layer-method.md) got a dated note that the hook it asks for exists.
+
+**The commit check now protects `raw/`.** It rejects a commit that changes or deletes an existing capture, whatever tool did it. [Rules, exemptions and test results](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out). Gitignored transcripts are still covered only by the edit hook.
 
 ## 2026-12-28
 

@@ -64,9 +64,9 @@ That is a partial answer to [what retires a standard?](../research/contract-vs-s
 ## Worked example: our `raw/` guard
 Kiani blocked edits to a generated file. The agent wrote a small script that changed the file, and ran that instead. His fix was to stop asking *how* the file could change and check *whether* it had: **guard the result, not only the road to it.** *(harness, 17:31)*
 
-Our guard is at the stage before that fix. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it, and the commit check doesn't look for changed captures. This comes from reading both; the bypass was not tried.
+Our guard had the same hole. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
 
-A commit check could reject changes to tracked captures. It would not cover the transcripts, which git ignores, so those would need something else, such as stored checksums. **Nothing has been changed yet.**
+**Still open:** the transcripts. Git ignores them, so no commit shows a change to one. Covering them would need something else, such as stored checksums.
 
 ## Where it fits, and where it doesn't
 A table of moves needs states you can check, so it suits **delivery**: ports, migrations, disassembly phases. When the [target is the output of the work](../research/contract-vs-substrate.md#the-under-used-slot--and-the-mode-where-it-does-not-apply), as in research, there is little to put in the table. Kiani draws a similar line: use a loose loop while discovering the problem, and a plan once you know its pieces.

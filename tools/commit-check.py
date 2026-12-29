@@ -11,6 +11,9 @@ Anything already wrong stays wrong quietly: old pages are never this commit's pr
            that others link to). Names follow GitHub's rule, as the site's do (site-links.js).
   index    a new page with no entry in INDEX.md (or an entry removed while the page stays).
   length   an INDEX.md entry over LIMIT characters of visible text that is new or got longer.
+  raw      an existing capture under raw/ that was changed or deleted, by whatever tool. New captures,
+           moves that keep the content, and captures taken out of git but kept here are fine. Not
+           judged: raw/output/ (we generate it) and dotfiles. Gitignored transcripts are invisible here.
 
 Run:  py -3 tools/commit-check.py                 staged changes (what the pre-commit hook does)
       py -3 tools/commit-check.py <before> <after>  any two commits
@@ -30,6 +33,7 @@ from urllib.parse import unquote
 VAULT = Path(__file__).resolve().parent.parent
 LIMIT = 300
 PAGE_DIRS = ("research", "projects", "notes", "method")
+RAW_OPEN = "raw/output/"  # our own generated output, not a source
 
 # Same idea of "which files count" as the full audit, so the two can't disagree.
 _spec = importlib.util.spec_from_file_location("vault_graph", Path(__file__).with_name("vault-graph.py"))
@@ -103,15 +107,23 @@ def judged(path):
             and parts[-1] not in vg.EXCLUDE_FILES and not parts[-1].startswith("_"))
 
 
+def capture(path):
+    return (path.startswith("raw/") and not path.startswith(RAW_OPEN)
+            and not posixpath.basename(path).startswith("."))
+
+
 class Snapshot:
     """The vault as of one git tree: which files exist, and the text of the pages we judge."""
 
     def __init__(self, rev):
         self.files, self._sections, blobs = set(), {}, {}
+        self.captures = {}  # path -> blob id, so any change of content shows
         for row in git("ls-tree", "-r", "-z", rev).decode("utf-8").split("\0"):
             if row:
                 meta, path = row.split("\t", 1)
                 self.files.add(path)
+                if capture(path):
+                    self.captures[path] = meta.split()[2]
                 if judged(path):
                     blobs[path] = meta.split()[2]
         self.dirs = {"."}
@@ -218,6 +230,16 @@ def check(before, after):
     for t, n in sorted(new.entries().items()):
         if n > LIMIT and n > lengths.get(was(t), 0):
             problems.append(f"length  INDEX.md entry for {t} is {n} characters (limit {LIMIT})")
+
+    kept = set(new.captures.values())
+    changed = {p for p, blob in old.captures.items() if new.captures.get(p) != blob}
+    lost = {p for p in changed if p not in new.files and old.captures[p] not in kept}
+    skip = offline(lost)
+    for p in sorted(changed):
+        if p in new.files:
+            problems.append(f"raw     {p} was changed (captures are never edited)")
+        elif p in lost - skip:
+            problems.append(f"raw     {p} was deleted, or moved and edited")
     return problems
 
 
@@ -236,7 +258,9 @@ def main():
     print("\n".join(f"  {p}" for p in problems))
     print("\nFix: correct the link or `git add` its target (if you renamed a heading, update the links to it);"
           "\nadd a one-line INDEX.md entry;"
-          "\nmove an entry's detail into the page it points to. Then stage the fix and commit again.")
+          "\nmove an entry's detail into the page it points to;"
+          "\nrestore a capture with `git restore --staged --worktree --source=HEAD -- <path>` and put the edit in the"
+          "\npage made from it (only Chris decides to remove a capture: `git commit --no-verify`). Then stage the fix and commit again.")
     return 1
 
 

@@ -1,5 +1,6 @@
 #!/bin/sh
-# Stops a commit that adds a dead link or section link, an unindexed page, or an over-long INDEX.md entry.
+# Stops a commit that adds a dead link or section link, an unindexed page, an over-long INDEX.md entry,
+# or a change to an existing capture under raw/.
 # Judges only what the commit makes worse; see tools/README.md. Skip once: git commit --no-verify
 # Enabled per clone by: git config core.hooksPath .githooks (the session-start hook does it).
 
