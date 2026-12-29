@@ -14,7 +14,7 @@ base"; the knowledge base (`research/`) is one **partition** of it, alongside th
 
 **Self-bootstrapping invariant:** everything needed to *use and maintain* the OS is committed internally (this manual, the partition rules, the memory schema). Every piece that *necessarily* lives outside the repo — the user-global kernel, the `~/.claude/.../memory/` scheduler state, the per-machine resolver — ships with **committed instructions to recreate it from zero**: the [memory cold-start bootstrap](./notes/memory-bootstrap.md) (schema + seed templates) and the [new-machine migration runbook](./notes/new-machine-migration.md) (transfer + clone). A fresh clone is never stranded.
 
-`VAULT-MANUAL-LOADED` — canary token; see the kernel `CLAUDE.md` config-load canary. Never emit from a hook.
+`VAULT-MANUAL-LOADED` — canary token, used only where the kernel has a config-load canary table. If it has none, ignore this line. Never emit from a hook.
 
 ## Grounding Discipline — Read First (non-negotiable)
 
@@ -25,7 +25,7 @@ Chris's #1 standing rule: **never fabricate, and never rebuild what already exis
 
 **Why this matters (the payoff, not just the prohibition):** every grounded artifact you reuse or mint is simultaneously a verifier (Layer 2) and a piece of the environment (Layer 3). Converting NA1's decompiled source instead of rebuilding a sim gave output that was *both* bytecode-verified and sim-verified — mutually-confirming oracles — and left behind a new standing source of truth that answers future questions by reading, not just by running. Each artifact is another way to triangulate truth, so drift has fewer places to hide.
 
-Most of this rule cannot be enforced by a hook (there's no enforcement point for "felt uncertain"), so it lives here as a hard request — and the structural cure is to keep grounded context reachable so reuse is always the cheap, obvious path. See [The Three-Layer Method](./research/karpathy-three-layer-method.md). **The one mechanically-enforceable sub-rule IS now enforced:** a `PreToolUse` hook (`.claude/hooks/protect-raw.js`) blocks any Edit/overwrite of an existing file under `raw/` (creating new captures is still allowed), and the commit check rejects a changed or deleted capture however it was changed, shell commands included. Gitignored transcripts have only the hook. raw-immutability is a *rule*, not a request.
+Most of this rule cannot be enforced by a hook (there's no enforcement point for "felt uncertain"), so it lives here as a hard request — and the structural cure is to keep grounded context reachable so reuse is always the cheap, obvious path. See [The Three-Layer Method](./research/karpathy-three-layer-method.md). **The one mechanically-enforceable sub-rule IS now enforced:** a `PreToolUse` hook (`.claude/hooks/protect-raw.js`) blocks any Edit/overwrite of an existing file under `raw/` (creating new captures is still allowed), and the commit check rejects a changed or deleted capture however it was changed, shell commands included. The hook runs only where it is installed at user level ([setup](./notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29)) or the session started in the vault, and it doesn't see shell commands. Gitignored transcripts have only the hook, so never change one from the shell. raw-immutability is a *rule*, not a request.
 
 **Reuse requires findability — protect the meta-tool.** The cure above only works if you can *find* the existing artifact, so the routing layer (the index/hierarchy) is the precondition for everything else. The discipline: keep the index in context (INDEX.md for pages, MEMORY.md for facts, project READMEs/CONTEXT for tools), and dig for specifics on demand — don't load everything. Adding capability is not "append a file": it is *integrate* — register it in the index (rules 1, 4, 5 below) and evict or supersede what it replaces, so nothing gets silently shadowed. Append-without-eviction rots the tool bank exactly the way it rots memory: the old becomes unfindable, then forgotten, then rebuilt. **Before creating or testing new tools, verify the meta-tool model still routes cleanly to what already exists.**
 
@@ -82,7 +82,7 @@ The `raw/` folder holds unprocessed source material — Web Clipper articles, PD
 5. **Update tag indexes** — ensure tag files have back-links for any new pages.
 6. **Log the ingest** — note what was processed and what pages were created/updated.
 
-A single raw source may touch 5-15 wiki pages. The raw file itself is never modified — it's the source of truth. **This is enforced**, not just convention: a `PreToolUse` hook blocks edits/overwrites to existing files under `raw/` (new files are allowed — that's capture). See the Grounding Discipline section above.
+A single raw source may touch 5-15 wiki pages. The raw file itself is never modified — it's the source of truth. **This is partly enforced:** a hook blocks the edit tools and the commit check rejects changes to tracked captures (new files are allowed — that's capture). See the Grounding Discipline section above.
 
 #### ⚠ The vault repo is PUBLIC — `raw/` is not exempt
 

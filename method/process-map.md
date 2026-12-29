@@ -90,14 +90,11 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Get Chris's go-ahead before bulk pages, outside actions or unattended edits | Show | the skills that do them | skill |
 
 ## Where a page claims more than the code does
-Found by the inventory and confirmed in the files. The skills were corrected on 2026-12-29; the rule files are still open.
+Found by the inventory and confirmed in the files. All were corrected on 2026-12-29.
 
-**Still open:**
-- **The vault manual says a hook blocks edits under `raw/`.** That holds only where the user-level hook is installed, as it now is here, and shell commands still get past it.
-- **The vault manual and the SDK point to a table of canary tokens in the kernel**, meant to show which layers loaded. The kernel here has no such table.
-- **The SDK cites two memory notes that don't exist on this machine.**
-
-**Corrected:**
+- **The vault manual** said a hook blocks edits under `raw/`. It now says where the hook runs, and that shell commands get past it.
+- **The vault manual and the SDK** pointed to a table of canary tokens in the kernel, meant to show which layers loaded. The kernel here has none, so the lines now apply only where it exists.
+- **The SDK** cites two memory notes that don't exist on this machine. It now says a note may be missing and the rule stands without it.
 - **`new-project`** said a settings rule makes Claude ask before `gh repo create`. It now says not to count on one, and to ask Chris in chat.
 - **The heartbeat's check script and the skills that named another machine's folder** now work from the vault's own location. The script failed here before and now runs from any folder.
 - **The heartbeat's canary check** now reports "not set up" where the kernel has no table.

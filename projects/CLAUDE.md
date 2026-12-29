@@ -6,7 +6,7 @@ is for *execution*. The lessons about **how to work with AI on a project** live 
 not abstract knowledge. (Loads when working under `projects/`; from a vault-root session, read it when you
 start project work. The cross-boundary essentials are already in the user-global kernel.)
 
-`PROJECT-SDK-LOADED` — canary token; see the kernel `CLAUDE.md` config-load canary. Never emit from a hook.
+`PROJECT-SDK-LOADED` — canary token, used only where the kernel has a config-load canary table. If it has none, ignore this line. Never emit from a hook.
 
 ## Projects are a package library with dependencies
 
@@ -34,6 +34,7 @@ projects/ → game-annotation → nes → koei → <game>      (taxonomy of apps
 (Universal rules — grounding, verification-independence, classify-before-method — are kernel; see user-global
 `~/.claude/CLAUDE.md`. These are the *project-execution* additions. Provenance + the full lesson set: memory
 `area_re_method` and `area_vault_system`.)
+Memory doesn't sync between machines, so a cited note may be missing here. The rule as written stands without it.
 
 - **Classify the problem before the method.** The architecture dictates the approach before any code is read
   (e.g. ROM RE: turn-based = walkable call tree vs real-time = data-driven dispatch). [[feedback_architecture_first_re]]
