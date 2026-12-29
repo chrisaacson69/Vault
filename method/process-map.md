@@ -15,16 +15,15 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 - **Loads** says when a session sees the rule: *always* (kernel), *vault*, *projects* (that folder's `CLAUDE.md`), *skill* (while it runs), or *opened* (only if someone opens the page).
 
 ## What it shows
-- **44 rules: 18 tell, 14 show, 10 check, 2 block.** Of the 10 checks, 4 run by themselves, and both blocks cover only part of their rule.
+- **44 rules: 18 tell, 14 show, 9 check, 3 block.** Of the 9 checks, 3 run by themselves, and all three blocks cover only part of their rule.
 - **9 load in every session.** 15 are seen only if someone opens the page.
 - **Control is the weakest job.** Nothing checks any of its rules automatically. The one check, on phase order, exists only for the RE projects and has to be run.
-- **The commit check does all the automatic checking known to work here**, and it only looks at links, the index and captures. It skips merges, and passes with a warning if Python is missing.
-- **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** There are three: the `raw/` edit guard, the reminder about unindexed pages, and the session-start context. Two failures were seen:
+- **The commit check does all the automatic checking seen working here**, and it only looks at links, the index and captures. It skips merges, and passes with a warning if Python is missing.
+- **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
   - *Not run at all.* On 2026-12-29, two edits to a throwaway file under `raw/` both went through. The likely cause is that such a session doesn't use the vault's settings.
-  - *Run, but not found.* On 2026-10-20, one session did call the first two, and all 22 calls failed because their path resolved to the home folder. Those errors don't stop an edit.
-
-  The edit guard itself is sound: given an edit by hand, it answers "deny". A session started in the vault has not been tested.
-- **The same thing may decide which rules load.** The vault and projects rules may not arrive in a session started elsewhere.
+  - *Run, but not found.* On 2026-10-20, one session did call two of them, and all 22 calls failed because their path resolved to the home folder. Those errors don't stop an edit.
+- **Two hooks are now installed at user level on this machine** ([setup](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29)). Tested live the same day, the `raw/` guard refused an edit to an existing file and allowed a new capture. The reminder about unindexed pages is installed but has not been seen working. Other machines need the same setup.
+- **The same thing may decide which rules load.** The vault and projects rules may not arrive in a session started elsewhere. The kernel now tells a session to read them itself. That is untested: a session already running, and any helper it starts, keeps the old kernel, so it needs a new session.
 
 ## Plan: what should happen next?
 | Rule | Strength | Home | Loads |
@@ -39,7 +38,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 ## Execute: how do we do it safely?
 | Rule | Strength | Home | Loads |
 |---|---|---|---|
-| Never change or delete a capture in `raw/` | Check, auto (not files git ignores) | [vault manual](../CLAUDE.md#raw-ingestion-workflow) | vault |
+| Never change or delete a capture in `raw/` | Block for the edit tools, where the user-level hook is installed; the commit check covers other changes, except to files git ignores | [vault manual](../CLAUDE.md#raw-ingestion-workflow) | vault |
 | Keep employer material out of the public repo | Block (only `raw/work/`) | [vault manual](../CLAUDE.md#-the-vault-repo-is-public--raw-is-not-exempt) | vault |
 | One writer; the coordinator holds context and checks last | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Scripts do mechanical work; agents do only the unknown part | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
@@ -92,7 +91,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 
 ## Where a page claims more than the code does
 Found by the inventory and confirmed in the files. None is fixed here.
-- **The vault manual says a hook blocks edits under `raw/`.** See above: here, only the commit check is known to work.
+- **The vault manual says a hook blocks edits under `raw/`.** That holds only where the user-level hook is installed, as it now is here, and shell commands still get past it.
 - **The `new-project` skill says a settings rule makes Claude ask before `gh repo create`.** This machine's settings have no such rule.
 - **The vault manual, the SDK and the heartbeat point to a table of canary tokens in the kernel**, meant to show which layers loaded. The kernel here has no such table.
 - **The heartbeat's check script and eight skills still point at another machine's folder.** The script accepts a `VAULT_DIR` setting, but its default doesn't exist here.

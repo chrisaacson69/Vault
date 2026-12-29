@@ -50,6 +50,38 @@ Recreate it on a new machine after step 2 of §6. It is a *findability* device, 
 router still has to be read by hand when the token is missing; the stub just makes sure the reader
 knows where it is.
 
+### 1b. User-level hooks and the kernel pointer (added 2026-12-29)
+
+A session started outside the vault doesn't use the vault's `.claude/settings.json`, so its hooks don't work there
+([what was found](../method/process-map.md#what-it-shows)). Two pieces in `~/.claude/` fix that. That folder doesn't sync,
+so **do this once on each machine**, with your own absolute path for `<vault>`, written with forward slashes.
+
+**Hooks.** Add this key to `~/.claude/settings.json` and leave the rest of the file alone:
+
+```json
+"hooks": {
+  "PreToolUse": [
+    { "matcher": "Edit|Write|MultiEdit|NotebookEdit",
+      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/protect-raw.js"] } ] }
+  ],
+  "Stop": [
+    { "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/check-index-drift.js"] } ] }
+  ]
+}
+```
+
+**Kernel pointer.** Add to the Routing section of `~/.claude/CLAUDE.md`:
+
+> **Load the scoped rules yourself.** They load on their own only when a session starts in their folder or a file
+> tool touches it. If they aren't already in context, use the Read tool before the first change: vault work,
+> `<vault>/CLAUDE.md`; any project, including repos outside the vault, `<vault>/projects/CLAUDE.md`. For which rules
+> exist and what enforces them, see `<vault>/method/process-map.md`.
+
+**Test it, and again if the vault moves.** A wrong path fails quietly and the edit goes through. Create a throwaway
+file under `raw/`, ask Claude to edit it, and check that the edit is refused. Then delete the file.
+
+The session-start hook is left out on purpose: it takes the start folder as the vault.
+
 ## 2. File types (encoded in BOTH the filename prefix and `metadata.type`)
 
 | Prefix | `metadata.type` | What | Tier |
@@ -123,9 +155,10 @@ and the area's store carries the specifics. Tiers: this router → area indexes 
 
 1. Create the directory in §1.
 2. Write `MEMORY.md` from the §5 seed (just the two always-on facts + empty Areas list).
-3. As findings appear, mint topic files (§3) and register each as a one-line pointer in its area index
+3. Add the user-level hooks and kernel pointer (§1b), and test them.
+4. As findings appear, mint topic files (§3) and register each as a one-line pointer in its area index
    (§4) — **never** in `MEMORY.md`. Create an area index the first time an area gets a finding.
-4. The committed vault is the deep store: a cold memory can be **re-grown** by reading `INDEX.md` and
+5. The committed vault is the deep store: a cold memory can be **re-grown** by reading `INDEX.md` and
    recent `research/` pages and re-crystallizing the durable theses — slower than a transfer, but the
    knowledge is recoverable because it was harvested up to the vault in the first place.
 

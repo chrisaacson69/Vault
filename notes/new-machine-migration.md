@@ -144,6 +144,8 @@ ls $HOME\.claude\projects\C--Users-*-Vault\memory
 ```
 You should see `MEMORY.md` and a pile of `*.md` files.
 
+Then check that the restored settings point at this machine's vault path, and test the `raw/` hook: [user-level hooks and kernel pointer](./memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29).
+
 ### 5. Clone code repos
 
 ```powershell
