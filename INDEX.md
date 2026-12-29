@@ -451,6 +451,7 @@ permalink: /INDEX/
 
 ## Method
 - [Method — a library of good procedure](./method/README.md) — how to run hard, agent-driven projects without drifting; living playbooks of warning signs and moves (career is one downstream consumer of this, not the parent)
+  - [Process Map](./method/process-map.md) — every rule for how an AI works here, by job and by what enforces it (tell, show, check, block), with a pointer to each home and the places where a page claims more than the code does
   - [What Keeps Coming Up](./method/lessons-across-projects.md) — eight lessons on working with AI that recurred across projects (NA1, Risk, Democracy 3, HeroClix, DJ tools, MOO1, Mappy), each linked to its cases
   - [The Anchor Method](./method/anchor-method.md) — drift is the enemy; the gate is the anti-drift anchor that *proves grounding*; install the strongest anchor your grounding allows and upgrade toward a hard gate as it crystallizes; the director owns recalibration via divergent-approach tournaments. Born from the NA1 decompiler.
   - [Running an Agent: Five Jobs and a Harness](./method/agent-run-control.md) — from three Soheib Kiani videos: the harness code that controls a run (allowed moves, a "stuck" number, crash recovery), and tell/show/check/block for choosing how hard to enforce a rule

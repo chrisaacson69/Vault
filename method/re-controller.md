@@ -15,7 +15,7 @@ title: "The RE Build Tool"
 > table (`emu_harness/build/phase_table.toml`), the first verb `status`, and the roadmap template; first trial
 > on Mappy (see [Built](#built-2026-10-26)).
 
-**Links:** [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) (a table of allowed moves, which the phase table resembles) · [When there is no oracle](./lest-testing-vs-re-rules.md) · [Lessons, by phase](./re-controller-lessons.md) (the ~90 lessons this folds in, with sources) ·
+**Links:** [Process Map](./process-map.md) · [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) (a table of allowed moves, which the phase table resembles) · [When there is no oracle](./lest-testing-vs-re-rules.md) · [Lessons, by phase](./re-controller-lessons.md) (the ~90 lessons this folds in, with sources) ·
 [CyborgDJ as Controller](../research/cyborgdj-inference-interface.md) (the same pattern for DJ work) ·
 [The Anchor Method](./anchor-method.md) (every phase ends at a gate) · [Data-First RE](./data-first-re.md) ·
 [The Rosetta Stone Method](./rosetta-stone-method.md) · [Building Swarms](./swarm-construction-rules.md) ·

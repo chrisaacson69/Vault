@@ -13,3 +13,4 @@ permalink: /tags/workflow/
 - [Building Swarms — Token Rules as Architecture](../method/swarm-construction-rules.md) — Nate B.
 - [Vault Multi-Machine Sync — Branching, Divergence, and Merge Resolution](../notes/vault-multi-machine-sync.md) — The vault runs on two machines and commits straight to `master` on both.
 - [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md) — Soheib Kiani's three videos on building agents agree with most of the vault's method and add the part it lacks: ordinary code that controls the run.
+- [Process Map: Every Rule, and What Enforces It](../method/process-map.md) — The rules for how an AI works here, sorted by the job each serves, with the strongest thing that enforces it today.

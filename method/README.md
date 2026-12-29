@@ -13,6 +13,7 @@ permalink: /method/
 
 ## Entries
 
+- **[Process Map](./process-map.md)** — every rule for how we work, by job (plan, execute, reflect, remember, control) and by what enforces it (tell, show, check, block), with a pointer to each rule's home.
 - **[What Keeps Coming Up](./lessons-across-projects.md)** — start here: eight lessons on working with AI that recurred in more than one project, each with its cases.
 - **[The Anchor Method](./anchor-method.md)** — the spine: drift is the enemy, the gate is the anti-drift anchor that *proves grounding*; install the strongest anchor your current grounding allows and upgrade it toward a hard gate as grounding crystallizes; the director owns recalibration (a convergence gate, via divergent-approach tournaments). Born from the NA1 decompiler; tested against the projects that drifted.
 - **[Running an Agent: Five Jobs and a Harness](./agent-run-control.md)** — the *control* end, from Soheib Kiani's three agent videos: a table of allowed moves, a number that says "stuck", runs that survive a crash, and *tell, show, check, block* for choosing how hard to enforce a rule. Worked example: the gap in our own `raw/` guard, and closing it.

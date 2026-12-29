@@ -5,7 +5,7 @@ created: 2026-12-28
 # What Keeps Coming Up — Lessons on Working With AI Across Projects
 > The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool. The same eight lessons turned up in more than one of them. Each is listed with the cases that taught it.
 
-**Links:** [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) · [Method](./README.md) · [NA1](../projects/game-annotation/nes/na1/README.md) · [Risk Table Lab](../projects/risk-table-lab/README.md) · [Democracy 3 Solver](../projects/democracy3-solver/README.md) · [HeroClix](../projects/heroclix/README.md) · [Two Libraries Out of a Grown Tool](../research/dj-library-extraction.md) (the DJ work) · [MOO1 reverse engineering](../projects/moo1-re/README.md) · [The Cyborg Model](../research/cyborg-model.md)
+**Links:** [Process Map](./process-map.md) · [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) · [Method](./README.md) · [NA1](../projects/game-annotation/nes/na1/README.md) · [Risk Table Lab](../projects/risk-table-lab/README.md) · [Democracy 3 Solver](../projects/democracy3-solver/README.md) · [HeroClix](../projects/heroclix/README.md) · [Two Libraries Out of a Grown Tool](../research/dj-library-extraction.md) (the DJ work) · [MOO1 reverse engineering](../projects/moo1-re/README.md) · [The Cyborg Model](../research/cyborg-model.md)
 
 **The short version:** an AI produces work faster than anyone can read it, so most of the engineering is in how you find out whether it is right.
 

@@ -23,7 +23,7 @@ So this page is an **adoption checklist**, not a summary. Each layer ends with "
 
 ## The audit, up front
 
-> **Update, 2026-12-29:** the `raw/` hook this page asks for now exists, so read "no `PreToolUse` guardrail" below as history. It covers the edit and write tools; the commit check catches changes made any other way, except to gitignored transcripts. See [the worked example](../method/agent-run-control.md#worked-example-our-raw-guard).
+> **Update, 2026-12-29:** the `raw/` hook this page asks for now exists, so read "no `PreToolUse` guardrail" below as history. It covers the edit and write tools; the commit check catches changes made any other way, except to gitignored captures. The hook [doesn't run in every session](../method/process-map.md#what-it-shows). See [the worked example](../method/agent-run-control.md#worked-example-our-raw-guard).
 
 | Layer | Vault status | The real picture |
 |---|---|---|

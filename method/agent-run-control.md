@@ -9,7 +9,7 @@ created: 2026-12-29
 **Source:** [Harness Engineering Full Course](../raw/videos/2026-12-29%20kiani-harness-engineering.md), <https://www.youtube.com/watch?v=jrsFtdbfPbc>
 **Source:** [The Secret to Reliable AI Agents](../raw/videos/2026-12-29%20kiani-reliable-agents-system-design.md), <https://www.youtube.com/watch?v=dQymWAUhCWQ>
 
-**Links:** [Method](./README.md) · [The Anchor Method](./anchor-method.md) · [What Keeps Coming Up](./lessons-across-projects.md) · [Building Swarms](./swarm-construction-rules.md) · [The RE Build Tool](./re-controller.md) · [The Three-Layer Method](../research/karpathy-three-layer-method.md) · [Contract vs. Substrate](../research/contract-vs-substrate.md)
+**Links:** [Process Map](./process-map.md) (every rule here, by job and strength) · [Method](./README.md) · [The Anchor Method](./anchor-method.md) · [What Keeps Coming Up](./lessons-across-projects.md) · [Building Swarms](./swarm-construction-rules.md) · [The RE Build Tool](./re-controller.md) · [The Three-Layer Method](../research/karpathy-three-layer-method.md) · [Contract vs. Substrate](../research/contract-vs-substrate.md)
 
 Chris, on the overview: it confirms a lot of what we have learned, and adds much more structure to make sure it all works together.
 
@@ -66,7 +66,7 @@ That is a partial answer to [what retires a standard?](../research/contract-vs-s
 ## Worked example: our `raw/` guard
 Kiani tells this as a story; his experiment had no model in it. He blocked edits to a generated file. The agent wrote a small script that changed the file, and ran that instead. His fix was to stop asking *how* the file could change and check *whether* it had: **guard the result, not only the road to it.** *(harness, 17:31)*
 
-Our guard had the same hole. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture git tracks before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
+Our guard had the same hole, and a bigger one: tested later the same day, [the hook didn't run at all](./process-map.md#what-it-shows) in a session started outside the vault folder. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture git tracks before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
 
 **Still open:** captures git ignores, mostly transcripts. No commit shows a change to one. Covering them would need something else, such as stored checksums.
 

@@ -21,6 +21,8 @@ created: 2026-07-20
 
 **First use of the isolation triggers.** A fresh agent tried to break [Running an Agent](../method/agent-run-control.md#fresh-reader-check) and made nine findings, all confirmed and corrected. The main one: the RE naming walks already enforce propose-then-verify in code, so a table of allowed moves is only partly new here.
 
+**[Process Map](../method/process-map.md).** 44 working rules by job and by what enforces them: 32 are only told or shown, and nothing checks the control rules automatically. The vault's hooks turned out not to work in sessions started from the home folder; the commit check does. A fresh reader raised twelve points before publication, all corrected. No rule was changed.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

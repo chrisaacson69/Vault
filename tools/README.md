@@ -63,7 +63,7 @@ entries; none for links or missing entries. INDEX.md bloat was the live leak.
 links stayed broken until 2026-12-28. Section names follow GitHub's rule in two places that must agree:
 `slug` here (from markdown) and in `_includes/site-links.js` (from HTML). They matched on all 6,731 site headings.
 
-**Captures (added 2026-12-29).** The `raw/` hook sees only the edit and write tools; this looks at the result, so
+**Captures (added 2026-12-29).** The `raw/` hook sees only the edit and write tools, and [doesn't run in every session](../method/process-map.md#what-it-shows); this looks at the result, so
 a shell command is caught too. New captures pass, as do moves that keep the content and captures taken out of git
 but kept on disk. `raw/output/` and dotfiles are not judged. **It can't see gitignored transcripts.** Planted
 faults in a clone: 5 of 5 rejected, 4 of 4 legitimate changes passed. Replayed on the 59 non-merge commits touching
