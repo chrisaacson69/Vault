@@ -33,6 +33,8 @@ created: 2026-07-20
 
 **[How the Vault Works](../method/how-the-vault-works.md).** An overview for a first-time reader, linked from the landing page and README. Chris: the philosophy and transcript sections tie together the lessons learned, and the structure and lessons should be presentable as one overview. A fresh reader raised thirteen points before publication, all corrected.
 
+**Site page headers tidied.** Each page showed its title twice and its date as a raw timestamp. The shared template now uses the page's own `# ` heading as the title and prints a plain date. The front matter `title:` still names the browser tab.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

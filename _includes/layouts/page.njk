@@ -4,12 +4,13 @@ layout: layouts/base.njk
 
 <p class="back-link"><a href="{{ '../' if not isIndex }}">&larr; Back</a></p>
 
-<h1 class="page-title">{{ title }}</h1>
-{% if summary %}
+{% set page_parts = content | splitHeading %}
+{% if page_parts.heading %}{{ page_parts.heading | safe }}{% else %}<h1>{{ title }}</h1>{% endif %}
+{% if summary and not (page_parts.rest | opensWith(summary)) %}
 <p class="subtitle">{{ summary }}</p>
 {% endif %}
 {% if created %}
-<p class="page-meta">{{ created }}{% if status %} &middot; {{ status }}{% endif %}</p>
+<p class="page-meta">{{ created | pageDate }}{% if status %} &middot; {{ status }}{% endif %}</p>
 {% endif %}
 
-{{ content | safe }}
+{{ page_parts.rest | safe }}

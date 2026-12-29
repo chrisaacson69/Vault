@@ -27,6 +27,21 @@ module.exports = function(eleventyConfig) {
     }
   });
 
+  // Page header (layouts/page.njk): the page's own `# ` heading is the title, so the layout must not print a second one.
+  eleventyConfig.addFilter("splitHeading", (html) => {
+    const m = /^\s*(<h1[^>]*>[\s\S]*?<\/h1>)([\s\S]*)$/.exec(html || "");
+    return m ? { heading: m[1], rest: m[2] } : { heading: "", rest: html };
+  });
+  // `created: 2026-12-29` arrives as a UTC Date; partial dates ("2026-02", "2026") arrive as written.
+  eleventyConfig.addFilter("pageDate", (d) => d instanceof Date
+    ? d.toLocaleDateString("en-US", { timeZone: "UTC", year: "numeric", month: "long", day: "numeric" }) : d);
+  // True when the page already opens with its summary as a quote.
+  const plain = (html) => String(html).replace(/<[^>]+>/g, "").replace(/&[a-z#0-9]+;/gi, " ").replace(/[^\p{L}\p{N}]+/gu, " ").trim().toLowerCase();
+  eleventyConfig.addFilter("opensWith", (html, summary) => {
+    const quote = /<blockquote>([\s\S]*?)<\/blockquote>/.exec(html || "");
+    return !!quote && plain(quote[1]) === plain(summary);
+  });
+
   // Pass through static assets
   eleventyConfig.addPassthroughCopy("research/economics/*.html");
 
