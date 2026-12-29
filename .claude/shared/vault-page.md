@@ -44,7 +44,8 @@ into an exact lookup. See `.claude/skills/vault-heartbeat/SKILL.md` §1.5c.
 
 ### Frontmatter Rules
 - `status` and `created` are required
-- Add `published: true`, `title:`, `summary:`, and `layout: layouts/page.njk` if the page should appear on the public portfolio site
+- Every page goes on the public site by default; nothing to add. To keep one off, set `published: false` (the file is still public on GitHub)
+- `title:` and `summary:` are optional: the title falls back to the `# ` heading, the layout is automatic
 - Status and created live in YAML (queryable by Dataview)
 - Links stay as markdown in the body (clickable, graph-visible)
 - Tags stay in the `## Tags` section at the bottom as links to tag index files

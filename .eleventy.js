@@ -1,84 +1,41 @@
-const path = require("path");
+const fs = require("fs");
+const { makeResolver, isPage, cleanPath, defaultUrl, SKIP_DIRS } = require("./_includes/site-links.js");
 
 module.exports = function(eleventyConfig) {
 
-  // Resolve relative .md links in rendered HTML to the correct pretty URL.
-  // Obsidian links are relative to the SOURCE file; pretty URLs shift each page
-  // down one dir, so we resolve against the source dir then emit an absolute
-  // (pathPrefix-aware) URL. README.md -> the dir's index; foo.md -> foo/.
+  // Links in rendered markdown: site page if there is one, else GitHub, else plain text.
+  const prefix = (process.env.PATH_PREFIX || "/").replace(/\/+$/, ""); // "" or "/Vault"
+  const rewriteLinks = makeResolver(__dirname, prefix);
   eleventyConfig.addTransform("resolveMdLinks", function(content) {
     if (!(this.page.outputPath || "").endsWith(".html")) return content;
-    const inp = (this.page.inputPath || "").replace(/^\.\//, "").replace(/\\/g, "/");
-    const srcDir = inp.split("/").slice(0, -1).join("/");
-    const prefix = (process.env.PATH_PREFIX || "/").replace(/\/+$/, ""); // "" or "/Vault"
-    return content.replace(/href="([^"]+?\.md)(#[^"]*)?"/g, (m, link, hash) => {
-      if (/^(https?:|\/\/|\/|#|mailto:)/i.test(link)) return m;
-      let abs = path.posix.normalize((srcDir ? srcDir + "/" : "") + link);
-      abs = abs.replace(/(^|\/)README\.md$/i, "$1").replace(/\.md$/i, "/");
-      if (!abs.endsWith("/")) abs += "/";
-      abs = abs.replace(/^\.?\//, "").replace(/^\/+/, "");
-      return `href="${prefix}/${abs}${hash || ""}"`;
-    });
+    if (!/\.md$/i.test(this.page.inputPath || "")) return content;
+    return rewriteLinks(content, this.page.inputPath, this.page.url);
   });
 
-  // Only process files with `published: true` in frontmatter
-  // Plus specific directories/files we explicitly include
-  eleventyConfig.addCollection("published", function(collectionApi) {
-    return collectionApi.getAll().filter(item => {
-      return item.data.published === true;
-    }).sort((a, b) => {
-      // Sort by title alphabetically
-      const titleA = (a.data.title || a.fileSlug).toLowerCase();
-      const titleB = (b.data.title || b.fileSlug).toLowerCase();
-      return titleA.localeCompare(titleB);
-    });
-  });
-
-  // Group published pages by section
-  eleventyConfig.addCollection("publishedBySection", function(collectionApi) {
-    const sections = {};
-    collectionApi.getAll()
-      .filter(item => item.data.published === true)
-      .forEach(item => {
-        // Derive section from the file path
-        const path = item.inputPath.replace(/^\.\//, '');
-        const section = path.split('/')[0]; // research, career, projects, notes
-        if (!sections[section]) sections[section] = [];
-        sections[section].push(item);
-      });
-    // Sort each section
-    for (const key of Object.keys(sections)) {
-      sections[key].sort((a, b) => {
-        const titleA = (a.data.title || a.fileSlug).toLowerCase();
-        const titleB = (b.data.title || b.fileSlug).toLowerCase();
-        return titleA.localeCompare(titleB);
-      });
+  // Defaults, so a page needs no site-specific front matter. index.html opts out of the layout.
+  eleventyConfig.addGlobalData("layout", "layouts/page.njk");
+  eleventyConfig.addGlobalData("eleventyComputed", {
+    // A README is its folder's page. Eleventy would put it at /folder/README/.
+    permalink: (data) => {
+      const src = cleanPath(data.page.inputPath || "");
+      return data.permalink || (/\/README\.md$/i.test(src) ? defaultUrl(src) : undefined);
+    },
+    title: (data) => {
+      if (data.title || !/\.md$/i.test(data.page.inputPath || "")) return data.title;
+      const heading = /^# (.+)$/m.exec(fs.readFileSync(data.page.inputPath, "utf8"));
+      return heading ? heading[1].replace(/[*`]/g, "").trim() : data.page.fileSlug;
     }
-    return sections;
   });
 
   // Pass through static assets
   eleventyConfig.addPassthroughCopy("research/economics/*.html");
 
-  // Ignore non-publishable directories entirely
-  eleventyConfig.ignores.add("raw/**");
-  eleventyConfig.ignores.add("logs/**");
-  eleventyConfig.ignores.add("tasks/**");
-  eleventyConfig.ignores.add("projects/_template.md");
-  eleventyConfig.ignores.add("node_modules/**");
-  eleventyConfig.ignores.add(".claude/**");
-  eleventyConfig.ignores.add(".git/**");
-  eleventyConfig.ignores.add("career/**");
-  eleventyConfig.ignores.add("README.md");
-  eleventyConfig.ignores.add("CLAUDE.md");
-  eleventyConfig.ignores.add("2026-04-07.md");
+  // Folders that never build
+  for (const dir of [...SKIP_DIRS, ".claude", ".git"]) eleventyConfig.ignores.add(`${dir}/**`);
 
-  // Only build markdown files that have `published: true`
-  // This prevents Nunjucks from choking on Obsidian/Dataview syntax in unpublished files
-  eleventyConfig.addPreprocessor("drafts", "md", (data, content) => {
-    if (data.published !== true) {
-      return false; // skip this file
-    }
+  // Every markdown file is a page unless it says `published: false` (rule: isPage in site-links.js)
+  eleventyConfig.addPreprocessor("unpublished", "md", (data) => {
+    if (!isPage(cleanPath(data.page.inputPath), data.published)) return false;
   });
 
   return {
