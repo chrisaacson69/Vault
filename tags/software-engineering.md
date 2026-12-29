@@ -17,3 +17,4 @@ permalink: /tags/software-engineering/
 - [Jevons for Software — Why Cheaper Code May Mean More Spend, Not Less](../research/economics/jevons-software-demand.md) — cheaper code → more software spend iff |ε| > 1; +spend ≠ +coders; only generation got cheap
 - [Well-Structured Python at Scale](../research/well-structured-python.md) — Python instance of principled code: inward deps enforced by import-linter/tach, service layer, composition root
 - [Two Libraries Out of a Grown Tool — the dj-score / dj-render Extraction](../research/dj-library-extraction.md)
+- [What Keeps Coming Up — Lessons on Working With AI Across Projects](../method/lessons-across-projects.md) — The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool.

@@ -12,7 +12,7 @@ title: "Two Libraries Out of a Grown Tool — the dj-score / dj-render Extractio
 > changed along the way, and that was checked every time, not assumed. This is the dated specimen of
 > [Well-Structured Python at Scale](./well-structured-python.md): its §4 recipe, run on a real codebase.
 
-**Links:** [Well-Structured Python at Scale](./well-structured-python.md) (the thesis this tests), [dj-score](../projects/dj-score/README.md), [dj-render](../projects/dj-render/README.md), [CyborgDJ](../projects/cyborgdj/README.md), [Camelot From YouTube](../projects/camelot-from-youtube/README.md), [CyborgDJ as Controller](./cyborgdj-inference-interface.md) (the MCP design this enables), [DJ Blend Tool Test Plan](./dj-blend-tool-test-plan.md) (the beat-grid bench), [Oracles Are Objective Functions](./oracles-as-objective-functions.md), [The Three-Layer Method](./karpathy-three-layer-method.md)
+**Links:** [What Keeps Coming Up — lessons across projects](../method/lessons-across-projects.md), [Well-Structured Python at Scale](./well-structured-python.md) (the thesis this tests), [dj-score](../projects/dj-score/README.md), [dj-render](../projects/dj-render/README.md), [CyborgDJ](../projects/cyborgdj/README.md), [Camelot From YouTube](../projects/camelot-from-youtube/README.md), [CyborgDJ as Controller](./cyborgdj-inference-interface.md) (the MCP design this enables), [DJ Blend Tool Test Plan](./dj-blend-tool-test-plan.md) (the beat-grid bench), [Oracles Are Objective Functions](./oracles-as-objective-functions.md), [The Three-Layer Method](./karpathy-three-layer-method.md)
 
 ## What changed
 

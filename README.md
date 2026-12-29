@@ -65,7 +65,7 @@ The bulk of the vault. Major clusters (full detail in the [INDEX](./INDEX.md)):
 
 ## Method
 
-[Method — a library of good procedure](./method/README.md): how to run hard, agent-driven projects without drifting — the [Anchor Method](./method/anchor-method.md), the [Specimen & Thesis two-altitude ledger](./method/specimen-and-thesis.md), and [Author Web, Derive Hierarchy](./method/author-web-derive-hierarchy.md).
+[Method — a library of good procedure](./method/README.md): how to run hard, agent-driven projects without drifting — [what recurs across the projects](./method/lessons-across-projects.md), the [Anchor Method](./method/anchor-method.md), the [Specimen & Thesis two-altitude ledger](./method/specimen-and-thesis.md), and [Author Web, Derive Hierarchy](./method/author-web-derive-hierarchy.md).
 
 ## Tools
 

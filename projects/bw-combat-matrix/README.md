@@ -9,7 +9,7 @@ created: 2026-10-18
 (resolved via [`.claude/local-paths.md`](../../.claude/local-paths.md)) · **Remote:** none yet (local commits only) ·
 **Stack:** Python (data pipeline) + JS (engine and page) · **Live page:** https://claude.ai/artifact/QTP6TRokrsiXW6wkGuBTcL *(private)*
 
-**Links:** [BattleValue](../../research/gaming/battle-value.md) (this is a matchup-specific BV/Cost specimen),
+**Links:** [What Keeps Coming Up — lessons across projects](../../method/lessons-across-projects.md), [BattleValue](../../research/gaming/battle-value.md) (this is a matchup-specific BV/Cost specimen),
 [project SDK](../CLAUDE.md)
 
 ## Overview

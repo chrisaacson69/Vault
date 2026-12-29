@@ -26,3 +26,4 @@ permalink: /tags/grounding/
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
 - [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.
 - [NA1 — Nobunaga's Ambition (NES)](../projects/game-annotation/nes/na1/README.md) — A 1980s strategy game taken apart down to its formulas, with an AI doing most of the reading.
+- [What Keeps Coming Up — Lessons on Working With AI Across Projects](../method/lessons-across-projects.md) — The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool.

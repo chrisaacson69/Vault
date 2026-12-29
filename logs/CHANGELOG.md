@@ -15,6 +15,8 @@ created: 2026-07-20
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.
 
+**[What Keeps Coming Up](../method/lessons-across-projects.md)** gathers the eight lessons on working with AI that turned up in two or more projects.
+
 **Game 1 of the violent Risk table replayed with our own player.** [The review](../research/gaming/risk-ai-violent-table.md#game-1-replayed-with-a-pricing-player) puts a move-pricing player in the model's seat on all 56 turns. It gained about 4 win-chance points a turn, most of all where Grok (turn 21) and GPT (turn 25) passed up eliminating DeepSeek. It overreached on two late turns. Chris: probably good enough in practice, given the variance.
 
 ## 2026-12-26

@@ -74,3 +74,4 @@ permalink: /tags/ai/
 - [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it
 - [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.
 - [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played full games of Risk on video, and two were read off the frames battle by battle.
+- [What Keeps Coming Up — Lessons on Working With AI Across Projects](../method/lessons-across-projects.md) — The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool.

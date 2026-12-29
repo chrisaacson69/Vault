@@ -9,7 +9,7 @@ created: 2026-08-10
 (resolved on this machine via [`.claude/local-paths.md`](../../.claude/local-paths.md)) ·
 **Remote:** https://github.com/chrisaacson69/democracy3-solver *(public)* · **Stack:** Python (LP/MILP library deferred)
 
-**Links:** [MOO1 Opening Optimizer](../moo1-opening-optimizer/README.md) (sister "solve a game with a
+**Links:** [What Keeps Coming Up — lessons across projects](../../method/lessons-across-projects.md), [MOO1 Opening Optimizer](../moo1-opening-optimizer/README.md) (sister "solve a game with a
 sim + optimizer" project), [project SDK](../CLAUDE.md), [Three-Layer Method](../../research/karpathy-three-layer-method.md)
 
 ## Overview

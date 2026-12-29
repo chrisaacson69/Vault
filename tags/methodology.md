@@ -39,3 +39,4 @@ permalink: /tags/methodology/
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
 - [risk-table-lab](../projects/risk-table-lab/README.md) — A small Risk engine built to answer one question from a recorded game: can a careful player survive a violent table? It became a study in how to tell whether an AI-built player…
 - [NA1 — Nobunaga's Ambition (NES)](../projects/game-annotation/nes/na1/README.md) — A 1980s strategy game taken apart down to its formulas, with an AI doing most of the reading.
+- [What Keeps Coming Up — Lessons on Working With AI Across Projects](../method/lessons-across-projects.md) — The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool.

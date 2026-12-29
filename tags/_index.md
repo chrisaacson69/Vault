@@ -11,7 +11,7 @@ permalink: /tags/_index/
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 7 files
 - [agents](./agents.md) — 30 files
-- [ai](./ai.md) — 67 files
+- [ai](./ai.md) — 68 files
 - [assembly](./assembly.md) — 20 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
@@ -45,7 +45,7 @@ permalink: /tags/_index/
 - [game-design](./game-design.md) — 12 files
 - [game-theory](./game-theory.md) — 58 files
 - [games](./games.md) — 89 files
-- [grounding](./grounding.md) — 19 files
+- [grounding](./grounding.md) — 20 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
 - [javascript](./javascript.md) — 2 files
@@ -58,7 +58,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 32 files
+- [methodology](./methodology.md) — 33 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
@@ -81,7 +81,7 @@ permalink: /tags/_index/
 - [scope-confusion](./scope-confusion.md) — 15 files
 - [simulation](./simulation.md) — 24 files
 - [snes](./snes.md) — 13 files
-- [software-engineering](./software-engineering.md) — 10 files
+- [software-engineering](./software-engineering.md) — 11 files
 - [strategy](./strategy.md) — 37 files
 - [tools](./tools.md) — 6 files
 - [transcription](./transcription.md) — 1 file
