@@ -12,7 +12,7 @@ created: 2026-07-16
 > fact and every derived formula**. That agreement is the "one C source, two compile targets" thesis
 > proven the hard way.
 
-**Links:** the native-port finding → [The one that isn't a VM](./na1-snes-native-port.md) · the AI
+**Links:** [NA1 project — why, findings, lessons](../../projects/game-annotation/nes/na1/README.md) · the native-port finding → [The one that isn't a VM](./na1-snes-native-port.md) · the AI
 lineage → [KOEI AI & combat evolution](./koei-ai-combat-evolution.md) · the AI-depth thesis →
 [The Hollow Opponent](./hollow-opponent-perceived-depth.md) · method → [[feedback_rederive_then_grade]],
 [The Three-Layer Method](../karpathy-three-layer-method.md). Repos: `na1-snes-decompiler` (SNES),

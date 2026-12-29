@@ -38,3 +38,4 @@ permalink: /tags/methodology/
 - [Derive or Measure — When the Test Can't See the Effect](../research/philosophy/epistemology/derive-or-measure.md) — when to derive vs. test an effect inside the noise; "no effect" vs. inside the margin of error; flat optima; gains that don't reach the outcome metric
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
 - [risk-table-lab](../projects/risk-table-lab/README.md) — A small Risk engine built to answer one question from a recorded game: can a careful player survive a violent table? It became a study in how to tell whether an AI-built player…
+- [NA1 — Nobunaga's Ambition (NES)](../projects/game-annotation/nes/na1/README.md) — A 1980s strategy game taken apart down to its formulas, with an AI doing most of the reading.

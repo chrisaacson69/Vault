@@ -11,7 +11,7 @@ created: 2026-06-30
 > knob KOEI kept re-setting* — the off-screen model alternates across the lineage, the signature of a
 > studio *experimenting* with its AI throughout, not climbing a single upgrade curve.
 
-**Links:** [The Dead-Verb Test — does KOEI learn?](./dead-verbs-mechanism-viability.md) (this is the
+**Links:** [NA1 project — why, findings, lessons](../../projects/game-annotation/nes/na1/README.md) · [The Dead-Verb Test — does KOEI learn?](./dead-verbs-mechanism-viability.md) (this is the
 combat-side answer to its cross-series scorecard) · [The Hollow Opponent](./hollow-opponent-perceived-depth.md)
 (NA1's strategic AI decoded as shallow — complements the combat layer here) · [NA1 crucible](./nobunaga-crucible.md)
 · [L'Empereur — the two-tier turn](./lempereur-two-tier-turn.md) (the structural sequel: game 8's country→province turn architecture)

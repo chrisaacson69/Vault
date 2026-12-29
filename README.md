@@ -35,7 +35,7 @@ Code lives in separate repos. Each vault project page links to its GitHub repo v
 
 | Project | Description | Repo |
 |---------|-------------|------|
-| [Game Annotation (NA1 + more)](./projects/game-annotation/README.md) | Documenting classic game source at the system level; flagship is the Nobunaga's Ambition (NES) bytecode-VM decompiler | [na1-decompiler](https://github.com/chrisaacson69/na1-decompiler) *(private)* |
+| [Game Annotation (NA1 + more)](./projects/game-annotation/README.md) | Documenting classic game source at the system level; flagship is the Nobunaga's Ambition (NES) bytecode-VM decompiler | [na1-decompiler](https://github.com/chrisaacson69/na1-decompiler) |
 | [Camelot From YouTube](./projects/camelot-from-youtube/README.md) | DJ track analysis — BPM, key, events, Rekordbox export | [camelot_from_youtube](https://github.com/chrisaacson69/camelot_from_youtube) |
 | [CyborgDJ](./projects/cyborgdj/README.md) | Programmatic DJ mixing engine — JSON spec in, mixed audio out | [cyborgdj](https://github.com/chrisaacson69/cyborgdj) |
 | [Monopoly](./projects/monopoly/README.md) | Monopoly AI — Markov chains, EPT valuation, strategic trading | [monopoly](https://github.com/chrisaacson69/monopoly) |

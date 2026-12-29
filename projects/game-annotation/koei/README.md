@@ -13,7 +13,7 @@ created: 2026-07-21
 > with the engine docs in `vm/koei/{nes,snes}/docs/`). The `koei-nes` and `koei-snes` repos below are
 > retiring (aliases only) and are archived once their last importers move, at each title's revisit.
 
-**Links:** series hub → [Game Annotation](../README.md) · project SDK → [projects/CLAUDE.md](../../CLAUDE.md) ·
+**Links:** [NA1 project — why, findings, lessons](../nes/na1/README.md), series hub → [Game Annotation](../README.md) · project SDK → [projects/CLAUDE.md](../../CLAUDE.md) ·
 theses → [KOEI's portable VM](../../../research/gaming/koei-snes-portable-vm.md),
 [AI & combat evolution — a five-decompiler study](../../../research/gaming/koei-ai-combat-evolution.md),
 [The Rosetta Stone Method](../../../method/rosetta-stone-method.md)

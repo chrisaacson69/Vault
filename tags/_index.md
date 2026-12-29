@@ -45,7 +45,7 @@ permalink: /tags/_index/
 - [game-design](./game-design.md) — 12 files
 - [game-theory](./game-theory.md) — 58 files
 - [games](./games.md) — 89 files
-- [grounding](./grounding.md) — 18 files
+- [grounding](./grounding.md) — 19 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
 - [javascript](./javascript.md) — 2 files
@@ -58,7 +58,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 31 files
+- [methodology](./methodology.md) — 32 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files

@@ -6,56 +6,59 @@ permalink: /projects/game-annotation/nobunaga/
 ---
 # NA1 — Nobunaga's Ambition (NES)
 
-> The bytecode-VM decompiler that outgrew annotation and became the series' crucible. `na1-decompiler`
-> was extracted from this vault on **2026-06-05** with full git history preserved (236 commits);
-> active work continues there, not here.
+> A 1980s strategy game taken apart down to its formulas, with an AI doing most of the reading. The cartridge can settle any claim about its code, which made this the best place to learn how to get trustworthy work out of an AI.
 
-**Links:** system → [NES](../README.md) · toolchain → [KOEI tools](../../koei/README.md) ·
-series hub → [Game Annotation](../../README.md) · sibling tooling → [Lowering Atlas](./lowering-atlas/README.md) ·
-project SDK → [projects/CLAUDE.md](../../../CLAUDE.md)
+**Repo:** [`na1-decompiler`](https://github.com/chrisaacson69/na1-decompiler) *(public)* · [analysis site](https://chrisaacson69.github.io/na1-decompiler/) · **Sibling path:** `../na1-decompiler` · **Start at:** its `CONTEXT.md`, then `ROADMAP.md`
+**Depends on:** `koei-nes` (family engine) → `emu-harness` (emulator, decompiler engine, gates)
 
-## Identity
+**Links:** [NA1 — A Game-Design Crucible](../../../../research/gaming/nobunaga-crucible.md) (the game-design ideas it sparked) · [NES](../README.md) · [KOEI tools](../../koei/README.md) · [Game Annotation](../../README.md) · [Lowering Atlas](./lowering-atlas/README.md) · [project SDK](../../../CLAUDE.md)
 
-| Field | Value |
-|-------|-------|
-| Logical name | `na1-decompiler` |
-| GitHub | `github.com/chrisaacson69/na1-decompiler` *(public)* |
-| Sibling path | `../na1-decompiler` (resolved per-machine via `.claude/local-paths.md`) |
-| Entry point | `na1-decompiler/CONTEXT.md` → `ROADMAP.md` (standard layout since 2026-10-29: chapters in `docs/`, tools in `tools/`, the site built by Actions) |
-| Lowering atlas | moved to emu-harness `tools/lowering-atlas/` (2026-10-29) |
-| Title | Nobunaga no Yabō: *Zenkokuban* · design clock **1986** · Famicom port 1988-03-18 |
-| Cart | MMC1/SOROM, 256 KB |
-| Depends on | `koei-nes` (family engine) → `emu-harness` (generic render core; was `nes-render`) |
+## Why it exists
+The [series](../../README.md) began as a stress test: can an AI explain old game code as a system, not just line by line? Tracing this game by hand had failed years earlier. The reason turned out to be hidden: most of the game is not the console's own machine code but a private bytecode, run by a small interpreter on the cartridge. Nobody could read it without first building something to translate it.
 
-**Status (2026-11-04):** eight of the ten phases are done and fresh (`py -3.14 -m emu_harness status`
-in the repo). The structurer is one engine now, DREAM with a region-reducer fallback; its current
-state is `docs/decompiler-structure.md`. The economy formulas and the game's rules (upkeep, luck,
-Spring, revolt, auction, bribe, Train, Hire) are checked against the ROM's own routines
-(`na1sim.oracle`), and the render and capture tools are sorted. Assets and live verification wait
-on Mesen captures: a live-PPU match per render family, the sound gate beyond song 0, `$796A`, the
-per-stat map, and a spot check of the corrected formulas in play.
+## What it found
+- **The whole game, in readable C.** All 499 routines are translated. 494 are proven to have the same control flow as the original, and the other 5 are math helpers checked against the cartridge.
+- **The opponent was simple all along.** It looks for the weakest neighbour it can reach and attacks if the odds clear a line. [The depth was in not knowing that.](../../../../research/gaming/hollow-opponent-perceived-depth.md)
+- **A second, independent reading agreed.** The SNES version was decoded without looking at the NES results, then compared: [the formulas matched](../../../../research/gaming/na1-nes-snes-blind-regrade.md).
+- **A computer player that runs on the real rules.** Early on it won 93 of 240 test games, later 180, [mostly by fixing leaks rather than adding intelligence](../../../../research/gaming/margin-sets-player-intelligence.md).
 
-**Reachability:** clone as a **sibling of the vault** so `../na1-decompiler/` resolves — portable
-across machines *and* readable by an agent. If a machine doesn't follow the sibling layout, its
-absolute path belongs in that machine's *local* resolver — never committed here, since this page is
-published.
+Open: pricing every move by how much it helps *win*, not by what it earns. Fitted win estimates have predicted games well and still chosen moves no better.
 
-## Why it matters to the series
+## What it taught about working with AI
 
-NA1 is where the meta-question got its sharp answer: when the source is a *weakly-grounded* formal
-language (a bespoke bytecode VM), don't read it cold — **build a deterministic transpiler to a grounded
-language and let the model read that**. `vm_decompile.py` (bytecode → C) is the existence proof.
+**Getting the AI to read correctly**
 
-It also radiated theses well outside game annotation — agent design, LLM grounding, transpilation —
-which is why it gets a crucible hub rather than a single home.
+| Lesson | What happened here |
+|---|---|
+| **Translate into a language the AI knows.** [Transpilation as Grounding](../../../../research/transpilation-as-grounding.md) | It was unreliable in a bytecode almost nobody has documented. An exact translator to C did the hard part, and the AI read the C. |
+| **Wrong but tidy is worse than ugly.** [Repairing LLM Code](../../../../research/repairing-llm-code.md) | Two blind readers of a badly structured routine gave the same wrong answers. They read the page faithfully; the page was wrong. |
+| **Reuse beats rebuild.** [Three-Layer Method](../../../../research/karpathy-three-layer-method.md) | The AI spent half an hour writing a new simulator while the decompiled source sat in the repo, ready to convert. |
 
-## Theses it sparked
+**Proving the work**
 
-- [NA1 — A Game-Design Crucible](../../../../research/gaming/nobunaga-crucible.md) — the index tying this repo to the in-vault theses
-- [Randomness as Termination (N≥3)](../../../../research/gaming/n3-termination-and-randomization.md)
-- [The Hollow Opponent](../../../../research/gaming/hollow-opponent-perceived-depth.md) — the AI decoded as one-ply argmin-weakest
-- [The Dead-Verb Test](../../../../research/gaming/dead-verbs-mechanism-viability.md) — Bribe/Ninja/Pact/Marry as dead verbs
-- [Transpilation as a Grounding Strategy](../../../../research/transpilation-as-grounding.md)
+| Lesson | What happened here |
+|---|---|
+| **Make a check decide, not an opinion.** [The Anchor Method](../../../../method/anchor-method.md) | A structured routine is kept only if it matches the bytecode; otherwise it stays in its plain form. |
+| **A check covers only what it tests.** [Lessons by phase](../../../../method/re-controller-lessons.md) | 323 comparisons were translated backwards and passed every structural check. Running the original code exposed them. |
+| **Verify against something lower, not a second opinion.** [same page](../../../../method/re-controller-lessons.md) | A checker working from the bytecode corrected 29 of 50 names that had been proposed from the C. |
+| **When every fix hits the same wall, question the wall.** [The Anchor Method](../../../../method/anchor-method.md) | Fix after fix changed the translator. The real obstacle was how the check defined "the same". |
+
+**Judging when there is no answer key**
+
+| Lesson | What happened here |
+|---|---|
+| **Doubt a welcome number.** [When There Is No Oracle](../../../../method/lest-testing-vs-re-rules.md) | The same player won 172 to 192 of 240 games on different dice, so several "gains" had been luck. |
+| **Work out what you can before testing it.** [Derive or Measure](../../../../research/philosophy/epistemology/derive-or-measure.md) | "No effect" often meant the test was too small to see one that the formulas already gave. |
+| **Look at single cases, not just averages.** [The Margin Sets the Intelligence](../../../../research/gaming/margin-sets-player-intelligence.md) | Chris read individual games and found armies marching without rice. That one fix took wins from 93 to 135. |
+| **Rules run out.** [Rules Are Cached Search](../../../../research/rules-and-search.md) | Rules tuned beside each other absorb each other's changes, so a real improvement can read as neutral. |
+
+More than a hundred smaller rules, sorted by phase, are in the [build-tool lessons](../../../../method/re-controller-lessons.md).
+
+## Where it reaches
+- **Beyond games:** the same approach could apply to old business code such as COBOL: [translate exactly, then let the AI reason](../../../../research/transpilation-as-grounding.md#the-application-cobol-and-legacy-modernization). That is an argument so far, not something tried here.
+- **Planning and economics:** [Act, Commit, Price, Constrain](../../../../research/philosophy/dynamics/act-commit-price-constrain.md) · [NA1 Turn Economy](../../../../research/gaming/na1-turn-economy.md) · [One Evaluation Across Every Time Scale](../../../../research/gaming/phase-agnostic-evaluation.md)
+- **Game design:** [Randomness as Termination](../../../../research/gaming/n3-termination-and-randomization.md) · [The Dead-Verb Test](../../../../research/gaming/dead-verbs-mechanism-viability.md) · [KOEI AI across five games](../../../../research/gaming/koei-ai-combat-evolution.md)
+- **Same lessons, another game:** [risk-table-lab](../../../risk-table-lab/README.md), where a small solved version stands in for the cartridge
 
 ## Tags
-[nes](../../../../tags/nes.md) · [6502](../../../../tags/6502.md) · [mmc1](../../../../tags/mmc1.md) · [nobunagas-ambition](../../../../tags/nobunagas-ambition.md) · [reverse-engineering](../../../../tags/reverse-engineering.md) · [assembly](../../../../tags/assembly.md)
+[nes](../../../../tags/nes.md) · [6502](../../../../tags/6502.md) · [mmc1](../../../../tags/mmc1.md) · [nobunagas-ambition](../../../../tags/nobunagas-ambition.md) · [reverse-engineering](../../../../tags/reverse-engineering.md) · [assembly](../../../../tags/assembly.md) · [methodology](../../../../tags/methodology.md) · [grounding](../../../../tags/grounding.md)

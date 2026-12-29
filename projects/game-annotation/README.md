@@ -13,7 +13,7 @@ permalink: /projects/game-annotation/
 > but rarely explain what the code does at a **system** level: the data structures, state machines,
 > hardware tricks, and design intent. This series writes that higher layer.
 
-**Links:** [LLM Grounding Problem](../../research/llm-grounding-problem.md) ·
+**Links:** [NA1 project — why, findings, lessons](./nes/na1/README.md) · [LLM Grounding Problem](../../research/llm-grounding-problem.md) ·
 [Transpilation as a Grounding Strategy](../../research/transpilation-as-grounding.md) ·
 [Planner-LM Composites](../../research/planner-lm-composites.md) ·
 [LLM Agents Across Strategic Games](../../research/gaming/llm-agents-across-games.md) ·

@@ -25,3 +25,4 @@ permalink: /tags/grounding/
 - [LLM Agent Societies — Emergence World and "Worse Together"](../research/llm-agent-societies.md) — Researchers give LLM agents a town, a currency, energy meters and a constitution, then watch.
 - [When There Is No Oracle: LEST's Testing Rules and Ours](../method/lest-testing-vs-re-rules.md) — build a measure, then distrust it; four adopted rules
 - [Structure From Randomness — Rods, Discs and Converging Models](../research/structure-from-randomness.md) — Toss rods at random and most land near horizontal.
+- [NA1 — Nobunaga's Ambition (NES)](../projects/game-annotation/nes/na1/README.md) — A 1980s strategy game taken apart down to its formulas, with an AI doing most of the reading.
