@@ -63,3 +63,4 @@ permalink: /tags/game-theory/
 - [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md) — act / commit / price / constrain: each planning scope's job; MIRR as the bridge; NA1 evidence
 - [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md) — rules as cached search over bounded windows; the remainder needs search (Minesweeper, Sudoku, NA1, morality, P vs NP)
 - [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played full games of Risk on video, and two were read off the frames battle by battle.
+- [risk-table-lab](../projects/risk-table-lab/README.md) — A small Risk engine built to answer one question from a recorded game: can a careful player survive a violent table? It became a study in how to tell whether an AI-built player…

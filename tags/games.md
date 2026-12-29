@@ -94,3 +94,4 @@ permalink: /tags/games/
 - [Zelda on a Stock Commodore 64: a From-Scratch Port](../research/gaming/zelda-c64-port.md) — from-scratch NES Zelda port to a stock C64; the hardware gap and three ways to move a game
 - [LEST: Full-Screen 3D on a C64, Typed Instead of Drawn](../research/gaming/lest-c64-character-mode-3d.md) — character-mode raycaster on a stock C64, written with Claude
 - [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played full games of Risk on video, and two were read off the frames battle by battle.
+- [risk-table-lab](../projects/risk-table-lab/README.md) — A small Risk engine built to answer one question from a recorded game: can a careful player survive a violent table? It became a study in how to tell whether an AI-built player…

@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1143 questions on 246 pages — 1054 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1146 questions on 247 pages — 1057 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -1111,7 +1111,7 @@ title: "Open Questions Registry"
 - `20951c` L271 — What's the minimum information an AI needs about opponents' strategies to make good coalition decisions? Leader identification is easy in these games…
 - `b02917` L272 — Can the interest rate framework be formalized enough to serve as a meta-heuristic — an AI that explicitly models its effective interest rate and adju…
 - `0baeb6` L273 — Is the Stockfish NN eval + algorithmic search split sufficient for multiplayer, or does the search itself need to be learned?
-- `37008a` L274 — How much of the coalition behaviour (gang-up on the leader, kingmaking, stalemate) appears when every seat is a sophisticated player rather than a ga…
+- `aabeb8` L274 — How much of the coalition behaviour (gang-up on the leader, kingmaking, stalemate) appears when every seat is a sophisticated player rather than a ga…
 - `0fdacd` L275 — Relative position as objective function:
 - `dd5c63` L276 — Fudge factor analysis:
 - `752d4c` L277 — Cross-game generalization:
@@ -1148,10 +1148,15 @@ title: "Open Questions Registry"
 - `a93fd0` L85 — Yellow learnsets:
 
 ### [Gaming](../research/gaming/README.md)
-- `7da029` L157 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
-- `27fa1f` L158 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
-- `9248d2` L159 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
-- `a064de` L160 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
+- `7da029` L158 — Could a game be designed specifically as an economics teaching tool — making the price system, comparative advantage, and entrepreneurial judgment th…
+- `27fa1f` L159 — What would a 4X game look like with AI agents as advisors (cyborg model applied to gaming)?
+- `9248d2` L160 — Is there a formal relationship between game AI evaluation functions and utility theory? Both are trying to compress complex state into a scalar value.
+- `a064de` L161 — The simulation genre demonstrates computational irreducibility intuitively — could this be formalized into a teaching tool for the concepts in Comput…
+
+### [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md)
+- `12f74b` L126 — At what level of table aggression does conserving armies stop being the best policy in Risk?
+- `e811d2` L127 — Does holding a completed fixed set while leading lower the number of attacks a player receives?
+- `84d584` L128 — When a rival's continent must be broken, how often does waiting for a later player actually get it broken?
 
 ### [Catan — Perfect Play vs Board Odds vs Forced Win](../research/gaming/sim-channels/catan.md)
 - `ae0055` L124 — Does Forced Win's +13 from "never end a turn on more than 7 cards" survive against a baseline that already manages its hand?

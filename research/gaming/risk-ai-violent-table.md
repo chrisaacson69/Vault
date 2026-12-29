@@ -7,7 +7,7 @@ created: 2026-12-26
 
 **Source:** AI Play Games, "ChatGPT vs Claude vs Gemini vs Grok in Risk" (2026-12-09) — <https://www.youtube.com/watch?v=0MUsy_0896A>
 
-**Links:** [Risk — The Attrition Constant](./risk-attrition-odds.md) (the bystander arithmetic), [Risk — Perfect Play vs Board Odds](./sim-channels/risk.md) (attacks need a purpose; the engine this could test), [The Multiplayer Coalition Problem](./multiplayer-coalition-problem.md) (why a leader should be ganged up on), [`tools/risk-battle-odds.py`](../../tools/risk-battle-odds.py)
+**Links:** [Risk — The Attrition Constant](./risk-attrition-odds.md) (the bystander arithmetic), [Risk — Perfect Play vs Board Odds](./sim-channels/risk.md) (attacks need a purpose; the engine this could test), [The Multiplayer Coalition Problem](./multiplayer-coalition-problem.md) (why a leader should be ganged up on), [`tools/risk-battle-odds.py`](../../tools/risk-battle-odds.py), [risk-table-lab](../../projects/risk-table-lab/README.md) (the engine built from these games, and what it taught)
 
 ---
 
@@ -61,7 +61,7 @@ An earlier run of 200 replays on other dice gave 2.6 ± 3.0 and 3.5 ± 2.6. Our 
 - **No gang-up on the leader.** 48% of our battles hit the strongest rival, against 49% of the models'.
 - **Chris:** probably good enough in practice, since the game has enough variance that perfect play may not be needed. On a full map an eviction rarely comes at once: a position is picked away over several turns. That fits both missed kills, but was not tested.
 
-**Limits:** one game, finished by bots rather than chatbots, with no alliances. Neither side re-plans after bad dice, and the model's move is the battles it really fought, so its real rolls partly shaped it. Gains start from the real board each turn and do not add up to a game result. Game 2 was not run. The code is in `risk-table-lab` (local, no remote).
+**Limits:** one game, finished by bots rather than chatbots, with no alliances. Neither side re-plans after bad dice, and the model's move is the battles it really fought, so its real rolls partly shaped it. Gains start from the real board each turn and do not add up to a game result. Game 2 was not run. The code is in [`risk-table-lab`](../../projects/risk-table-lab/README.md).
 
 ## A second game, without personas
 
