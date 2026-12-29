@@ -5,7 +5,7 @@ created: 2026-12-29
 # Process Map: Every Rule, and What Enforces It
 > The rules for how an AI works here, sorted by the job each serves, with the strongest thing that enforces it today. Most are only written down, and one guard we counted on wasn't running.
 
-**Links:** [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) (the five jobs and the four strengths) · [Method](./README.md) · [What Keeps Coming Up](./lessons-across-projects.md) · [The Anchor Method](./anchor-method.md) · [The RE Build Tool](./re-controller.md) · [Vault manual](../CLAUDE.md) · [Project SDK](../projects/CLAUDE.md)
+**Links:** [How the Vault Works](./how-the-vault-works.md) (the overview) · [Running an Agent: Five Jobs and a Harness](./agent-run-control.md) (the five jobs and the four strengths) · [Method](./README.md) · [What Keeps Coming Up](./lessons-across-projects.md) · [The Anchor Method](./anchor-method.md) · [The RE Build Tool](./re-controller.md) · [Vault manual](../CLAUDE.md) · [Project SDK](../projects/CLAUDE.md)
 
 Chris: the vault "seems a bit scattered and it seems hard to make sure we are following the process each time." This page is the inventory. **It holds pointers, not rules:** the linked home is the rule, and a change goes there.
 

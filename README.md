@@ -6,7 +6,7 @@ A personal knowledge system for tracking projects, research, notes, and tasks â€
 
 This vault is a flat-file knowledge base. Every document is a markdown file. Documents link to each other with relative paths, forming a navigable graph rather than a rigid hierarchy. A tag system provides cross-cutting views across topics.
 
-The [INDEX](./INDEX.md) is the master map â€” start there.
+The [INDEX](./INDEX.md) is the master map. New here? Read [How the Vault Works](./method/how-the-vault-works.md) first: how something learned becomes an enforced rule, why the philosophy is here, and what doesn't work yet.
 
 ## Structure
 

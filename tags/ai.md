@@ -76,3 +76,4 @@ permalink: /tags/ai/
 - [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played full games of Risk on video, and two were read off the frames battle by battle.
 - [What Keeps Coming Up — Lessons on Working With AI Across Projects](../method/lessons-across-projects.md) — The projects here have little in common: a cartridge decompiler, a Risk player, a policy optimizer, a DJ tool.
 - [Process Map: Every Rule, and What Enforces It](../method/process-map.md) — The rules for how an AI works here, sorted by the job each serves, with the strongest thing that enforces it today.
+- [How the Vault Works](../method/how-the-vault-works.md) — An AI can produce work faster than anyone can check it.

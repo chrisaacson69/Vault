@@ -11,7 +11,7 @@ permalink: /tags/_index/
 - [65816](./65816.md) — 9 files
 - [agent-teams](./agent-teams.md) — 8 files
 - [agents](./agents.md) — 32 files
-- [ai](./ai.md) — 69 files
+- [ai](./ai.md) — 70 files
 - [assembly](./assembly.md) — 20 files
 - [atari-2600](./atari-2600.md) — 2 files
 - [audio-processing](./audio-processing.md) — 15 files
@@ -34,7 +34,7 @@ permalink: /tags/_index/
 - [economics](./economics.md) — 125 files
 - [education](./education.md) — 3 files
 - [entrepreneurship](./entrepreneurship.md) — 1 file
-- [epistemology](./epistemology.md) — 112 files
+- [epistemology](./epistemology.md) — 113 files
 - [ethics](./ethics.md) — 12 files
 - [externalities](./externalities.md) — 3 files
 - [fiction](./fiction.md) — 1 file
@@ -58,7 +58,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 36 files
+- [methodology](./methodology.md) — 37 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
@@ -86,5 +86,5 @@ permalink: /tags/_index/
 - [tools](./tools.md) — 6 files
 - [transcription](./transcription.md) — 1 file
 - [utility](./utility.md) — 2 files
-- [workflow](./workflow.md) — 7 files
+- [workflow](./workflow.md) — 8 files
 - [youtube](./youtube.md) — 19 files

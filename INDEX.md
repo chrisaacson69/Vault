@@ -7,7 +7,7 @@ permalink: /INDEX/
 # Vault Index
 > Master map of everything in the vault.
 
-**Last updated:** 2026-12-28 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
+**Last updated:** 2026-12-29 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
 
 ## Projects
 - [Batch Resize](./projects/batch-resize/README.md) — CLI image batch resizer (complete)
@@ -451,6 +451,7 @@ permalink: /INDEX/
 
 ## Method
 - [Method — a library of good procedure](./method/README.md) — how to run hard, agent-driven projects without drifting; living playbooks of warning signs and moves (career is one downstream consumer of this, not the parent)
+  - [How the Vault Works](./method/how-the-vault-works.md) — the overview for a first-time reader: how something learned becomes a rule and a check, one rule start to finish, why the philosophy is here, and what isn't enforced yet.
   - [Process Map](./method/process-map.md) — every rule for how an AI works here, by job and by what enforces it (tell, show, check, block), with a pointer to each home and the places where a page claims more than the code does
   - [What Keeps Coming Up](./method/lessons-across-projects.md) — eight lessons on working with AI that recurred across projects (NA1, Risk, Democracy 3, HeroClix, DJ tools, MOO1, Mappy), each linked to its cases
   - [The Anchor Method](./method/anchor-method.md) — drift is the enemy; the gate is the anti-drift anchor that *proves grounding*; install the strongest anchor your grounding allows and upgrade toward a hard gate as it crystallizes; the director owns recalibration via divergent-approach tournaments. Born from the NA1 decompiler.
