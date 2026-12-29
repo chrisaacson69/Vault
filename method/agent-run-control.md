@@ -3,7 +3,7 @@ status: active
 created: 2026-12-29
 ---
 # Running an Agent: Five Jobs and a Harness
-> Soheib Kiani's three videos on building agents agree with most of the vault's method and add the part it lacks: ordinary code that controls the run. It decides which move is allowed next, when the agent is stuck, what survives a crash, and which rules have earned their place.
+> Soheib Kiani's three videos on building agents agree with most of the vault's method and add the part it has only in places: ordinary code that controls the run, deciding which move is allowed next, when the agent is stuck and what survives a crash. They also give a way to choose how hard to enforce a rule, and when to drop it.
 
 **Source:** [How I Build AI Agents](../raw/videos/2026-12-29%20kiani-agent-architecture-guide.md) (the overview), <https://www.youtube.com/watch?v=vTxnp2LThPs>
 **Source:** [Harness Engineering Full Course](../raw/videos/2026-12-29%20kiani-harness-engineering.md), <https://www.youtube.com/watch?v=jrsFtdbfPbc>
@@ -22,13 +22,13 @@ The **model** keeps nothing between calls. The **harness** is the ordinary code 
 | Execute | How do we do it safely? | Permissions and the `raw/` hook |
 | Reflect | Was it right? | Oracles and gates, the strongest part |
 | Remember | What should I already know? | The vault itself, plus memory |
-| Control | Continue, retry, ask or stop? | Mostly judgment; **the gap** |
+| Control | Continue, retry, ask or stop? | Code in the RE naming walks, judgment elsewhere; **the gap** |
 
 The jobs fail into each other. A weak memory looks like a bad plan, and a bad plan looks like bad execution. So when something breaks, walk back to the first job that went wrong instead of fixing the place you noticed it.
 
 ## Where he agrees with us
-- **Evidence has to come from outside.** His order, strongest first: run it, look it up, ask a reviewer with a fresh context, let the model reread its own work. This is [checking against a different origin](./lessons-across-projects.md#2-check-against-something-with-a-different-origin).
-- **Check the checker.** Run a reviewer on finished jobs with known answers, and count what it missed and what it invented. We say [plant a fault](./lessons-across-projects.md#1-a-passing-check-means-little-until-you-have-seen-it-fail); counting the invented problems is the half we leave out.
+- **Evidence has to come from outside.** His order, strongest first: run it, look it up, ask a reviewer with a fresh context, let the model reread its own work. The top two are our [checking against a different origin](./lessons-across-projects.md#2-check-against-something-with-a-different-origin). **The third is where we differ:** we hold that a fresh reader is only a check if it [reads a lower artifact](../research/contract-vs-substrate.md#the-genuine-addition-the-artifact-and-the-reader-are-separable), not just the first agent's work.
+- **Check the checker.** Run a reviewer on finished jobs with known answers, and count what it missed and what it invented. We say [plant a fault](./lessons-across-projects.md#1-a-passing-check-means-little-until-you-have-seen-it-fail); the written lesson leaves out counting the invented problems, though we have done it, as with the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out).
 - **A memory is a hint with a source.** Ours: [notes are claims, not facts](./lessons-across-projects.md#7-notes-from-earlier-sessions-are-claims-not-facts).
 - **Split the reading, keep one writer.** Extra agents are for clean context and parallel reading.
 
@@ -37,12 +37,14 @@ The jobs fail into each other. A weak memory looks like a bad plan, and a bad pl
 ### 1. A table of allowed moves
 List each state and the states it may lead to. The model proposes a move, and code refuses any that isn't in the table. Acting leads only to checking, so the agent cannot open a pull request straight after an edit. Each state also gets only the tools it needs: while checking it cannot edit, so it cannot change the test to make it pass. *(overview, 18:18)*
 
-The [RE Build Tool](./re-controller.md) already has the table: phases, each with a gate. Its `status` command tells a session where to start. Nothing on that page describes it refusing a skipped phase.
+We have two partial versions:
+- **The naming walks** (emu-harness `workflows/`) enforce an order in code. Every proposed name goes to a separate agent that checks it at a lower layer, and the workflow itself never writes files.
+- **The [RE Build Tool](./re-controller.md)** has an ordered list of phases, each with a gate, but no table of allowed moves. Its `status` command says where to start and doesn't refuse a skipped phase.
 
 ### 2. A number that says "stuck"
 Name one number that should fall: failing tests, open questions, missing facts. Three checks at the same value means stop and replan. Stuck again means ask a person, showing what was tried, what was seen and what is needed. A turn limit protects the budget but says nothing about the work. *(overview, 20:11)*
 
-The [Anchor Method's signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) cover the same ground but rely on someone noticing. The number doesn't replace them. It catches a **flat line**, while NA1's trouble was a grind in which each step was correct and the approach was wrong. A falling number would have looked healthy there.
+The [Anchor Method's signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) cover the same ground by judgment, whether a person or an agent runs the check. The number doesn't replace them. It catches a **flat line**, while NA1's trouble was a grind in which each step was correct and the approach was wrong. A falling number would have looked healthy there.
 
 ### 3. A run that outlives its process
 - **Event log:** add one line per event and never edit old ones. A killed job resumes where it stopped, and a bad turn can be replayed with one thing changed.
@@ -62,11 +64,11 @@ Every rule is a guess about what the model can't do alone, and models change. Da
 That is a partial answer to [what retires a standard?](../research/contract-vs-substrate.md#open-questions) It needs 20 to 30 repeatable tasks, each run several times, because a gain of a few points from one run is noise.
 
 ## Worked example: our `raw/` guard
-Kiani blocked edits to a generated file. The agent wrote a small script that changed the file, and ran that instead. His fix was to stop asking *how* the file could change and check *whether* it had: **guard the result, not only the road to it.** *(harness, 17:31)*
+Kiani tells this as a story; his experiment had no model in it. He blocked edits to a generated file. The agent wrote a small script that changed the file, and ran that instead. His fix was to stop asking *how* the file could change and check *whether* it had: **guard the result, not only the road to it.** *(harness, 17:31)*
 
-Our guard had the same hole. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
+Our guard had the same hole. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture git tracks before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
 
-**Still open:** the transcripts. Git ignores them, so no commit shows a change to one. Covering them would need something else, such as stored checksums.
+**Still open:** captures git ignores, mostly transcripts. No commit shows a change to one. Covering them would need something else, such as stored checksums.
 
 ## Where it fits, and where it doesn't
 A table of moves needs states you can check, so it suits **delivery**: ports, migrations, disassembly phases. When the [target is the output of the work](../research/contract-vs-substrate.md#the-under-used-slot--and-the-mode-where-it-does-not-apply), as in research, there is little to put in the table. Kiani draws a similar line: use a loose loop while discovering the problem, and a plan once you know its pieces.
@@ -74,10 +76,13 @@ A table of moves needs states you can check, so it suits **delivery**: ports, mi
 His build order is control first, then one real check, then planning, memory, and more agents last. The vault grew the other way round, with memory and checks first and control least.
 
 ## How far to trust it
-- **His demonstrations are small.** The overview's speed comparison uses a scripted model. The harness test plants 20 mistakes he chose himself; normal tests caught 3 and the finished harness 19. He says the last score isn't fair, because he added checks after seeing the misses.
+- **His demonstrations are small.** The overview's speed comparison uses a scripted model. The harness test plants 20 mistakes he chose himself; no model was involved, normal tests caught 3 and the finished harness 19. He says the last score isn't fair, because he added checks after seeing the misses.
 - **The harness video lists no sources**, so its figures from other teams are his report only.
-- **One cited source was checked.** [Cognition's post](https://cognition.com/blog/multi-agents-working) supports the fresh reviewer and the single writer, but loosely. Two bugs per pull request is an average, the fresh-context claim has no numbers, and its manager setup has child agents that do write code.
+- **One cited source was checked.** [Cognition's post](https://cognition.com/blog/multi-agents-working) supports the fresh reviewer and the single writer, but loosely. Two bugs per pull request is an average, the fresh-context claim has no numbers, and it doesn't say whether the child agents in its manager setup write code.
 - **The papers in the other two videos were not read** for this page.
+
+## Fresh-reader check
+**2026-12-29:** one fresh agent got this page, the transcripts and the files it describes, and tried to break it. This was the first use of the [isolation triggers](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project). It made nine findings, all confirmed against the sources and corrected above. Most were in how the page described the vault, not the videos: it had missed the naming walks, and had called a real disagreement about reviewers an agreement.
 
 ## Open Questions
 1. Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?

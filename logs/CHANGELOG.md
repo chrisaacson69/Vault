@@ -19,6 +19,8 @@ created: 2026-07-20
 
 **Three isolation triggers added to the [project SDK](../projects/CLAUDE.md).** A fresh reader before a finding is published, a helper for questions that need many files, and a new session when the job changes or starts repeating itself. Chris: we have done these, but not as a habit. The five-file threshold is a guess, not a measurement.
 
+**First use of the isolation triggers.** A fresh agent tried to break [Running an Agent](../method/agent-run-control.md#fresh-reader-check) and made nine findings, all confirmed and corrected. The main one: the RE naming walks already enforce propose-then-verify in code, so a table of allowed moves is only partly new here.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

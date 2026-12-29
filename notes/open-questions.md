@@ -116,9 +116,9 @@ title: "Open Questions Registry"
 ## Open, by page
 
 ### [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md)
-- `4fcf13` L83 — Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?
-- `29ef43` L84 — Which vault projects have an honest falling number, and would it have flagged a past stall sooner than Chris did?
-- `42036a` L85 — Which CLAUDE.md rules would change nothing if removed? Answering that needs the set of repeatable tasks first.
+- `4fcf13` L88 — Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?
+- `29ef43` L89 — Which vault projects have an honest falling number, and would it have flagged a past stall sooner than Chris did?
+- `42036a` L90 — Which CLAUDE.md rules would change nothing if removed? Answering that needs the set of repeatable tasks first.
 
 ### [Data-First RE](../method/data-first-re.md)
 - `ca748b` L91 — Which DOS debugging stack gives watchpoints + scripting without building a front-end (DOSBox-X debugger, DOSBox-Staging, Ghidra + emulator bridge)? S…
