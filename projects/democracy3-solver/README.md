@@ -17,7 +17,7 @@ Chris wanted to see whether a game could be "solved" from its own data files wit
 - **Spending better beats taxing more.** At today's tax rates, moving the money around cuts unemployment from 38% to 22%, more than doubles the health score and turns a deficit into a surplus.
 - **Programs are not what their names say.** Military spending works mostly as a jobs program, and State Pensions as poverty relief. The same poverty relief is available for about $258 billion less.
 - **Maximizing one number wrecks the rest.** Cutting both programs gives a $311 billion surplus, with 65% unemployment and about 20 times the crime.
-- **Fixing crises first leaves fewer of them.** This is how Chris plays, and it held in every run. It was also recorded as better for overall welfare, but that did not survive a rerun (see the last table).
+- **Fixing crises first leaves fewer of them.** This is how Chris plays, and it held at all four optimizer settings tried. Whether it also gives better overall welfare depends on the settings (see the last table).
 
 These describe the game's model, not real countries. The simulator has been checked against a saved game, but not yet against an independent record of the game's own calculations. Debt and interest are not modelled yet either.
 
@@ -45,7 +45,7 @@ These describe the game's model, not real countries. The simulator has been chec
 | Lesson | What happened here |
 |---|---|
 | **A written decision is not an implemented one.** [Scope](https://github.com/chrisaacson69/democracy3-solver/blob/main/notes/scope.md#open-mechanics-homework--empirical-not-scope-decisions) | The notes said to use an average world economy. Every script used the saved game's weaker one instead, and nothing failed. |
-| **Rerun old numbers before repeating them.** | Checking this page on 2026-12-28 moved the pension saving from $293 to $258 billion. It also undid a headline: the crises-first plan was recorded at 2.98 against 2.90, but two reruns gave 2.80 against 2.78 and 2.15 against 2.65, depending on the optimizer's settings. |
+| **Rerun old numbers before repeating them.** [Findings](https://github.com/chrisaacson69/democracy3-solver/blob/main/notes/findings.md#crisis-first-leaves-fewer-crises-its-welfare-win-did-not-hold-up) | Checking this page on 2026-12-28 moved the pension saving from $293 to $258 billion. It also undid a headline: fixing crises first was recorded as better for welfare, but across four optimizer settings it won only twice. |
 | **Test files can leak data.** | A saved game sat in the public repo as a test file, though the game's other data was kept out. It was removed from the whole history. |
 
 Chris set the question, brought the experience of playing, and asked about results that looked odd. The AI built the simulator and optimizers and measured the answers. That is the split in [The Cyborg Model](../../research/cyborg-model.md).
