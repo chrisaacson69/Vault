@@ -33,7 +33,7 @@ permalink: /INDEX/
 - [Sci-Fi Trading Voyage](./projects/sci-fi-trading-voyage/README.md) — trade-route calculator: ranks two-stop round trips by profit/hr from a 25-stop price + coordinate snapshot; the next step is fleet selection under a 100 CP cap (active)
 - [bw-combat-matrix](./projects/bw-combat-matrix/README.md) — Brood War equal-cost counter matrix: .dat-decoded stats (BWAPI-verified), OpenBW damage rules, Lanchester square-law efficiency per unit pair; a matchup-specific [BattleValue](./research/gaming/battle-value.md) specimen (active)
 - [risk-table-lab](./projects/risk-table-lab/README.md) — Risk engine, exact endgame tables and a self-taught two-player network; why it was built and seven lessons on working with AI (active)
-- [democracy3-solver](./projects/democracy3-solver/README.md) — "solve" Democracy 3 by extracting its CSV game-data model into a faithful equilibrium simulator, then optimizing policy vectors (LP/MILP) for max vote share (active)
+- [Democracy 3 Solver](./projects/democracy3-solver/README.md) — the game's own data files turned into a simulator plus an optimizer that finds the policies for a chosen goal; why, findings, and lessons on working with AI (active)
 - [Triangular Arbitrage](./projects/triangular-arbitrage/README.md) — currency & crypto arbitrage (DeFi/Solana path under investigation)
 - [OOP Neurons](./projects/oop-neurons/README.md) — object-oriented neural network on GPU; neurons as proper objects; exploring what OOP reveals vs matrix multiplication (concept)
 - [pygone](./projects/pygone/README.md) — a 4 KB chess engine watched and torn down; inverse of the decompiler work (readable Python → 4096-byte blob) (active)

@@ -11,7 +11,7 @@ permalink: /projects/game-annotation/nobunaga/
 **Repo:** [`na1-decompiler`](https://github.com/chrisaacson69/na1-decompiler) *(public)* · [analysis site](https://chrisaacson69.github.io/na1-decompiler/) · **Sibling path:** `../na1-decompiler` · **Start at:** its `CONTEXT.md`, then `ROADMAP.md`
 **Depends on:** `koei-nes` (family engine) → `emu-harness` (emulator, decompiler engine, gates)
 
-**Links:** [What Keeps Coming Up — lessons across projects](../../../../method/lessons-across-projects.md) · [NA1 — A Game-Design Crucible](../../../../research/gaming/nobunaga-crucible.md) (the game-design ideas it sparked) · [NES](../README.md) · [KOEI tools](../../koei/README.md) · [Game Annotation](../../README.md) · [Lowering Atlas](./lowering-atlas/README.md) · [project SDK](../../../CLAUDE.md)
+**Links:** [Democracy 3 project — why, findings, lessons](../../../democracy3-solver/README.md) · [What Keeps Coming Up — lessons across projects](../../../../method/lessons-across-projects.md) · [NA1 — A Game-Design Crucible](../../../../research/gaming/nobunaga-crucible.md) (the game-design ideas it sparked) · [NES](../README.md) · [KOEI tools](../../koei/README.md) · [Game Annotation](../../README.md) · [Lowering Atlas](./lowering-atlas/README.md) · [project SDK](../../../CLAUDE.md)
 
 ## Why it exists
 The [series](../../README.md) began as a stress test: can an AI explain old game code as a system, not just line by line? Tracing this game by hand had failed years earlier. The reason turned out to be hidden: most of the game is not the console's own machine code but a private bytecode, run by a small interpreter on the cartridge. Nobody could read it without first building something to translate it.

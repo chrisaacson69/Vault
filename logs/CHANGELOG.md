@@ -17,6 +17,8 @@ created: 2026-07-20
 
 **[What Keeps Coming Up](../method/lessons-across-projects.md)** gathers the eight lessons on working with AI that turned up in two or more projects.
 
+**[Democracy 3 Solver](../projects/democracy3-solver/README.md)** rewritten in the same form, with its headline numbers rerun. The build-status detail it held is in the repo's `README.md` and `notes/`.
+
 **Game 1 of the violent Risk table replayed with our own player.** [The review](../research/gaming/risk-ai-violent-table.md#game-1-replayed-with-a-pricing-player) puts a move-pricing player in the model's seat on all 56 turns. It gained about 4 win-chance points a turn, most of all where Grok (turn 21) and GPT (turn 25) passed up eliminating DeepSeek. It overreached on two late turns. Chris: probably good enough in practice, given the variance.
 
 ## 2026-12-26

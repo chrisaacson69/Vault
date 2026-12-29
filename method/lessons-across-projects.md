@@ -58,7 +58,7 @@ created: 2026-12-28
 ## Can you trust the record?
 
 ### 7. Notes from earlier sessions are claims, not facts
-- **Democracy 3:** the design notes said one thing about the economy and every script did another, so [every result until then had used the wrong setting](../projects/democracy3-solver/README.md#goals).
+- **Democracy 3:** the design notes said one thing about the economy and every script did another, so [every result until then had used the wrong setting](../projects/democracy3-solver/README.md#what-it-taught-about-working-with-ai).
 - **DJ tools:** "ffmpeg is blocked" was believed for two days. [Only a companion program was](../research/dj-library-extraction.md#lesson-9).
 - **Mappy:** two of the three "false" routines on the to-fix list [were real](./re-controller.md#first-revisit-mappy-2026-10-26).
 

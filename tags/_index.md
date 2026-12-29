@@ -58,7 +58,7 @@ permalink: /tags/_index/
 - [mathematics](./mathematics.md) — 39 files
 - [meta-musing](./meta-musing.md) — 18 files
 - [metaphysics](./metaphysics.md) — 2 files
-- [methodology](./methodology.md) — 33 files
+- [methodology](./methodology.md) — 34 files
 - [mmc1](./mmc1.md) — 2 files
 - [morality](./morality.md) — 70 files
 - [music](./music.md) — 16 files
