@@ -74,6 +74,16 @@ It needs Node.js, git and Python. `--check` tests without changing anything.
 
 The command says whether this pointer is there, but never edits that file.
 
+**Two kernel rules (added 2026-12-30).** Add to section 1 of the same file, by hand; the command doesn't look for them:
+
+> **Notes from earlier sessions are claims, not facts.** Before a result depends on one, recheck it
+> against the code or data where you can. After a fix, measure again and keep the correction beside the
+> old claim. *Source: `Vault/method/lessons-across-projects.md`, lessons 7 and 8.*
+>
+> **A passing check means little until you have seen it fail.** When you build a check, or a finding
+> rests on one, plant a fault and watch it get caught. Zero cases checked is a failure. *Source: same
+> page, lesson 1.*
+
 **Then try it for real, in a new session.** The command shows that the hooks work and are registered, not that Claude
 Code calls them. Create a throwaway file under `raw/`, ask Claude to edit it, and check that the edit is refused. Then
 delete the file. For the fresh-read hook, ask for three trivial background commands one at a time: the third should be stopped.

@@ -40,10 +40,14 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
   (e.g. ROM RE: turn-based = walkable call tree vs real-time = data-driven dispatch). [[feedback_architecture_first_re]]
 - **RE is multi-pass compilation, backwards:** scan → symbol-table → link → typecheck. A `.toml`/registry IS
   the symbol table; everything downstream points at it. Pipelines: the walks (emu-harness `PHASES.md` §5, `workflows/`; a title's `walk-context.json`).
+  Before RE work, run `py -3.14 -m emu_harness status <project>` and start at the phase it marks: the first one not
+  done, stale or reopened. Its gate must pass before you move on. Apply new names only if regeneration shows pure
+  renames (`PHASES.md`).
 - **Reuse/convert > rebuild; one source of truth.** Drift = re-derivation; the cure is point-to-artifact
   (eviction + registration are the twin janitors). Transpile weak formal languages to a grounded one to verify.
 - **Single writer + verifier; coordinator holds context** and injects a curated working-set to subagents.
-  Mechanical work → a script, no agents. Genuinely unknown reads → agents, each with a focused task. If the pieces are
+  Mechanical work → a script, no agents. Genuinely unknown reads → agents, each with a focused task. Keep each task small, and
+  when one step feeds another, pass on the result, not the transcript. If the pieces are
   independent, run them in parallel, throttled in waves. **When the hourly usage limit is the bottleneck, run them one
   after another instead:** parallel agents hit the limit quickly, so they save little time. That is the case on
   Chris's current subscription.
@@ -74,6 +78,11 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
 - **Trust what a tool does, not what its documentation says.** Before relying on its output, test it against a lower
   layer or cases with known answers. A wrong translator makes wrong results look solid.
   [[feedback_documented_vs_actual_behavior]]
+- **Doubt a welcome number as hard as an unwelcome one.** Confirm a measured gain on cases that weren't used to choose
+  or tune anything. Once a case has helped choose, it is a tuning case. [Why](../method/lest-testing-vs-re-rules.md#the-four-rules).
+- **A reference that will grade a result never feeds it.** Keep it out of the work until the result is done. If they
+  disagree, the lower artifact decides, and it may show the reference was wrong.
+  [Why](../method/re-controller.md#decisions-chris-2026-10-26).
 - **Label as you go is a GOAL, not cleanup** — name every address/table/var back into the registry before
   session end.
 - **Zero yield is a wrong-path signal, not a call for more effort.** A search, walk or probe that keeps returning

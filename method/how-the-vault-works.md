@@ -52,10 +52,10 @@ Most of the projects are games, because a game often has a right answer to check
 - **Someone who knows the subject has to look.** Chris read single games and saw the AI player sending [armies out without rice](./lessons-across-projects.md#6-look-at-real-cases-with-someone-who-knows-the-subject). Fixing that took its wins from 93 to 135 of 240.
 
 ## What doesn't work yet
-From the [process map](./process-map.md), as of 2026-12-29:
+From the [process map](./process-map.md), as of 2026-12-30:
 
 - **Most rules rely on the AI following them.** Of 45, 17 are only written down and 14 are shown by example. Ten are checked, but six of those only when someone starts the check. Four are blocked, each only in part.
-- **Some rules may never be seen.** 11 of the 45 are read only if someone opens their page.
+- **Most rules arrive only with their folder or skill.** 11 of the 45 load in every session. In a session started elsewhere, the rest depend on the AI following an instruction to read them.
 - **Knowing when to stop, retry or ask is the weakest area.** One case is now caught automatically: after two background runs with no new direction, another long one waits for [a fresh agent to read the record](./agent-run-control.md#worked-example-catching-a-wrong-approach). The rest is judgment.
 - **Setup doesn't travel by itself.** Each computer needs [one command](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) to install and test the hooks. Only one has been done.
 - **Some protection is partial.** A change to a transcript kept out of git is noticed at the next commit, but there is no copy to restore. The check for an independent review confirms only that a note exists, not that the review was any good. The index's length is checked, but nothing notices when an entry no longer matches its page.

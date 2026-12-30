@@ -79,7 +79,7 @@ The `raw/` folder holds unprocessed source material — Web Clipper articles, PD
 2. **Decide where it belongs** — new research page, addition to existing page, or note.
 3. **Create or update wiki pages** — extract entities, concepts, and arguments into proper vault pages with cross-links.
 4. **Update the index** — add new pages to INDEX.md.
-5. **Update tag indexes** — ensure tag files have back-links for any new pages.
+5. **Update tag indexes** with the tools (rule 3 below).
 6. **Log the ingest** — note what was processed and what pages were created/updated.
 
 A single raw source may touch 5-15 wiki pages. The raw file itself is never modified — it's the source of truth. **This is partly enforced:** a hook blocks the edit tools and the commit check rejects changes to tracked captures (new files are allowed — that's capture). See the Grounding Discipline section above.
@@ -103,10 +103,10 @@ Reproducibility is preserved the right way: the anonymized protocol plus the sou
 ### How Claude Should Work With This Vault
 
 1. **Always check INDEX.md first** when looking for existing content — it's the master map.
-2. **Cross-link aggressively** — when creating or updating a file, link it to related files and update their link sections too.
-3. **Maintain tag indexes** — when tagging a file, ensure the corresponding tag file in `/tags/` has a back-link.
+2. **Cross-link aggressively** — when creating or updating a file, link it to related files and update their link sections too. Links and section links in pages must resolve; the commit check rejects new broken ones.
+3. **Derive tag indexes; don't add back-links by hand.** Set the page's `## Tags` section, then follow steps 4 and 5 of [`/vault-sync`](./.claude/skills/vault-sync/SKILL.md), which also cover a new tag.
 4. **Keep INDEX.md current** — add new files to the index when they're created, one line each: **300 characters of visible text at most**. Detail goes in the page. The commit check enforces both.
-5. **Prefer updating over duplicating** — search for existing notes, *and existing tools/skills/artifacts*, before creating new ones. This is the vault-page-and-tooling instance of the Grounding Discipline above (reuse/convert beats rebuild). An addition that doesn't update the index (rule 4) is net-negative: it adds search cost without adding *findable* capability.
+5. **Prefer updating over duplicating** — search for existing notes, *and existing tools/skills/artifacts*, before creating new ones. This is the vault-page-and-tooling instance of the Grounding Discipline above (reuse/convert beats rebuild). An addition that doesn't update the index (rule 4) is net-negative: it adds search cost without adding *findable* capability. Keep each skill to one job, and save logic you would otherwise write twice as a script.
 6. **Use consistent formatting** — follow the front matter and conventions above.
 7. **Log sessions when significant** — if a conversation covers substantial ground, offer to create a log entry.
 8. **Keep pages lean** — overview/README pages should be ~60-80 lines of summaries and pointers. Full arguments, reading lists, and detailed analysis go in sub-pages. Point, don't dump.

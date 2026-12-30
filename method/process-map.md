@@ -12,11 +12,12 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 ## How to read it
 - **Tell:** written only. **Show:** a template, example or skill step walks you through it. **Check:** code inspects the result. **Block:** code refuses the action.
 - **Auto** means the check runs by itself. **By hand** means someone has to start it.
-- **Loads** says when a session sees the rule: *always* (kernel), *vault*, *projects* (that folder's `CLAUDE.md`), *skill* (while it runs), or *opened* (only if someone opens the page).
+- **Loads** says when a session sees the rule: *always* (kernel), *vault*, *projects* (that folder's `CLAUDE.md`), *skill* (while it runs), or *opened* (only if someone opens the page; none at present). Where a row lists two homes, the first is what a session sees and the second is the detail.
 
 ## What it shows
 - **45 rules: 17 tell, 14 show, 10 check, 4 block.** Of the 10 checks, 4 run by themselves, and all four blocks cover only part of their rule.
-- **9 load in every session.** 11 are seen only if someone opens the page.
+- **11 load in every session, and none is seen only by opening its page.** Eleven were until 2026-12-30, when each got a line in the kernel, a `CLAUDE.md` or a skill. That makes them visible, not enforced.
+- **The other 34 arrive with their folder or skill** (12 vault, 18 projects, 4 skill), or when a session follows the kernel's instruction to read the folder's rules.
 - **Control is the weakest job.** One of its rules is enforced automatically: after two background runs with no new direction, a third is stopped until there is a [fresh read](./agent-run-control.md#worked-example-catching-a-wrong-approach) or the agent marks it short. The check on phase order exists only for the RE projects and has to be run.
 - **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures (git-ignored ones too) and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
 - **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
@@ -32,7 +33,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Classify the problem before choosing the method | Show (RE only) | kernel; [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | always |
 | Fix the foundation; don't special-case a demo | Tell | kernel | always |
 | Name the blocker before building an expensive tool | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
-| Start a project with a goal, the strongest check available and a tool registry | Show | [Anchor Method](./anchor-method.md#the-kickoff-checklist-what-a-new-project-installs-on-day-one) | opened |
+| Start a project with a goal, the strongest check available and a tool registry | Show | `new-project` skill; [Anchor Method](./anchor-method.md#the-kickoff-checklist-what-a-new-project-installs-on-day-one) | skill |
 | Use a helper when a question needs more than about five files | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 
 ## Execute: how do we do it safely?
@@ -42,26 +43,26 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Keep employer material out of the public repo | Block (only `raw/work/`) | [vault manual](../CLAUDE.md#-the-vault-repo-is-public--raw-is-not-exempt) | vault |
 | One writer; the coordinator holds context and checks last | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Scripts do mechanical work; agents do only the unknown part | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
-| Give helpers small tasks; pass results, not transcripts | Tell | [Building Swarms](./swarm-construction-rules.md#the-rules-translated) | opened |
+| Give helpers small tasks; pass results, not transcripts | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [Building Swarms](./swarm-construction-rules.md#the-rules-translated) | projects |
 | Run independent reads in parallel, or one after another when the usage limit is the bottleneck | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Use logical repo names, never absolute paths | Check, by hand (project pages only) | kernel; [vault manual](../CLAUDE.md#grounding-discipline--read-first-non-negotiable) | always |
 | Derive a file's location; don't hardcode it | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Commit to master, and push before stopping | Tell | [vault manual](../CLAUDE.md#git--commit-straight-to-master-and-push-before-you-stop) | vault |
 | Resolve merge conflicts by class; regenerate derived files | Show | [Multi-Machine Sync](../notes/vault-multi-machine-sync.md#conflict-taxonomy--resolve-by-class-not-file-by-file) | vault |
 | Register each project fully, with a remote from the start | Check, by hand | `new-project` skill | skill |
-| Build small reusable skills; save repeated logic as scripts | Show | [Skill Engineering](../notes/claude-code-skill-engineering.md) | opened |
+| Build small reusable skills; save repeated logic as scripts | Show | [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault); [Skill Engineering](../notes/claude-code-skill-engineering.md) | vault |
 
 ## Reflect: was it right?
 | Rule | Strength | Home | Loads |
 |---|---|---|---|
 | An empty or failed result is not evidence | Tell | kernel | always |
 | Check against a different, lower source, not a second opinion | Block, in part (a naming walk won't start without a lower layer; one mode skips the separate checker) | kernel; [lesson 2](./lessons-across-projects.md#2-check-against-something-with-a-different-origin) | always |
-| Trust no check until a planted fault makes it fail | Show | [lesson 1](./lessons-across-projects.md#1-a-passing-check-means-little-until-you-have-seen-it-fail) | opened |
+| Trust no check until a planted fault makes it fail | Show | kernel; [lesson 1](./lessons-across-projects.md#1-a-passing-check-means-little-until-you-have-seen-it-fail) | always |
 | Before publishing a finding, have a fresh agent try to break it | Check, auto (only that a new `method/` or `research/` page has a note, not that the check was done well) | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Search as hard for the case against as for the case for | Tell | kernel | always |
-| Doubt a welcome number; confirm it on cases not used for tuning | Tell | [the four rules](./lest-testing-vs-re-rules.md#the-four-rules) | opened |
-| A reference grades finished work and never feeds it | Tell | [RE Build Tool](./re-controller.md#decisions-chris-2026-10-26) | opened |
-| Apply new names only if regeneration shows pure renames | Check, by hand | emu-harness `PHASES.md` | opened |
+| Doubt a welcome number; confirm it on cases not used for tuning | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [the four rules](./lest-testing-vs-re-rules.md#the-four-rules) | projects |
+| A reference grades finished work and never feeds it | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [RE Build Tool](./re-controller.md#decisions-chris-2026-10-26) | projects |
+| Apply new names only if regeneration shows pure renames | Check, by hand | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); emu-harness `PHASES.md` | projects |
 | Trust what a tool does, not what its documentation says | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 
 ## Remember: what do we keep, and can we find it?
@@ -70,14 +71,14 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | Index every new page | Check, auto | [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault) | vault |
 | Keep index entries short; detail goes in the page | Check, auto | [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault) | vault |
 | Keep pages lean: point, don't dump | Show | kernel; [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault) | always |
-| Links and section links must resolve | Check, auto | [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) | opened |
+| Links and section links must resolve | Check, auto | [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault); [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) | vault |
 | Link both ways; tie a general idea to its evidence | Check, by hand (ledgers only) | [Specimen & Thesis](./specimen-and-thesis.md) | vault |
-| Derive tag indexes with the tools | Check, by hand | [tools README](../tools/README.md#vault-tagindexpy--regenerate-the-tag-reverse-indexes-the-derive-indexes-half) | opened |
+| Derive tag indexes with the tools | Check, by hand | [vault manual](../CLAUDE.md#how-claude-should-work-with-this-vault); [tools README](../tools/README.md#vault-tagindexpy--regenerate-the-tag-reverse-indexes-the-derive-indexes-half) | vault |
 | Search the open questions before filing something as new | Show | [vault manual](../CLAUDE.md#grounding-discipline--read-first-non-negotiable) | vault |
 | Record a fact's cause, or don't record it | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Bring project findings back to the vault | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Memory indexes hold pointers; promote, then evict | Show | [vault manual](../CLAUDE.md#memory-subsystem--how-to-derive--maintain-it-the-os-scheduler) | vault |
-| Treat old notes as claims; keep the correction beside the claim | Tell | [lessons 7 and 8](./lessons-across-projects.md#can-you-trust-the-record) | opened |
+| Treat old notes as claims; keep the correction beside the claim | Tell | kernel; [lessons 7 and 8](./lessons-across-projects.md#can-you-trust-the-record) | always |
 | A page built from a capture names its `raw/` path | Show | `vault-ingest` skill | skill |
 
 ## Control: continue, retry, ask, stop or hand off?
@@ -87,7 +88,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 | When stuck or finding nothing, stop and question the premise | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) | projects |
 | Before another long run with no new direction, have a fresh agent read the record | Block, in part (only background runs, where the user-level hook is installed; it takes the agent's word on what is short and that Chris saw the answer) | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | One task per session; write a next-session entry and start fresh | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
-| Do phases in order; rerun a gate when its tools change | Check, by hand (RE projects only) | [RE Build Tool](./re-controller.md#half-2--the-phase-plan) | opened |
+| Do phases in order; rerun a gate when its tools change | Check, by hand (RE projects only) | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [RE Build Tool](./re-controller.md#half-2--the-phase-plan) | projects |
 | Get Chris's go-ahead before bulk pages, outside actions or unattended edits | Show | the skills that do them | skill |
 
 ## Where a page claims more than the code does
@@ -109,7 +110,7 @@ None known. Two were settled on 2026-12-29:
 - **Memory-only rules:** three rules existed only in memory notes on one machine. They are now in the SDK.
 
 ## Limits
-One agent made the inventory, and the hooks, settings, walk code and claims above were checked by hand. **Fresh-reader check, 2026-12-29:** a second agent tried to break the page before it was published and raised twelve points, all accepted and corrected, two of them judgment calls. Labels on the *opened* rows are the least checked. A borderline case went to the weaker label. Career material was not read.
+One agent made the inventory, and the hooks, settings, walk code and claims above were checked by hand. **Fresh-reader check, 2026-12-29:** a second agent tried to break the page before it was published and raised twelve points, all accepted and corrected, two of them judgment calls. Labels on the eleven rows that were *opened* until 2026-12-30 are the least checked. A borderline case went to the weaker label. Career material was not read.
 
 ## Tags
 [methodology](../tags/methodology.md) · [workflow](../tags/workflow.md) · [agents](../tags/agents.md) · [ai](../tags/ai.md)

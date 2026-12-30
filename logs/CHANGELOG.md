@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-30
+
+**Eleven rules moved to where a session will see them.** The [process map](../method/process-map.md) listed them as seen only by opening their page. Two are now in the kernel, five in the [project SDK](../projects/CLAUDE.md), three are in the [vault manual](../CLAUDE.md) and one is in the `new-project` skill. They are visible, not enforced. The manual's old wording on tag back-links, which read as if they were kept by hand, was replaced. In one test, a new session given notes with a false claim rechecked the data, corrected the note and planted faults in the check it wrote. There was no run without the new rules to compare, so this shows the behaviour, not its cause. Other computers need the [two kernel rules](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) added by hand.
+
 ## 2026-12-29
 
 **Ingest: Soheib Kiani on building agents.** [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md), from three videos captured to `raw/videos/`. Chris: it confirms a lot of what we have learned and adds structure to make it work together. New to the vault are a table of allowed moves, a numeric "stuck" rule, crash recovery, and *tell, show, check, block*. It also records that the `raw/` hook doesn't cover shell commands; the commit check now covers that (next entry). The [three-layer page](../research/karpathy-three-layer-method.md) got a dated note that the hook it asks for exists.

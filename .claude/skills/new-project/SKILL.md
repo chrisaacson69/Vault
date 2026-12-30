@@ -49,6 +49,10 @@ case- and punctuation-insensitively (`batch-resize` finds `batch_resize`), but n
 
 1. **Local repo** at `../<name>` (sibling of the vault). `git init`; write `CLAUDE.md` (app-local rules,
    referencing the kernel + the SDK), `.gitignore`, `README.md`; first commit.
+   In the README, say in one sentence what the project is and what it is accountable to, name the strongest
+   check available now, and start a list of tools built. If a real check exists, enforce it from the start;
+   if not, say so and keep a decision log.
+   ([Kickoff checklist](../../../method/anchor-method.md#the-kickoff-checklist-what-a-new-project-installs-on-day-one))
 2. **GitHub remote — immediately.** Default **public**, matching every existing repo. Creating a repo is
    outward-facing and hard to undo, so *confirm with Chris before running it*:
    `gh repo create <name> --public --source=. --remote=origin --push`
