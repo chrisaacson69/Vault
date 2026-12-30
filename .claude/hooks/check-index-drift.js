@@ -26,7 +26,7 @@ process.stdin.on('end', () => {
 
   let porcelain = '';
   try {
-    porcelain = execSync('git status --porcelain', { cwd: root, encoding: 'utf8' });
+    porcelain = execSync('git status --porcelain -uall', { cwd: root, encoding: 'utf8' });
   } catch {
     process.exit(0); // not a git repo / git unavailable — say nothing
   }

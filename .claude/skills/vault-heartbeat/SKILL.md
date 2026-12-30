@@ -95,6 +95,8 @@ Two known false positives — exclude both or they re-report forever:
 - The rate is the health metric here, not any single entry.
 - Read `logs/fresh-read.log` too, if it exists. Report how many runs were stopped, marked `short` or skipped, and flag any `short` run that wasn't.
 
+- Run `py -3 tools/setup-hooks.py --check` (it changes nothing) and report any line that isn't `ok`. A hook that isn't installed fails silently.
+
 #### 1g. Config-Load Canary Integrity (detects the silent-load failure)
 **First check that the kernel `~/.claude/CLAUDE.md` has a canary table.** `~/.claude` doesn't sync, so a machine may not
 have one. If it doesn't, report "canary: not set up on this machine" and skip this check; that is neither PASS nor FAIL.

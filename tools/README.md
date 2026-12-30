@@ -77,6 +77,22 @@ was answered, not that the check was done well,** and it doesn't notice new find
 clone: 18 of 18 right. Replayed on 350 commits since 2026-10-01, it would have asked about 62 pages, about five a week.
 If "not needed" turns up on pages that do state findings, the check has become a formality.
 
+## setup-hooks.py — install and test the hooks on a computer
+
+`~/.claude` doesn't sync, so each computer needs the vault's three hooks installed once: `protect-raw.js`,
+`fresh-read.js` and `check-index-drift.js`. This does it, repairs entries left by an old vault path, turns on the
+commit check, and feeds each hook one case it must catch and one it must leave alone.
+
+```
+py -3 tools/setup-hooks.py            # install or repair, then test
+py -3 tools/setup-hooks.py --check    # test only; exit 1 if anything is missing or broken
+```
+
+Other settings and hooks are kept, and the old file is copied first. It stops without touching anything if the
+settings file isn't valid JSON. **It can't show that Claude Code calls the hooks;** that takes a
+[live test](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29). It reports a missing kernel pointer but doesn't add it. Tested 2026-12-29 on Windows only, with
+throwaway settings: 18 cases, plus 6 deliberately broken hooks, all caught.
+
 ## vault-fix-links.py — repair broken links by unique-basename match
 
 Most broken links are path-depth bugs or moved files where the target still exists under the

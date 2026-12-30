@@ -54,23 +54,16 @@ knows where it is.
 
 A session started outside the vault doesn't use the vault's `.claude/settings.json`, so its hooks don't work there
 ([what was found](../method/process-map.md#what-it-shows)). Two pieces in `~/.claude/` fix that. That folder doesn't sync,
-so **do this once on each machine**, with your own absolute path for `<vault>`, written with forward slashes.
+so **do this once on each machine**, and again if the vault folder moves.
 
-**Hooks.** Add this key to `~/.claude/settings.json` and leave the rest of the file alone:
+**Hooks.** Run this from the vault. It adds the three hooks to `~/.claude/settings.json`, keeps every other setting,
+saves a copy of the old file, and tests each hook ([details](../tools/README.md#setup-hookspy--install-and-test-the-hooks-on-a-computer)):
 
-```json
-"hooks": {
-  "PreToolUse": [
-    { "matcher": "Edit|Write|MultiEdit|NotebookEdit",
-      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/protect-raw.js"] } ] },
-    { "matcher": "Bash|PowerShell",
-      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/fresh-read.js"] } ] }
-  ],
-  "Stop": [
-    { "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/check-index-drift.js"] } ] }
-  ]
-}
 ```
+py -3 tools/setup-hooks.py          # Mac or Linux: python3 tools/setup-hooks.py
+```
+
+It needs Node.js, git and Python. `--check` tests without changing anything.
 
 **Kernel pointer.** Add to the Routing section of `~/.claude/CLAUDE.md`:
 
@@ -79,9 +72,11 @@ so **do this once on each machine**, with your own absolute path for `<vault>`, 
 > `<vault>/CLAUDE.md`; any project, including repos outside the vault, `<vault>/projects/CLAUDE.md`. For which rules
 > exist and what enforces them, see `<vault>/method/process-map.md`.
 
-**Test it, and again if the vault moves.** A wrong path fails quietly and the edit goes through. Create a throwaway
-file under `raw/`, ask Claude to edit it, and check that the edit is refused. Then delete the file.
-For the fresh-read hook, ask Claude to start three trivial background commands one at a time: the third should be stopped.
+The command says whether this pointer is there, but never edits that file.
+
+**Then try it for real, in a new session.** The command shows that the hooks work and are registered, not that Claude
+Code calls them. Create a throwaway file under `raw/`, ask Claude to edit it, and check that the edit is refused. Then
+delete the file. For the fresh-read hook, ask for three trivial background commands one at a time: the third should be stopped.
 
 The session-start hook is left out on purpose: it takes the start folder as the vault.
 
@@ -158,7 +153,7 @@ and the area's store carries the specifics. Tiers: this router → area indexes 
 
 1. Create the directory in §1.
 2. Write `MEMORY.md` from the §5 seed (just the two always-on facts + empty Areas list).
-3. Add the user-level hooks and kernel pointer (§1b), and test them.
+3. Add the kernel pointer and run `tools/setup-hooks.py` (§1b), then try both in a new session.
 4. As findings appear, mint topic files (§3) and register each as a one-line pointer in its area index
    (§4) — **never** in `MEMORY.md`. Create an area index the first time an area gets a finding.
 5. The committed vault is the deep store: a cold memory can be **re-grown** by reading `INDEX.md` and

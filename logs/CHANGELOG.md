@@ -39,6 +39,8 @@ created: 2026-07-20
 
 **A check for work going in circles.** A third background run with no commit, fresh read or real message from Chris is now stopped until a fresh agent has read the record, or the agent marks the run short. [Why, the trials and their limits](../method/agent-run-control.md#worked-example-catching-a-wrong-approach); the rule is in the [project SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project). Tested live on one machine; [setup for others](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29).
 
+**One command installs and tests the hooks.** [`tools/setup-hooks.py`](../tools/README.md#setup-hookspy--install-and-test-the-hooks-on-a-computer) replaces the hand edit on each computer. Writing its tests showed that the index reminder missed a new page in a new folder; fixed.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.
