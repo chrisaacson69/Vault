@@ -41,6 +41,8 @@ created: 2026-07-20
 
 **One command installs and tests the hooks.** [`tools/setup-hooks.py`](../tools/README.md#setup-hookspy--install-and-test-the-hooks-on-a-computer) replaces the hand edit on each computer. Writing its tests showed that the index reminder missed a new page in a new folder; fixed.
 
+**Transcripts kept out of git are now checked too.** The commit check [fingerprints them on each machine](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) and rejects a commit after one was changed or deleted. It notices; it can't restore.
+
 ## 2026-12-28
 
 **Projects now say why, what was found, and what it taught.** First two: [risk-table-lab](../projects/risk-table-lab/README.md) and [NA1](../projects/game-annotation/nes/na1/README.md), whose lessons link to the pages holding the evidence. NA1's INDEX entry was cut to one line; its chapter summaries live in the repo's `docs/`. Also today: pages publish by default, a commit check rejects new debt, and `career/` moved to a private repo.

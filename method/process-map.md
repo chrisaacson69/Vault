@@ -18,7 +18,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 - **45 rules: 17 tell, 14 show, 10 check, 4 block.** Of the 10 checks, 4 run by themselves, and all four blocks cover only part of their rule.
 - **9 load in every session.** 11 are seen only if someone opens the page.
 - **Control is the weakest job.** One of its rules is enforced automatically: after two background runs with no new direction, a third is stopped until there is a [fresh read](./agent-run-control.md#worked-example-catching-a-wrong-approach) or the agent marks it short. The check on phase order exists only for the RE projects and has to be run.
-- **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
+- **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures (git-ignored ones too) and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
 - **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
   - *Not run at all.* On 2026-12-29, two edits to a throwaway file under `raw/` both went through. The likely cause is that such a session doesn't use the vault's settings.
   - *Run, but not found.* On 2026-10-20, one session did call two of them, and all 22 calls failed because their path resolved to the home folder. Those errors don't stop an edit.
@@ -38,7 +38,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 ## Execute: how do we do it safely?
 | Rule | Strength | Home | Loads |
 |---|---|---|---|
-| Never change or delete a capture in `raw/` | Block for the edit tools, where the user-level hook is installed; the commit check covers other changes, except to files git ignores | [vault manual](../CLAUDE.md#raw-ingestion-workflow) | vault |
+| Never change or delete a capture in `raw/` | Block for the edit tools, where the user-level hook is installed; the commit check covers other changes, using local fingerprints for files git ignores | [vault manual](../CLAUDE.md#raw-ingestion-workflow) | vault |
 | Keep employer material out of the public repo | Block (only `raw/work/`) | [vault manual](../CLAUDE.md#-the-vault-repo-is-public--raw-is-not-exempt) | vault |
 | One writer; the coordinator holds context and checks last | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Scripts do mechanical work; agents do only the unknown part | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |

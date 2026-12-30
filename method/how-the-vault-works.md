@@ -30,7 +30,7 @@ Saved sources must never be edited, because every page built on one depends on i
 1. **June 2026, a request becomes a rule.** A video on [Andrej Karpathy's method](../research/karpathy-three-layer-method.md) separated *requests*, which an AI can ignore, from *rules*, which code enforces. "Don't edit sources" was only a request, so Chris had a hook added: a small script that runs before the AI edits a file and can refuse.
 2. **August, a warning.** A page on [what is safe to hand to a tool](../research/ai-as-cognitive-tool.md#worked-specimen--this-vault) argued that checking can be handed over too, and then nobody notices when it lapses. It named the new hook as "a new thing that can silently stop working." A month earlier, a different hook had been found running and doing nothing.
 3. **December, the failure is found.** [Three videos on building agents](./agent-run-control.md) showed that a shell command could get round the hook, so a second check was added when changes are committed. Later that day, testing the hook itself showed [a bigger gap](./process-map.md#what-it-shows): it did nothing in sessions started outside the vault's folder. In one test it never ran, and in an October session it ran but couldn't find its script. All 40 sessions on record on this machine started outside.
-4. **The repair.** The hook is now installed for every session on this machine, and it refused an edit made to test it. One gap remains: most transcripts aren't in git, so only the hook protects those.
+4. **The repair.** The hook is now installed for every session on this machine, and it refused an edit made to test it. One gap remained: most transcripts aren't in git, so only the hook protected those. The commit check now [compares their fingerprints](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) too.
 
 **What it taught:** a rule isn't enforced because a page says so. Break it on purpose and see what happens.
 
@@ -58,7 +58,7 @@ From the [process map](./process-map.md), as of 2026-12-29:
 - **Some rules may never be seen.** 11 of the 45 are read only if someone opens their page.
 - **Knowing when to stop, retry or ask is the weakest area.** One case is now caught automatically: after two background runs with no new direction, another long one waits for [a fresh agent to read the record](./agent-run-control.md#worked-example-catching-a-wrong-approach). The rest is judgment.
 - **Setup doesn't travel by itself.** Each computer needs [one command](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) to install and test the hooks. Only one has been done.
-- **Some protection is partial.** Edits to transcripts kept out of git leave no trace at a commit. The check for an independent review confirms only that a note exists, not that the review was any good.
+- **Some protection is partial.** A change to a transcript kept out of git is noticed at the next commit, but there is no copy to restore. The check for an independent review confirms only that a note exists, not that the review was any good.
 - **The index is too long.** It should be a quick map, but more than 200 of its roughly 480 entries exceed the 300-character limit. The limit applies to new and lengthened entries, so the old ones remain.
 
 ## Limits

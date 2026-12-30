@@ -68,7 +68,7 @@ Kiani tells this as a story; his experiment had no model in it. He blocked edits
 
 Our guard had the same hole, and a bigger one: tested later the same day, [the hook didn't run at all](./process-map.md#what-it-shows) in a session started outside the vault folder. It is now [installed at user level](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) on this machine, and refused a live test edit. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture git tracks before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
 
-**Still open:** captures git ignores, mostly transcripts. No commit shows a change to one. Covering them would need something else, such as stored checksums.
+Captures git ignores, mostly transcripts, were still open: no commit shows a change to one. The commit check now [fingerprints them](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) on each machine and compares at every commit. It notices a change; it can't undo one.
 
 ## Worked example: catching a wrong approach
 In December, NA1 work twice went the wrong way while each step looked sound, and Chris was the one who noticed. On 2026-12-29 we looked for a check that would have noticed sooner.

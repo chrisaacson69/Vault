@@ -13,18 +13,29 @@ Anything already wrong stays wrong quietly: old pages are never this commit's pr
   length   an INDEX.md entry over LIMIT characters of visible text that is new or got longer.
   raw      an existing capture under raw/ that was changed or deleted, by whatever tool. New captures,
            moves that keep the content, and captures taken out of git but kept here are fine. Not
-           judged: raw/output/ (we generate it) and dotfiles. Gitignored transcripts are invisible here.
+           judged: raw/output/ (we generate it) and dotfiles.
+  offline  the same rule for captures git ignores, mostly transcripts. Git can't compare those, so each gets
+           a SHA-256 fingerprint the first time a commit sees it, and later commits compare. The list is
+           .git/raw-fingerprints: per clone, never pushed, so names under raw/work/ stay private and a
+           transcript fetched again on another machine may differ. It can't vouch for anything that
+           happened before the first fingerprint, and doesn't see other git repos inside raw/ or paths too long
+           for Windows (about 260 characters). Staged mode only.
   reader   a new page in method/ or research/ (READMEs aside) that doesn't say whether a fresh reader tried
            to break it: a "Fresh-reader check" note with a date, or "not needed" and a reason (or the note
            removed later). It shows that the question was answered, not that the check was done well.
 
 Run:  py -3 tools/commit-check.py                 staged changes (what the pre-commit hook does)
       py -3 tools/commit-check.py <before> <after>  any two commits
+      py -3 tools/commit-check.py --forget <path>   drop one offline capture's fingerprint. Only when Chris has
+                                                    decided to change or remove it; a changed file is
+                                                    fingerprinted afresh at the next commit.
 Exit: 0 = nothing worse; 1 = problems, listed with the fix.
 """
 import difflib
+import hashlib
 import html
 import importlib.util
+import os
 import posixpath
 import re
 import subprocess
@@ -213,7 +224,111 @@ def offline(paths):
     return set(git("check-ignore", "-z", "--stdin", data="\0".join(here).encode()).decode("utf-8").split("\0"))
 
 
-def check(before, after):
+def fingerprint(path):
+    return hashlib.sha256((VAULT / path).read_bytes()).hexdigest()
+
+
+def as_blob(path):
+    """The id git would give this file as it is on disk, line-ending rules included."""
+    return git("hash-object", f"--path={path}", "--", path).decode().strip()
+
+
+def fingerprint_file():
+    return VAULT / git("rev-parse", "--git-path", "raw-fingerprints").decode("utf-8").strip()
+
+
+def load_fingerprints():
+    f = fingerprint_file()
+    known = {}
+    for line in f.read_text(encoding="utf-8").rstrip("\n").split("\n") if f.exists() else []:
+        if not line:
+            continue
+        digest, _, path = line.partition("  ")
+        if not re.fullmatch(r"[0-9a-f]{64}", digest) or not path:
+            sys.exit(f"commit-check: {f} is damaged at: {line[:80]!r}. Ask Chris before replacing it.")
+        known[path] = digest
+    return known
+
+
+def save_fingerprints(known):
+    f = fingerprint_file()
+    tmp = f.with_name(f.name + ".tmp")
+    tmp.write_text("".join(f"{d}  {p}\n" for p, d in sorted(known.items())), encoding="utf-8", newline="\n")
+    os.replace(tmp, f)
+
+
+def check_offline():
+    """Compare the captures git ignores with their fingerprints, and fingerprint new ones.
+
+    A fingerprint is dropped only once something else protects the content: another fingerprint, or a commit
+    already made. The commit being checked doesn't count, because it may still be rejected."""
+    names = lambda *a: {p for p in git(*a).decode("utf-8").split("\0") if p and capture(p)}
+    ignored = {p for p in names("ls-files", "-z", "-o", "-i", "--exclude-standard", "raw")
+               if not p.endswith("/")}  # a "/" is another git repo inside raw/, which has its own history
+    staged, committed = names("ls-files", "-z", "raw"), names("ls-tree", "-r", "-z", "--name-only", "HEAD", "raw")
+    before = load_fingerprints()
+    known, now, problems = dict(before), {}, []
+
+    spelled = {p.casefold(): p for p in ignored | staged}
+    for p in before:  # renamed only in upper or lower case: one file on Windows and Mac, so carry it over
+        q = spelled.get(p.casefold(), p)
+        if q != p and (VAULT / p).is_file() and os.path.samefile(VAULT / p, VAULT / q):
+            known.setdefault(q, known.pop(p))
+
+    def read(p):
+        if p not in now:
+            try:
+                now[p] = fingerprint(p)
+            except OSError as e:
+                now[p] = None
+                problems.append(f"offline {p} can't be read ({e.strerror}): close whatever has it open, then commit again")
+        return now[p]
+
+    expected = dict(known)
+    for p in sorted(ignored | {p for p in expected if (VAULT / p).is_file()}):
+        digest = read(p)
+        if digest is None:
+            continue
+        if p not in expected:
+            if p not in committed or as_blob(p) == git("rev-parse", f"HEAD:{p}").decode().strip():
+                known[p] = digest  # leaving git: only the version git has may become the fingerprint
+        elif expected[p] != digest:
+            problems.append(f"offline {p} was changed (captures are never edited)")
+        elif p in staged & committed:
+            del known[p]  # in git now, unchanged: the `raw` rule takes over
+
+    if gone := [p for p in expected if not (VAULT / p).is_file()]:
+        for p in staged:
+            if (VAULT / p).is_file():
+                read(p)
+        fingerprinted = {now.get(p) for p in ignored}
+        safe = fingerprinted | {now.get(p) for p in staged & committed}
+        arriving = {now.get(p) for p in staged - committed}
+        for p in gone:
+            if expected[p] in safe:
+                del known[p]
+            elif expected[p] not in arriving:  # arriving: keep the fingerprint until that commit exists
+                problems.append(f"offline {p} was deleted, edited while being moved, or moved to where git doesn't keep it")
+
+    if known != before:
+        save_fingerprints(known)
+    if new := len(known.keys() - expected.keys()):
+        print(f"commit-check: fingerprinted {new} offline capture(s) for the first time.")
+    return problems
+
+
+def forget(path):
+    path = path.replace("\\", "/").removeprefix("./")
+    known = load_fingerprints()
+    if path not in known:
+        sys.exit(f"commit-check: no fingerprint for {path}. Give the path from the vault root.")
+    del known[path]
+    save_fingerprints(known)
+    print(f"Forgot {path}.")
+    return 0
+
+
+def check(before, after, staged=False):
     old, new = Snapshot(before), Snapshot(after)
     moved = {}  # new path -> old path, so a rename isn't mistaken for a new page
     row = git("diff-tree", "-r", "-M", "--diff-filter=R", "--name-status", "-z", before, after).decode("utf-8").split("\0")
@@ -260,18 +375,22 @@ def check(before, after):
             problems.append(f"raw     {p} was changed (captures are never edited)")
         elif p in lost - skip:
             problems.append(f"raw     {p} was deleted, or moved and edited")
+        elif p in lost and staged and as_blob(p) != old.captures[p]:
+            problems.append(f"raw     {p} was changed while being taken out of git")
     return problems
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+    if len(sys.argv) == 3 and sys.argv[1] == "--forget":
+        return forget(sys.argv[2])
     if len(sys.argv) == 3:
         before, after = sys.argv[1:]
     elif len(sys.argv) == 1:
         before, after = "HEAD", git("write-tree").decode().strip()  # the staged version, not the working copy
     else:
         sys.exit(__doc__)
-    problems = check(before, after)
+    problems = check(before, after, staged=len(sys.argv) == 1) + (check_offline() if len(sys.argv) == 1 else [])
     if not problems:
         return 0
     print(f"commit-check: this commit adds {len(problems)} problem(s). Older ones are not listed.\n")
@@ -282,7 +401,10 @@ def main():
           "\nif the page states a finding, have one fresh agent try to break it, then add"
           "\n`**Fresh-reader check, <date>:** <result>`; if not, `**Fresh-reader check:** not needed, <reason>`;"
           "\nrestore a capture with `git restore --staged --worktree --source=HEAD -- <path>` and put the edit in the"
-          "\npage made from it (only Chris decides to remove a capture: `git commit --no-verify`). Then stage the fix and commit again.")
+          "\npage made from it (only Chris decides to remove a capture: `git commit --no-verify`);"
+          "\nan `offline` capture that was changed or lost usually has no copy in git, so tell Chris. Putting the same file"
+          "\nback clears this. If Chris accepts a change, a fresh download or a removal:"
+          "\n`py -3 tools/commit-check.py --forget \"<path>\"`. Then stage the fix and commit again.")
     return 1
 
 

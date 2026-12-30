@@ -65,10 +65,20 @@ links stayed broken until 2026-12-28. Section names follow GitHub's rule in two 
 
 **Captures (added 2026-12-29).** The `raw/` hook sees only the edit and write tools, and [doesn't run in every session](../method/process-map.md#what-it-shows); this looks at the result, so
 a shell command is caught too. New captures pass, as do moves that keep the content and captures taken out of git
-but kept on disk. `raw/output/` and dotfiles are not judged. **It can't see gitignored transcripts.** Planted
+but kept on disk. `raw/output/` and dotfiles are not judged. Planted
 faults in a clone: 5 of 5 rejected, 4 of 4 legitimate changes passed. Replayed on the 59 non-merge commits touching
 `raw/`: none edited a capture in place; 4 are flagged for removing or moving files, all deliberate. Removing one
 is Chris's call, with `git commit --no-verify`.
+
+**Offline captures (added 2026-12-29).** Git can't compare the captures it ignores, mostly transcripts. The first commit
+that sees one stores its SHA-256 fingerprint in `.git/raw-fingerprints`, and later commits reject a change or deletion.
+The list is per clone and never pushed: names under `raw/work/` stay private, and a transcript fetched again on another
+machine may differ slightly. Moves that keep the content pass. A fingerprint is dropped only once
+another one, or a commit already made, protects the content. **Limits:** it can't vouch for anything before the first
+fingerprint, it notices at the next commit and not at the edit, it can't restore the file, and it doesn't see other git
+repos inside `raw/` or paths over about 260 characters on Windows. If Chris means to change or remove one,
+`py -3 tools/commit-check.py --forget "<path>"`. Planted cases in a clone: 32 of 32 right. A second agent broke the first
+version in several ordinary ways, such as a rejected commit dropping a fingerprint; those are now among the cases.
 
 **Fresh-reader note (added 2026-12-29).** A new page in `method/` or `research/` (READMEs aside) must say whether a
 fresh agent tried to break it, as the [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) asks before a finding is published:
