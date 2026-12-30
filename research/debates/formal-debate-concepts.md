@@ -153,7 +153,7 @@ So: use the inventory to say *what was true of the argument*. Keep [finding 17](
 
 ## Open Questions
 
-1. Does an **inventory** change how the vault reads rounds, or only how it names what it already saw? Two of twelve concepts here (**inherency**, **non-uniqueness**) were reconstructed unaided by a debater with no training, which cuts both ways.
+1. Does an **inventory** change how the vault reads rounds, or only how it names what it already saw? Two of thirteen concepts here (**inherency**, **non-uniqueness**) were reconstructed unaided by a debater with no training, which cuts both ways.
 2. Is there a formal concept whose import would *hurt* — one whose validity really is local to the judge? **Dropped arguments** is the clear case; are there others?
 3. Debate theory has more inventory than this (perms, framework, theory shells, the *should/would* distinction). Is the remainder worth importing, or is this the useful 80%?
 

@@ -58,8 +58,7 @@ From the [process map](./process-map.md), as of 2026-12-29:
 - **Some rules may never be seen.** 11 of the 45 are read only if someone opens their page.
 - **Knowing when to stop, retry or ask is the weakest area.** One case is now caught automatically: after two background runs with no new direction, another long one waits for [a fresh agent to read the record](./agent-run-control.md#worked-example-catching-a-wrong-approach). The rest is judgment.
 - **Setup doesn't travel by itself.** Each computer needs [one command](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) to install and test the hooks. Only one has been done.
-- **Some protection is partial.** A change to a transcript kept out of git is noticed at the next commit, but there is no copy to restore. The check for an independent review confirms only that a note exists, not that the review was any good.
-- **The index is too long.** It should be a quick map, but more than 200 of its roughly 480 entries exceed the 300-character limit. The limit applies to new and lengthened entries, so the old ones remain.
+- **Some protection is partial.** A change to a transcript kept out of git is noticed at the next commit, but there is no copy to restore. The check for an independent review confirms only that a note exists, not that the review was any good. The index's length is checked, but nothing notices when an entry no longer matches its page.
 
 ## Limits
 This is one person's system, and nobody has run the same projects without it for comparison. It shows how the work is done and what went wrong. It doesn't show how much time or how many mistakes the system saves.

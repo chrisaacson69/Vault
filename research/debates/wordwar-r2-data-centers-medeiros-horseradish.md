@@ -87,7 +87,7 @@ The [three defects predicted from the prompt alone](./word-war-debate-series.md#
 | **No agent, no counterfactual** — Aff could mean *permit*, *subsidise*, or *it is good this continues* | ✅ **and it was the round's hinge.** Lee's opening names it; Alex answers *"it could be either."* |
 | **"More" is an unquantified comparative** | ✅ The vacancy-rate fight *is* this — an hour spent proxying "more than what?" |
 | **Forecasting question wearing a normative hat** (layer 3) | ✅ Confirmed hard enough that the **moderator had to run the fact-check himself.** |
-| No pool prior either way | ⏳ resolves with the ballot |
+| No pool prior either way: distrust of Big Tech and eminent domain pulls Neg, growth and beating China on AI pull Aff | ⏳ resolves with the ballot |
 
 ## Discussion
 
