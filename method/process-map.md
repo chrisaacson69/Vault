@@ -15,14 +15,14 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 - **Loads** says when a session sees the rule: *always* (kernel), *vault*, *projects* (that folder's `CLAUDE.md`), *skill* (while it runs), or *opened* (only if someone opens the page).
 
 ## What it shows
-- **44 rules: 17 tell, 14 show, 10 check, 3 block.** Of the 10 checks, 4 run by themselves, and all three blocks cover only part of their rule.
+- **45 rules: 17 tell, 14 show, 10 check, 4 block.** Of the 10 checks, 4 run by themselves, and all four blocks cover only part of their rule.
 - **9 load in every session.** 11 are seen only if someone opens the page.
-- **Control is the weakest job.** Nothing checks any of its rules automatically. The one check, on phase order, exists only for the RE projects and has to be run.
+- **Control is the weakest job.** One of its rules is enforced automatically: after two background runs with no new direction, a third is stopped until there is a [fresh read](./agent-run-control.md#worked-example-catching-a-wrong-approach) or the agent marks it short. The check on phase order exists only for the RE projects and has to be run.
 - **The commit check does all the automatic checking seen working here**, and it only looks at links, the index, captures and whether a new page has a fresh-reader note. It skips merges, and passes with a warning if Python is missing.
 - **The vault's own hooks don't work in sessions started from the home folder, and all 40 sessions on record here started there.** Two failures were seen:
   - *Not run at all.* On 2026-12-29, two edits to a throwaway file under `raw/` both went through. The likely cause is that such a session doesn't use the vault's settings.
   - *Run, but not found.* On 2026-10-20, one session did call two of them, and all 22 calls failed because their path resolved to the home folder. Those errors don't stop an edit.
-- **Two hooks are now installed at user level on this machine** ([setup](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29)). Tested live the same day, the `raw/` guard refused an edit to an existing file and allowed a new capture. In a new session started from the home folder, the reminder about unindexed pages appeared when a turn ended with one. It doesn't look at `method/`; the commit check does. Other machines need the same setup.
+- **Three hooks are now installed at user level on this machine** ([setup](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29)). Tested live the same day, the `raw/` guard refused an edit to an existing file and allowed a new capture. In a new session started from the home folder, the reminder about unindexed pages appeared when a turn ended with one. It doesn't look at `method/`; the commit check does. The fresh-read hook stopped a third background run in the session that installed it, and let it through once it was marked short. Other machines need the same setup.
 - **The same thing may decide which rules load.** The vault and projects rules may not arrive in a session started elsewhere. The kernel now tells a session to read them itself. Tested once, on 2026-12-29: a new session given an ordinary project task, with no hint about the rules, opened the project rules first and named the kernel as the reason. It is still only a written instruction. After a kernel edit, test in a new session, because one already running, and any helper it starts, keeps the old text.
 
 ## Plan: what should happen next?
@@ -85,6 +85,7 @@ Chris: the vault "seems a bit scattered and it seems hard to make sure we are fo
 |---|---|---|---|
 | When unsure, ask or state the gap | Tell | kernel | always |
 | When stuck or finding nothing, stop and question the premise | Tell | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project); [signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) | projects |
+| Before another long run with no new direction, have a fresh agent read the record | Block, in part (only background runs, where the user-level hook is installed; it takes the agent's word on what is short and that Chris saw the answer) | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | One task per session; write a next-session entry and start fresh | Show | [SDK](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) | projects |
 | Do phases in order; rerun a gate when its tools change | Check, by hand (RE projects only) | [RE Build Tool](./re-controller.md#half-2--the-phase-plan) | opened |
 | Get Chris's go-ahead before bulk pages, outside actions or unattended edits | Show | the skills that do them | skill |

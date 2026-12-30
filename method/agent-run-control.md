@@ -22,7 +22,7 @@ The **model** keeps nothing between calls. The **harness** is the ordinary code 
 | Execute | How do we do it safely? | Permissions and the `raw/` hook |
 | Reflect | Was it right? | Oracles and gates, the strongest part |
 | Remember | What should I already know? | The vault itself, plus memory |
-| Control | Continue, retry, ask or stop? | Code in the RE naming walks, judgment elsewhere; **the gap** |
+| Control | Continue, retry, ask or stop? | Code in the RE naming walks and the [fresh-read hook](#worked-example-catching-a-wrong-approach), judgment elsewhere; **the weakest** |
 
 The jobs fail into each other. A weak memory looks like a bad plan, and a bad plan looks like bad execution. So when something breaks, walk back to the first job that went wrong instead of fixing the place you noticed it.
 
@@ -44,7 +44,7 @@ We have two partial versions:
 ### 2. A number that says "stuck"
 Name one number that should fall: failing tests, open questions, missing facts. Three checks at the same value means stop and replan. Stuck again means ask a person, showing what was tried, what was seen and what is needed. A turn limit protects the budget but says nothing about the work. *(overview, 20:11)*
 
-The [Anchor Method's signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) cover the same ground by judgment, whether a person or an agent runs the check. The number doesn't replace them. It catches a **flat line**, while NA1's trouble was a grind in which each step was correct and the approach was wrong. A falling number would have looked healthy there.
+The [Anchor Method's signs of spinning](./anchor-method.md#the-director-owns-recalibration--the-convergence-gate-the-method-was-missing) cover the same ground by judgment, whether a person or an agent runs the check. The number doesn't replace them. It catches a **flat line**, while NA1's trouble was a grind in which each step was correct and the approach was wrong. A falling number would have looked healthy there. What we [tried instead](#worked-example-catching-a-wrong-approach) is below.
 
 ### 3. A run that outlives its process
 - **Event log:** add one line per event and never edit old ones. A killed job resumes where it stopped, and a bad turn can be replayed with one thing changed.
@@ -69,6 +69,21 @@ Kiani tells this as a story; his experiment had no model in it. He blocked edits
 Our guard had the same hole, and a bigger one: tested later the same day, [the hook didn't run at all](./process-map.md#what-it-shows) in a session started outside the vault folder. It is now [installed at user level](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) on this machine, and refused a live test edit. `protect-raw.js` runs on the edit and write tools only, so a shell command that rewrites a capture never reaches it. Since 2026-12-29 the [commit check](../tools/README.md#commit-checkpy--the-commit-check-keep-new-debt-out) compares each capture git tracks before and after, and rejects a commit that changes or deletes one. Planted faults, including a script editing a capture, were all rejected.
 
 **Still open:** captures git ignores, mostly transcripts. No commit shows a change to one. Covering them would need something else, such as stored checksums.
+
+## Worked example: catching a wrong approach
+In December, NA1 work twice went the wrong way while each step looked sound, and Chris was the one who noticed. On 2026-12-29 we looked for a check that would have noticed sooner.
+
+- **The signal:** background runs piling up with no commit and no real message from Chris. Button presses don't count, because Chris had approved the work that way as it drifted; code can only tell by length, so a message needs 25 words. Repeated errors, edits and scripts were tried too, and were mostly noise.
+- **The response:** a fresh agent reads the record and says what it would do next. On two runs that went wrong, all 12 fresh agents declined the planned race. Half had also been asked pointed "are you stuck?" questions, which didn't improve the answers and may have narrowed them. On four runs that paid off, all 12 went ahead, though three first changed the test boards and doubled part of the run. Four of the 12 had a record with Chris's final go-ahead removed.
+- **What it missed:** in one bad case the real cause was the price of a command. No agent named it, though three planned to log something that might have shown it. Chris named it.
+
+So `fresh-read.js` stops a third background run until a fresh read has finished, or the run is marked short or skipped on Chris's word. The [project rule](../projects/CLAUDE.md#the-sdk--rules-for-running-a-project) says how to do the read, and [setup](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) is per machine.
+
+**How far to trust the trial:** six cases from one project, with the good ones picked by someone who knew how they turned out. The bad runs were scored by a blind grader, but with no marks written beforehand. The good ones had marks, but were scored by the session that ran the test; counting the three changed runs as "no" would make the result unclear.
+
+**How far to trust the hook:** the signal was fitted to the sessions it was tried on, where almost all background runs came from two. It would have stopped 42 of 106, many of them short. It takes the agent's word on what is short, can't tell whether Chris was shown the answer, and doesn't see runs started inside a helper, earlier sessions, or circling with no background runs. Stops are logged to `logs/fresh-read.log`, so the rate can be reviewed.
+
+**Fresh-reader check, 2026-12-29:** one agent tried to break the hook and this section. It found eight problems, all fixed or stated above. The main one: the hook missed direction Chris typed while the agent was working. A live retest after the fixes then failed, because the hook took the words `git commit` in a test file for a real commit. That is fixed, and the next live run was stopped.
 
 ## Where it fits, and where it doesn't
 A table of moves needs states you can check, so it suits **delivery**: ports, migrations, disassembly phases. When the [target is the output of the work](../research/contract-vs-substrate.md#the-under-used-slot--and-the-mode-where-it-does-not-apply), as in research, there is little to put in the table. Kiani draws a similar line: use a loose loop while discovering the problem, and a plan once you know its pieces.

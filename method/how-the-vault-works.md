@@ -54,9 +54,9 @@ Most of the projects are games, because a game often has a right answer to check
 ## What doesn't work yet
 From the [process map](./process-map.md), as of 2026-12-29:
 
-- **Most rules rely on the AI following them.** Of 44, 17 are only written down and 14 are shown by example. Ten are checked, but six of those only when someone starts the check. Three are blocked, each only in part.
-- **Some rules may never be seen.** 11 of the 44 are read only if someone opens their page.
-- **Nothing automatic checks when an AI should stop, retry or ask.** This is the weakest area.
+- **Most rules rely on the AI following them.** Of 45, 17 are only written down and 14 are shown by example. Ten are checked, but six of those only when someone starts the check. Four are blocked, each only in part.
+- **Some rules may never be seen.** 11 of the 45 are read only if someone opens their page.
+- **Knowing when to stop, retry or ask is the weakest area.** One case is now caught automatically: after two background runs with no new direction, another long one waits for [a fresh agent to read the record](./agent-run-control.md#worked-example-catching-a-wrong-approach). The rest is judgment.
 - **Setup doesn't travel.** Each computer needs the hooks installed by hand, and only one has been done.
 - **Some protection is partial.** Edits to transcripts kept out of git leave no trace at a commit. The check for an independent review confirms only that a note exists, not that the review was any good.
 - **The index is too long.** It should be a quick map, but more than 200 of its roughly 480 entries exceed the 300-character limit. The limit applies to new and lengthened entries, so the old ones remain.

@@ -93,6 +93,7 @@ Two known false positives — exclude both or they re-report forever:
 - Read `logs/index-drift.log` (written by the Stop-hook soft gate each time a new page was left out of INDEX.md). Count entries since the last heartbeat.
 - A **few** firings = normal (you indexed them after the nudge). **Many** firings = drift is accumulating faster than it's integrated → recommend a dedicated `/vault-sync` cleanup pass. Report the count and the recommendation.
 - The rate is the health metric here, not any single entry.
+- Read `logs/fresh-read.log` too, if it exists. Report how many runs were stopped, marked `short` or skipped, and flag any `short` run that wasn't.
 
 #### 1g. Config-Load Canary Integrity (detects the silent-load failure)
 **First check that the kernel `~/.claude/CLAUDE.md` has a canary table.** `~/.claude` doesn't sync, so a machine may not

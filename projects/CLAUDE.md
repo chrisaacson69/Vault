@@ -53,6 +53,15 @@ Memory doesn't sync between machines, so a cited note may be missing here. The r
     gets the claim and the raw evidence, not our conversation or reasoning, and tries to break it. Skip it when a
     deterministic check already covers the claim. Note the result beside the finding.
     For a new page in `method/` or `research/`, the commit check asks for that note, or for "not needed" and the reason.
+  - **Before a long run when the work may be going in circles:** the run should take 30 minutes or more, and two or more
+    background runs have started since the last commit, fresh read or real direction from Chris (a button press or a
+    short "go ahead" is not real direction). One fresh agent gets the record since the current question began, plus
+    Chris's earlier direction on it and the planned run. Ask only what it would do next, and say that it may start the
+    run, change it or do something else. Don't share your doubts or ask if you are stuck. Show Chris its answer before
+    starting. If it would hold the run, Chris decides. If it would go ahead, that isn't proof the run is right.
+    Where it is installed, a hook stops the third background run until a read has finished or the run is marked short.
+    It counts only messages of 25 words or more as direction, so if Chris gave a short but real one, mark the run and say so.
+    [Why, and how it was tested](../method/agent-run-control.md#worked-example-catching-a-wrong-approach).
   - **When a question means reading more than about five files:** a helper reads them and returns the answer with
     file and line references. The coordinator opens the references that matter before relying on them.
   - **When the job changes, or the session starts repeating itself:** write a "next session" entry (goal, state, what

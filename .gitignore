@@ -19,6 +19,7 @@ logs/heartbeat-cron.log
 
 # Runtime hook log — the index-drift gate's firing record (machine-local signal, not history).
 logs/index-drift.log
+logs/fresh-read.log
 
 # Obsidian plugins — installed per-clone via Community Plugins
 .obsidian/plugins/

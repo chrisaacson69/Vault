@@ -62,7 +62,9 @@ so **do this once on each machine**, with your own absolute path for `<vault>`, 
 "hooks": {
   "PreToolUse": [
     { "matcher": "Edit|Write|MultiEdit|NotebookEdit",
-      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/protect-raw.js"] } ] }
+      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/protect-raw.js"] } ] },
+    { "matcher": "Bash|PowerShell",
+      "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/fresh-read.js"] } ] }
   ],
   "Stop": [
     { "hooks": [ { "type": "command", "command": "node", "args": ["<vault>/.claude/hooks/check-index-drift.js"] } ] }
@@ -79,6 +81,7 @@ so **do this once on each machine**, with your own absolute path for `<vault>`, 
 
 **Test it, and again if the vault moves.** A wrong path fails quietly and the edit goes through. Create a throwaway
 file under `raw/`, ask Claude to edit it, and check that the edit is refused. Then delete the file.
+For the fresh-read hook, ask Claude to start three trivial background commands one at a time: the third should be stopped.
 
 The session-start hook is left out on purpose: it takes the start folder as the vault.
 
