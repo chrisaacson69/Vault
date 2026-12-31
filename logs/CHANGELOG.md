@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2026-12-31
+
+**New page: [Subsidized Bidding](../research/economics/subsidized-bidding.md).** From Veritasium's Australian housing video and Chris's response to it. A new [tool](../tools/README.md) separates the tax breaks from the loan. The October [EE review](../research/debates/ee-australia-negative-gearing.md) got a dated update: investor lending now suggests the tax change had an effect beyond rates.
+
 ## 2026-12-30
 
 **Eleven rules moved to where a session will see them.** The [process map](../method/process-map.md) listed them as seen only by opening their page. Two are now in the kernel, five in the [project SDK](../projects/CLAUDE.md), three are in the [vault manual](../CLAUDE.md) and one is in the `new-project` skill. They are visible, not enforced. The manual's old wording on tag back-links, which read as if they were kept by hand, was replaced. In one test, a new session given notes with a false claim rechecked the data, corrected the note and planted faults in the check it wrote. There was no run without the new rules to compare, so this shows the behaviour, not its cause. Other computers need the [two kernel rules](../notes/memory-bootstrap.md#1b-user-level-hooks-and-the-kernel-pointer-added-2026-12-29) added by hand.

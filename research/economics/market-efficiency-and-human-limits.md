@@ -8,7 +8,7 @@ title: "Market Efficiency and Human Limits"
 # Market Efficiency and Human Limits
 > The market always gives society exactly what they want within the constraints of what is possible — but humans may not be smart enough to live in a free market.
 
-**Links:** [Economics](./README.md), [Value and Profit](./value-and-profit.md), [US Spending Per Student](./us-spending-per-student.md), [K-12 Instruction vs. Administration](./k12-instruction-vs-administration.md), [The Limits of Utopia](../../notes/limits-of-utopia.md), [Scope Confusion](../philosophy/morality/scope-confusion.md), [Civilizational Cycles](../philosophy/dynamics/civilizational-cycles/README.md), [Accounting Identities as Domain-Matching](./accounting-identities-as-domain-matching.md) — the meta-pattern (GDP-as-welfare-metric across tariffs and immigration), [The GDP-Identity Tariff Fallacy](./gdp-identity-tariff-fallacy.md) — the symmetric form on tariffs
+**Links:** [Subsidized Bidding](./subsidized-bidding.md) (policy moving price away from value), [Economics](./README.md), [Value and Profit](./value-and-profit.md), [US Spending Per Student](./us-spending-per-student.md), [K-12 Instruction vs. Administration](./k12-instruction-vs-administration.md), [The Limits of Utopia](../../notes/limits-of-utopia.md), [Scope Confusion](../philosophy/morality/scope-confusion.md), [Civilizational Cycles](../philosophy/dynamics/civilizational-cycles/README.md), [Accounting Identities as Domain-Matching](./accounting-identities-as-domain-matching.md) — the meta-pattern (GDP-as-welfare-metric across tariffs and immigration), [The GDP-Identity Tariff Fallacy](./gdp-identity-tariff-fallacy.md) — the symmetric form on tariffs
 
 ---
 

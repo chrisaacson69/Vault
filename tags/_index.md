@@ -31,7 +31,7 @@ permalink: /tags/_index/
 - [debates](./debates.md) — 98 files
 - [decompilation](./decompilation.md) — 6 files
 - [defi](./defi.md) — 1 file
-- [economics](./economics.md) — 125 files
+- [economics](./economics.md) — 126 files
 - [education](./education.md) — 3 files
 - [entrepreneurship](./entrepreneurship.md) — 1 file
 - [epistemology](./epistemology.md) — 113 files
@@ -69,7 +69,7 @@ permalink: /tags/_index/
 - [opus-4-6](./opus-4-6.md) — 1 file
 - [peikoff](./peikoff.md) — 17 files
 - [philosophy](./philosophy.md) — 222 files
-- [politics](./politics.md) — 59 files
+- [politics](./politics.md) — 60 files
 - [praxis](./praxis.md) — 3 files
 - [profit](./profit.md) — 1 file
 - [projects](./projects.md) — 3 files

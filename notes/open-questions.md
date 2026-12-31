@@ -7,7 +7,7 @@ title: "Open Questions Registry"
 
 **Resolve a question in place:** strike it through and say where it was answered — `- ~~question~~ **Resolved YYYY-MM-DD** → [page](…)`. The ID survives the strike-through.
 
-**1149 questions on 248 pages — 1060 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
+**1153 questions on 249 pages — 1064 open, 80 resolved, 9 moved.** 0 possibly answered elsewhere, 3 possible re-asks, 1 marker drifts, 21 resolved without a link.
 
 ## Possibly answered elsewhere
 > An open question worded like a question resolved on another page. Read both; if it's answered, strike it through and link the answer.
@@ -116,9 +116,9 @@ title: "Open Questions Registry"
 ## Open, by page
 
 ### [Running an Agent: Five Jobs and a Harness](../method/agent-run-control.md)
-- `4fcf13` L88 — Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?
-- `29ef43` L89 — Which vault projects have an honest falling number, and would it have flagged a past stall sooner than Chris did?
-- `42036a` L90 — Which CLAUDE.md rules would change nothing if removed? Answering that needs the set of repeatable tasks first.
+- `4fcf13` L103 — Should the RE Build Tool refuse to start a phase whose predecessor's gate is open, or is directing enough?
+- `29ef43` L104 — Which vault projects have an honest falling number, and would it have flagged a past stall sooner than Chris did?
+- `42036a` L105 — Which CLAUDE.md rules would change nothing if removed? Answering that needs the set of repeatable tasks first.
 
 ### [Data-First RE](../method/data-first-re.md)
 - `ca748b` L91 — Which DOS debugging stack gives watchpoints + scripting without building a front-end (DOSBox-X debugger, DOSBox-Staging, Ghidra + emulator bridge)? S…
@@ -334,7 +334,7 @@ title: "Open Questions Registry"
 - `915840` L63 — Which level does the word "morality" name: rule form, or application? Most of the absolute-vs-relative fight may be a disagreement over that.
 
 ### [Formal Debate Concepts — A Portable Inventory](../research/debates/formal-debate-concepts.md)
-- `df45d6` L156 — Does an inventory change how the vault reads rounds, or only how it names what it already saw? Two of twelve concepts here (inherency, non-uniqueness…
+- `b14917` L156 — Does an inventory change how the vault reads rounds, or only how it names what it already saw? Two of thirteen concepts here (inherency, non-uniquene…
 - `194d8a` L157 — Is there a formal concept whose import would hurt — one whose validity really is local to the judge? Dropped arguments is the clear case; are there o…
 - `227cd2` L158 — Debate theory has more inventory than this (perms, framework, theory shells, the should/would distinction). Is the remainder worth importing, or is t…
 
@@ -806,6 +806,12 @@ title: "Open Questions Registry"
 - `e4f5a5` L153 — What's the right feedback loop for learning from bets — both wins and losses?
 - `2d50b5` L154 — How does time-preference reasoning interact with compute costs? (An agent "thinking longer" on a decision is itself a time-preference trade-off.)
 - `3b5290` L155 — Could a "board of agents" — structured debate between agents with different risk profiles — produce better entrepreneurial decisions than a single CE…
+
+### [Subsidized Bidding — When Policy Pays People to Outbid Each Other](../research/economics/subsidized-bidding.md)
+- `605457` L110 — Which interference matters most: tax, credit or zoning?
+- `71253c` L111 — What happens on 1 July 2027?
+- `ed54c9` L112 — What predicts a rescue: the asset, or the number of voters exposed?
+- `0700c9` L113 — Do rents rise as investors leave?
 
 ### [Taxation and Unrealized Gains](../research/economics/taxation-and-unrealized-gains.md)
 - `93e5f3` L130 — Is there ANY good tax on property?

@@ -9,7 +9,7 @@ discussion: folded-in
 **Date:** reviewed 2026-10-05
 **Source:** YouTube — Economics Explained, `QtZfbWOkoIY` (14:04) — [Transcript](../../raw/videos/2026-10-05%20ee-australia-housing-QtZfbWOkoIY.txt) ([clean](../../raw/videos/2026-10-05%20ee-australia-housing-QtZfbWOkoIY-clean.txt))
 **Format:** single-narrator explainer; sponsor read 1:55–3:07
-**Vault relevance:** [Bilyeu × EE "Wealth Is Fiction"](./bilyeu-wealth-is-fiction-economics-explained.md) (Chris: housing is macro, not just zoning; r > g as a risk premium), [r vs g](../economics/r-vs-g.md), [Protection Against the Gradient](../philosophy/dynamics/protection-against-the-gradient.md) (grandfathering; who gets to vote), [Positional Goods](../economics/positional-goods.md)
+**Vault relevance:** [Subsidized Bidding](../economics/subsidized-bidding.md) (the synthesis, with later data), [Bilyeu × EE "Wealth Is Fiction"](./bilyeu-wealth-is-fiction-economics-explained.md) (Chris: housing is macro, not just zoning; r > g as a risk premium), [r vs g](../economics/r-vs-g.md), [Protection Against the Gradient](../philosophy/dynamics/protection-against-the-gradient.md) (grandfathering; who gets to vote), [Positional Goods](../economics/positional-goods.md)
 
 ---
 
@@ -48,6 +48,8 @@ discussion: folded-in
 3. **Grandfathering *is* protection against the gradient.** Incumbents keep their insulation while newcomers lose it. And **compulsory voting is the mechanism that let the losers outvote the protected pocket**, the same who-gets-counted logic as the immigration coalitions.
 4. **Confounders.** Is the price fall the tax change, or interest rates and other 2026 moves? (Fact-check pending.)
 5. **"Depreciation never costs a dollar."** Is it really free, or is it clawed back through capital gains tax on sale? (Pending.)
+
+> **Update, 2026-12-31:** the case that the tax change mattered is stronger than it was in October, though not proven. The RBA's December minutes say investor loans fell more than in past tightenings, while owner-occupier loans fell about as usual. Rates still came first. [Evidence table](../economics/subsidized-bidding.md#did-levelling-the-field-drop-prices).
 
 ## Discussion
 **Chris (2026-10-05) — clickbait again; rates explain it better.**

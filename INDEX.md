@@ -7,7 +7,7 @@ permalink: /INDEX/
 # Vault Index
 > Master map of everything in the vault.
 
-**Last updated:** 2026-12-29 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
+**Last updated:** 2026-12-31 — full dated history in [logs/CHANGELOG.md](./logs/CHANGELOG.md).
 
 ## Projects
 - [Batch Resize](./projects/batch-resize/README.md) — CLI image batch resizer (complete)
@@ -209,6 +209,7 @@ permalink: /INDEX/
   - [Externalities: Fact-Check](./research/economics/externalities-fact-check.md) — do externalities decompose into information + coercion problems? Sourced review of Coase, Dahlman, Rothbard, Block, Winston; verdict: minority position, empirically weak on information half
   - [The Inequality Optimum — Why "Eliminate It" Is Not the Goal](./research/economics/inequality-optimum.md) — *(thesis)* the goal can't be zero inequality, since the method that achieves it is universally refused; dispersion has an optimum with failure on both sides, so the question depends on measurement
   - [Positional Goods — Where the Pie Stops Growing, and Why](./research/economics/positional-goods.md) — *(thesis)* the growing pie is false for goods whose value is relative; some scarcity is natural (land), some manufactured (housing, licences), and the dear sectors are the restricted ones
+  - [Subsidized Bidding](./research/economics/subsidized-bidding.md) — *(thesis)* policy caps housing supply, then tax and credit rules help people bid for it; Australia as the specimen, with leverage separated from tax
   - [Coordination Without a Coordinator](./research/economics/coordination-without-a-coordinator.md) — *(economics)* a self-perpetuating advantage can arise from individually rational choices on true information, with no one to sue; GATTACA as the specimen; test: would a defector profit, and does anyone defect?
   - [Subsistence vs. Participation — The Two Definitions of Poverty, and Why One Ratchets](./research/economics/subsistence-vs-participation.md) — *(thesis)* poverty as the minimum to live or the minimum to take part; participation ratchets, because things become required by becoming common, so its measure can never reach zero
   - [Variance Is Not Luck](./research/economics/variance-is-not-luck.md) — variance is a property of the world, luck a reading of it; "if everything is luck, nothing is luck"; irreducible is not decisive, and you have to buy the ticket

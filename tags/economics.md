@@ -132,3 +132,4 @@ permalink: /tags/economics/
 - [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md) — act / commit / price / constrain: each planning scope's job; MIRR as the bridge; NA1 evidence
 - [AI & America (Yarvin vs. Allen)](../research/debates/yarvin-allen-ai-america-amfest.md) — tool vs. god, ending on human displacement; right to refuse vs. work reserved by law
 - [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it
+- [Subsidized Bidding — When Policy Pays People to Outbid Each Other](../research/economics/subsidized-bidding.md) — *(thesis)* Government restricts what can be built, then uses tax and credit rules to help people bid for it.

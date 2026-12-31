@@ -66,3 +66,4 @@ permalink: /tags/politics/
 - [Petri Planet — Trait-vs-Trait Island Society Sims](../research/gaming/petri-planet-society-sims.md) — A YouTube channel that drops 100 people of one "type" and 100 of an opposing type on an island (or two), runs an agent-based society sim for 1,000 years, narrates one run, then…
 - [AI & America (Yarvin vs. Allen)](../research/debates/yarvin-allen-ai-america-amfest.md) — tool vs. god, ending on human displacement; right to refuse vs. work reserved by law
 - [Where Everything Is Going](../research/where-everything-is-going.md) — Chris's forecast (draft): AI shifts work instead of ending it
+- [Subsidized Bidding — When Policy Pays People to Outbid Each Other](../research/economics/subsidized-bidding.md) — *(thesis)* Government restricts what can be built, then uses tax and credit rules to help people bid for it.

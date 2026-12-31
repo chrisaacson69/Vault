@@ -8,7 +8,7 @@ title: "Failure as Mandate"
 # Failure as Mandate
 > Any agent whose existence is justified by a problem is paid to keep the problem, and, when the loop is inverted, *rewarded* for failing to fix it. Failure doesn't cost the failer authority; it becomes the argument for giving them more. Not only a government pathology.
 
-**Links:** [Plato's Ship of State (specimen that spawned this)](../../debates/plato-ship-of-state-charisma-ratchet.md), [History Repeats — Small-Pain-Tolerance](../../../notes/history-repeats-small-pain-tolerance.md), [Government Formation (the exit-cost ratchet)](../morality/legal-theory/government-formation.md), [Fiscal Pressure Must Leak Somehow](../../../notes/fiscal-pressure-must-leak-somehow.md), [Business Cycles](../../economics/business-cycles.md), [The Gödel Governance Problem](./the-godel-governance-problem.md), [Scope Confusion](../morality/scope-confusion.md)
+**Links:** [Subsidized Bidding](../../economics/subsidized-bidding.md) (expected rescue as an unpriced housing subsidy), [Plato's Ship of State (specimen that spawned this)](../../debates/plato-ship-of-state-charisma-ratchet.md), [History Repeats — Small-Pain-Tolerance](../../../notes/history-repeats-small-pain-tolerance.md), [Government Formation (the exit-cost ratchet)](../morality/legal-theory/government-formation.md), [Fiscal Pressure Must Leak Somehow](../../../notes/fiscal-pressure-must-leak-somehow.md), [Business Cycles](../../economics/business-cycles.md), [The Gödel Governance Problem](./the-godel-governance-problem.md), [Scope Confusion](../morality/scope-confusion.md)
 
 ## The thesis (Chris, 2026-09-24)
 

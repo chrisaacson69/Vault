@@ -6,7 +6,7 @@ keep the vault write-optimized (a web of forward links), and let tools derive th
 read-optimized checks instead of auditing by hand.
 
 Most of what follows maintains the vault itself. One exception is noted as such:
-**`risk-battle-odds.py`**, **`catan-board-supply.py`** and **`catan-game-align.py`** are *research* tools backing specific pages, kept here
+**`risk-battle-odds.py`**, **`negative-gearing-leverage.py`**, **`catan-board-supply.py`** and **`catan-game-align.py`** are *research* tools backing specific pages, kept here
 because it is the same kind of artifact — a deterministic generator whose output is
 checkable — and because a solver that lives next to its page cannot go unfindable.
 
@@ -188,6 +188,11 @@ elsewhere* hit is real: the multimodal-grounding question resolved on
 **First triage (2026-10-16, with Chris):** both *answered elsewhere* hits resolved, the 5 drifts
 converted, and 9 re-asks given one home each, which added the ↪ and cross-link rules above. The 3 that
 remain (insurance/scope-confusion ×2, zappatic part 1/6) are false positives and were left on purpose.
+
+## negative-gearing-leverage.py — landlord's edge: tax or loan? (research, not a vault gate)
+
+Backs [research/economics/subsidized-bidding.md](../research/economics/subsidized-bidding.md). Rebuilds Veritasium's
+house-vs-shares example, then gives the share buyer the same loan. `--check` runs five tests, including the video's own 55% gap.
 
 ## risk-battle-odds.py — exact Risk battle odds (research solver, not a vault gate)
 
