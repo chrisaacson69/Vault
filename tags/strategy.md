@@ -43,3 +43,4 @@ permalink: /tags/strategy/
 - [bw-combat-matrix](../projects/bw-combat-matrix/README.md) — Equal-cost counter matrix for every Brood War unit pair: exact per-hit duels scored by Lanchester's square law.
 - [Act, Commit, Price, Constrain — How Scopes Divide the Work of Planning](../research/philosophy/dynamics/act-commit-price-constrain.md) — act / commit / price / constrain: each planning scope's job; MIRR as the bridge; NA1 evidence
 - [Risk — A Violent Table, Measured Turn by Turn](../research/gaming/risk-ai-violent-table.md) — Six chatbots played full games of Risk on video, and two were read off the frames battle by battle.
+- [Civilization Revolution — Evidence and Open Gaps](../projects/game-annotation/civ-revolution/evidence.md) — What is known about the real game's rules, where each fact comes from, and what still has to be measured.

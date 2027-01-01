@@ -13,6 +13,8 @@ created: 2026-07-20
 
 ## 2026-12-31
 
+**Civilization Revolution is un-parked: [Evidence and Open Gaps](../projects/game-annotation/civ-revolution/evidence.md).** The June "no measurement oracle" verdict never considered the Xbox 360 version, which now has a fan-made Windows port and a public research repo. Growth, Settlers, rush cost, combat and governments have formulas; AI timing is the biggest gap left. One captured value was wrong (Mongolia's mountain bonus), and the thesis's Republic settler cycle nets +1 population in the Ancient era, not +2. A fresh reader overturned two claims in the first draft. The first [wide-versus-tall model](../projects/game-annotation/civ-revolution/tools/README.md#wide-vs-tall--first-results) has settling pay off from about turn 32–38, by an amount that hangs on the Settler price.
+
 **New page: [Subsidized Bidding](../research/economics/subsidized-bidding.md).** From Veritasium's Australian housing video and Chris's response to it. A new [tool](../tools/README.md) separates the tax breaks from the loan. The October [EE review](../research/debates/ee-australia-negative-gearing.md) got a dated update: investor lending now suggests the tax change had an effect beyond rates.
 
 ## 2026-12-30

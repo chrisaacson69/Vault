@@ -40,7 +40,7 @@ Per [Author Web, Derive Hierarchy](../../method/author-web-derive-hierarchy.md),
 | [emu-harness/](./emu-harness/README.md) | **the emulator harness** — drive Mesen 2 / BizHawk from Python; backends × machines as plug-ins, game adapters build on it |
 | [nes/](./nes/README.md) | 6502 + PPU substrate → [tools/](./nes/tools/README.md) + 7 title repos |
 | [snes/](./snes/README.md) | 65C816 substrate → [tools/](./snes/tools/README.md) + 2 title repos |
-| [civ-revolution/](./civ-revolution/README.md) | the next title by a **different method** — no decompilation available, so game-design analysis |
+| [civ-revolution/](./civ-revolution/README.md) | the next title by a **different method** — game-design analysis, backed by others' published work on the 360 code |
 
 Why `koei/` is a peer of `nes/` and `snes/` rather than a child: the engine is **one thing carried
 across two consoles**, so filing the toolchain under either would split it — and would strand the

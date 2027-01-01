@@ -1,18 +1,16 @@
 # CivRev — tools (engines/generators)
 
 The exploratory models for the CivRev strategy space — the analog of NA1's sim/tools, scaled to a
-tables+measurement game (no decompiled engine to emulate). **Nothing built here yet** — this is the planned
-slate. Each tool consumes the structured [`data/`](../data/README.md) and tests a claim in the
+tables+measurement game (no decompiled engine to emulate). Each tool consumes the structured [`data/`](../data/README.md) and tests a claim in the
 [thesis](../../../../research/gaming/civ-revolution-wide-rush.md).
 
-## Planned engines
+## Engines
 1. **`tech-frontier.py` — the dominance frontier over the tech tree.** Plot beaker-cost vs first-discover-
    bonus value; surface the *thin spine* (the few techs that dominate) and the dominated bulk. Pure function
    of the captured tech table — **buildable now**, no measurement needed. Tests: "the research path is much
    thinner than it looks."
 2. **`wide-vs-tall.py` — the MIRR model.** Compare "mint a city via Republic 1-pop settler" vs "grow a city
-   organically" under the empire's own growth rate (the hurdle). **Blocked on measurement**: needs the
-   city-growth/food curve + the Republic rule. Turns *"wide tends to beat tall"* into *"beats by X."*
+   organically". **Built 2026-12-31**, results [below](#wide-vs-tall--first-results).
 3. **`opening-rush.py` — decapitation-rush feasibility.** Given AI opening tempo (~5/~10) + map layout +
    hut/gold RNG, how many capitals fall before turn ~10? **Blocked on measurement** (AI tempo, contact-
    immunity, lone-Warrior-vs-capital). Tests the opening exploit's ceiling/variance.
@@ -57,11 +55,35 @@ multi-axis value. v2 axes, from observed play:
    - A/D/M also ignores special abilities (Submarine stealth, siege-through-walls) → the v2
      **capability** axis (#2), still open.
 
+## wide-vs-tall — first results
+For each horizon it finds the plan with the most total trade, with and without Settlers, by exact search.
+Tests compare it with a separate brute-force version and catch a planted error. Ratio of best wide to best tall:
+
+| | Rome T40 | Rome T60 | no Republic T40 | no Republic T60 |
+|---|---|---|---|---|
+| Base | 1.31 | 3.36 | 1.07 | 1.83 |
+| Settlers cost 40 | 1.00 | 1.45 | 1.00 | 1.22 |
+| Settlers cost 60 | 1.00 | 1.14 | 1.00 | 1.06 |
+| Production tiles give 1, not 2 | 1.00 | 1.25 | 1.00 | 1.15 |
+| Half of new cities lost | 1.00 | 1.29 | 1.00 | 1.06 |
+
+- **Settling starts to pay at turn 32 for Rome** (which starts with Republic) **and 38 without Republic.**
+- **Wide is behind for a long time first.** Rome's best turn-60 plan has 28 trade by turn 40, against 342 for one city.
+- **The size of the win is fragile, its direction isn't:** Settler price and production per tile matter most.
+- **The growth limit (8, 16 or 31) made no difference** through turn 60.
+- **Left out:** land limits, enemies, happiness, research, resources, later buildings, wonders, spending gold, and the
+  value of the empire after the horizon.
+
+**Fresh-reader check, 2026-12-31:** a separate agent rebuilt the model and matched every ratio it re-ran. It found that
+the first version's main case, Republic from turn 20, can't happen: Republic needs 120 trade of techs and no plan
+collects more than 98 by then. In its own variant, where a civilization other than Rome must earn Republic, the turn-60
+lead was at most 2.1. It also found no source for "Settler prices rise with each one built"; both were corrected.
+
 ## Shared data
 `civrev_data.py` is the single source of truth (tech table w/ cost+prereq+bonus, unit stats, prod
 costs), grounded to `raw/civrev-*.md`. Both `tech-frontier.py` and `trap-detector.py` import it so the
-tables can't drift between tools. **Built so far:** `tech-frontier.py`, `trap-detector.py`. Blocked on
-the parked measurement gaps (no usable oracle — see the project README): `wide-vs-tall.py`, `opening-rush.py`.
+tables can't drift between tools. `civrev_rules.py` holds the city rules, each with its source. Not built:
+`opening-rush.py` (waits on AI tempo). See [evidence](../evidence.md).
 
 ## Principle
 Deterministic generators over validated data beat hand-analysis (the vault's *mechanical → generator*

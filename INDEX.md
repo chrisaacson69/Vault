@@ -72,7 +72,8 @@ permalink: /INDEX/
     - [Aerobiz (SNES)](./projects/game-annotation/snes/aerobiz-snes/README.md) — `AeroBiz-decompiler`; LoROM 1 MiB, 8 KiB SRAM. 🔬 recon #1 done: 22 WRAM modules / 479 routines / 99 syscalls; the first KOEI SNES title with no NES twin. Its derive-fresh recon found the shared-toolchain `$D8` bug (`jz abs16` decoded as `brz r8`) in both titles above (active)
   - [Elite (NES) — `elite-decompiler`](./projects/game-annotation/elite/README.md) — *(not a KOEI title)* wireframe 3D on a tilemap: the pattern table is the framebuffer, and `LOIN` allocates tiles on demand; labels converted from Mark Moxon's source for a byte-identical build
   - [The Legend of Zelda (NES) — `Zelda1-decompiler`](./projects/game-annotation/zelda1/README.md) — *(not a KOEI title)* skeleton on emu-harness's standard layout (public, 2026-10-29): the overworld decoded and verified EXACT 128/128; the first banked (MMC1) native title, next to classify and recon
-  - [Civilization Revolution](./projects/game-annotation/civ-revolution/README.md) — strategy analysis from community tables and small models, with no decompilation; tech dominance frontier and trap detector built, wide-vs-tall model parked for lack of a measurement oracle (active)
+  - [Civilization Revolution](./projects/game-annotation/civ-revolution/README.md) — strategy analysis from community tables and small models; tech dominance frontier and trap detector built; an accurate sim is next (active)
+    - [Evidence and Open Gaps](./projects/game-annotation/civ-revolution/evidence.md) — the Xbox 360 version as measurement oracle, formulas others recovered from its code, table corrections, and what is still unknown
 
 ## Research
 - [Philosophy](./research/philosophy/README.md) — first-principles exploration of foundational philosophical questions

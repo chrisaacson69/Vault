@@ -41,10 +41,10 @@ permalink: /tags/_index/
 - [food-safety](./food-safety.md) — 1 file
 - [free-markets](./free-markets.md) — 24 files
 - [free-will](./free-will.md) — 7 files
-- [game-ai](./game-ai.md) — 37 files
+- [game-ai](./game-ai.md) — 38 files
 - [game-design](./game-design.md) — 12 files
 - [game-theory](./game-theory.md) — 58 files
-- [games](./games.md) — 89 files
+- [games](./games.md) — 90 files
 - [grounding](./grounding.md) — 20 files
 - [history](./history.md) — 28 files
 - [insurance](./insurance.md) — 1 file
@@ -82,7 +82,7 @@ permalink: /tags/_index/
 - [simulation](./simulation.md) — 24 files
 - [snes](./snes.md) — 13 files
 - [software-engineering](./software-engineering.md) — 11 files
-- [strategy](./strategy.md) — 37 files
+- [strategy](./strategy.md) — 38 files
 - [tools](./tools.md) — 6 files
 - [transcription](./transcription.md) — 1 file
 - [utility](./utility.md) — 2 files

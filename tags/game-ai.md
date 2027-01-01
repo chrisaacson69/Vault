@@ -44,3 +44,4 @@ permalink: /tags/game-ai/
 - [Rules Are Cached Search — Where the Rules Run Out](../research/rules-and-search.md) — rules as cached search over bounded windows; the remainder needs search (Minesweeper, Sudoku, NA1, morality, P vs NP)
 - [The Phase-Agnostic Engine — One Evaluation Across Every Time Scale](../research/gaming/phase-agnostic-evaluation.md) — one evaluation, phase computed from the position; applied to NA1
 - [risk-table-lab](../projects/risk-table-lab/README.md) — A small Risk engine built to answer one question from a recorded game: can a careful player survive a violent table? It became a study in how to tell whether an AI-built player…
+- [Civilization Revolution — Evidence and Open Gaps](../projects/game-annotation/civ-revolution/evidence.md) — What is known about the real game's rules, where each fact comes from, and what still has to be measured.
