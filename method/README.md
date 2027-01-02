@@ -13,7 +13,7 @@ permalink: /method/
 
 ## Entries
 
-- **[How the Vault Works](./how-the-vault-works.md)** — the overview for a first-time reader: how something learned becomes a rule and a check, and what still isn't enforced.
+- **[How the Vault Works](./how-the-vault-works.md)** — the overview for a first-time reader: how the work is shared, what the projects taught, and how an idea becomes a rule.
 - **[Process Map](./process-map.md)** — every rule for how we work, by job (plan, execute, reflect, remember, control) and by what enforces it (tell, show, check, block), with a pointer to each rule's home.
 - **[What Keeps Coming Up](./lessons-across-projects.md)** — start here: eight lessons on working with AI that recurred in more than one project, each with its cases.
 - **[The Anchor Method](./anchor-method.md)** — the spine: drift is the enemy, the gate is the anti-drift anchor that *proves grounding*; install the strongest anchor your current grounding allows and upgrade it toward a hard gate as grounding crystallizes; the director owns recalibration (a convergence gate, via divergent-approach tournaments). Born from the NA1 decompiler; tested against the projects that drifted.

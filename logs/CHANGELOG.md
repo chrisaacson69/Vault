@@ -11,6 +11,10 @@ created: 2026-07-20
 
 ---
 
+## 2027-01-01
+
+**[How the Vault Works](../method/how-the-vault-works.md) rewritten around shared work.** Chris: *"it is not yours.. it is not mine.. it is shared work."* It now shows how the work is run, how the vault grew alongside other people's ideas, and what the projects taught. The list of what isn't enforced stays in the [process map](../method/process-map.md). The old version credited a June video with the line between asking an AI and enforcing it in code; the vault had already noted that in February. A fresh agent checked the facts, including the date of Karpathy's post, now corrected on the [convergence page](../notes/karpathy-llm-wiki-convergence.md).
+
 ## 2026-12-31
 
 **Civilization Revolution is un-parked: [Evidence and Open Gaps](../projects/game-annotation/civ-revolution/evidence.md).** The June "no measurement oracle" verdict never considered the Xbox 360 version, which now has a fan-made Windows port and a public research repo. Growth, Settlers, rush cost, combat and governments have formulas; AI timing is the biggest gap left. One captured value was wrong (Mongolia's mountain bonus), and the thesis's Republic settler cycle nets +1 population in the Ancient era, not +2. A fresh reader overturned two claims in the first draft. The first [wide-versus-tall model](../projects/game-annotation/civ-revolution/tools/README.md#wide-vs-tall--first-results) has settling pay off from about turn 32–38, by an amount that hangs on the Settler price.
